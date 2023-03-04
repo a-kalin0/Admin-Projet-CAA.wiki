@@ -14,3 +14,4 @@
    * Présentation du choix et justification de la solution sélectionnée
 ## Synthèse de la solution finale et de son architecture : Description de l'ensemble et identification des éléments importants de l'infrastructure.
 ## Bibliographie 
+* Exemple : NOM PRENOM AUTEUR, "titre article", date de publication (N.A. si pas), lien url, dernière date de consultation
