@@ -4,15 +4,24 @@
 
 ## Identification dans le cahier des charges des fonctionnalités et demandes liée au service
 
-1. Fournir une adresse mail à chacun des employés dans le format [nom.prenom@woodytoys.be](mailto:nom.prenom@woodytoys.be).
-2. Disposer d'adresses mail génériques : [contact@woodytoys.be](mailto:contact@woodytoys.be) et [b2b@woodytoys.be](mailto:b2b@woodytoys.be).
-3. Rediriger les mails envoyés à [contact@woodytoys.be](mailto:contact@woodytoys.be) vers la secrétaire de l'entreprise.
-4. Rediriger les mails envoyés à [b2b@woodytoys.be](mailto:b2b@woodytoys.be) vers les commerciaux de l'entreprise.
-5. Les employés doivent pouvoir consulter leur courrier électronique à partir des postes de l'entreprise.
-6. Les employés doivent être en mesure d'envoyer des e-mails à l'aide d'un client mail classique depuis les postes de l'entreprise.
-7. Les employés doivent être en mesure d'utiliser leur courrier électronique en déplacement ou à domicile.
+* Fournir une adresse mail à chacun des employés dans le format [nom.prenom@woodytoys.be](mailto:nom.prenom@woodytoys.be).
+* Disposer d'adresses mail génériques : [contact@woodytoys.be](mailto:contact@woodytoys.be) et [b2b@woodytoys.be](mailto:b2b@woodytoys.be).
+* Rediriger les mails envoyés à [contact@woodytoys.be](mailto:contact@woodytoys.be) vers la secrétaire de l'entreprise.
+* Rediriger les mails envoyés à [b2b@woodytoys.be](mailto:b2b@woodytoys.be) vers les commerciaux de l'entreprise.
+* Les employés doivent pouvoir consulter leur courrier électronique à partir des postes de l'entreprise.
+* Les employés doivent être en mesure d'envoyer des e-mails à l'aide d'un client mail classique depuis les postes de l'entreprise.
+* Les employés doivent être en mesure d'utiliser leur courrier électronique en déplacement ou à domicile.
 
 ## Identification des besoins techniques découlant de l'étape précédente
+
+* Mise en place d'un système de messagerie électronique pour l'ensemble de l'entreprise.
+* Configuration de l'infrastructure de messagerie pour créer des adresses e-mail conformes au format [nom.prenom@woodytoys.be](mailto:nom.prenom@woodytoys.be).
+* Configuration des adresses génériques ([contact@woodytoys.be](mailto:contact@woodytoys.be) et [b2b@woodytoys.be](mailto:b2b@woodytoys.be)) pour les rediriger vers les destinataires appropriés.
+* Installation d'un client mail classique sur les ordinateurs des employés.
+* Configuration de l'accès à distance à la messagerie électronique pour permettre aux employés d'utiliser leur courrier électronique en déplacement ou à domicile.
+* Configuration de la sécurité pour protéger les données et empêcher l'accès non autorisé aux comptes de messagerie.
+* Configuration de la sauvegarde et de la restauration pour assurer la disponibilité et la continuité de la messagerie électronique.
+
 ## Identification des choix architecturaux à poser :
    * Discussion des alternatives possibles
       * Pour le mail : Gestion des identités utilisateurs, stockage des boites mails, ...
