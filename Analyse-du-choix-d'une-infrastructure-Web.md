@@ -34,6 +34,22 @@ Ils nous faut donc :
 ## Choix des solutions logicielles
 * Détermination des critères de choix en regard de la demande du client
 * Identification des solutions possibles
+En terme de solution logicielle, nous avions plusieurs aspect:
+ 
+### Serveur HTTP:
+Voici une liste des serveur HTTP les plus utilisé actuellement sur le marché.
+
+* Utilisation d'un serveur Apache : 
+> Apache peut être combiné avec MySQL et PHP, ce qui simplifierait l'implémentation avec le site revendeur et l'intranet, de plus il est pré-installé sur les machines Linux (Red Hat/Centos et Ubuntu) + Open Source. Grande flexibilité sur la configuration. Prend en charge les scripts .aspx . Bonne architecture de serveur Web (par rapport a IIS), dispose d'une meilleure sécurité.
+* Utilisation d'un serveur Nginx : 
+> Nginx a de meilleurs performances que Apache, meilleure croissance en terme d'utilisation, mais moins configurable qu'Apache, n'est pas parfait dans des environnements partagés.
+* Utilisation d'un serveur IIS-Windows:
+> Fonctionne mieux sur Windows, Payant (nécessite une licence Windows), exclusivité sur ASP(x) : Active Server Page (framework), dispose d'un personnel dédié a la résolution des problème,
+### Choix du protocole :
+* protocole HTTPS :
+> HTTPS est l'un des protocole les plus utilisé et fiable.
+
+
 * Classification des solutions identifiées en regard des critères, sur base d'éléments factuels référencés
 * Présentation du choix et justification de la solution sélectionnée
 ## Synthèse de la solution finale et de son architecture : Description de l'ensemble et identification des éléments importants de la configuration.
