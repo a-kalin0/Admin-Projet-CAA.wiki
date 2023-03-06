@@ -13,13 +13,13 @@
 
 ## Identification des choix architecturaux à poser :
    * Discussion des alternatives possibles  
-     1. IaaS (Infrastructure as a Service) : [10][15]  
+   1. IaaS (Infrastructure as a Service) : [10][15]  
         
-     2. CaaS (Contenair as a Service) : [12][15]  
+   2. CaaS (Contenair as a Service) : [12][15]  
         
-     3. PaaS (Platform as a Service) : [9][15]  
+   3. PaaS (Platform as a Service) : [9][15]  
         
-     4. SaaS (Software as a Service) : [11][15]  
+   4. SaaS (Software as a Service) : [11][15]  
         
 
    * Justification du choix posé  
