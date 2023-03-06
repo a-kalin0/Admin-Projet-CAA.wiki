@@ -46,7 +46,12 @@ Dans le but de maintenir la cohérence avec la vision du projet, qui consiste à
   - **Mercury**, il est très facile à installer et peut être configuré en moins d’une minute. Cependant, sa principale lacune est qu’il est recommandé de l’exécuter sur des serveurs Windows XP. Dans notre cas, nous ne le retiendrons pas comme candidat. [4]
 
 * ### Tableau de comparaison des logiciel serveur POP ou IMAP : [1]
-(a faire)
+
+Logiciel|Linux|Windows|Mac OS X|POP|IMAP|IPv6|SSL
+----------|-------------|------------------|------------------|------------------|------------------|------------------|------------------
+Dovecot | Oui | Non | Non | Oui | Oui | Oui| Oui
+Cyrus| Oui | Non | Oui | Oui | Oui | Oui | Oui | Oui
+Mercury | Non | Oui | Non | Oui | Oui | Non | Oui
 
 * ### Identification des logiciel serveurs SMTP : [1]
   - **Sendmail** est un logiciel très flexible, mais il est souvent critiqué pour sa lenteur, sa complexité et sa maintenance compliqué. [5]
@@ -55,7 +60,13 @@ Dans le but de maintenir la cohérence avec la vision du projet, qui consiste à
   - **Qmail**, il est similaire à Exim ou PostFix, mais il possède des commandes simples en respectant la règle du KISS, ce qui le rend efficace. De plus, il a été conçu pour être très sécurisé. [8]
 
 * ### Tableau de comparaison des logiciel serveur SMTP : [1]
-(a faire)
+
+Logiciel|Linux|Windows|Mac OS X|SSL|Sauvegarde|Base de données
+----------|-------------|------------------|------------------|------------------|------------------|------------------
+SendMail| Oui | Oui| Non | Oui | Non | Non
+Exim | Oui | Non | Non | Oui | Non | Oui | Non
+PostFix | Oui | Non| Oui | Oui | Non | Oui
+Qmail | Oui | Non| Non | Oui | Non | Non
 
 * ### Choix du logiciel répondant au besoin client :
     * **_Les logiciels POP/IMAP :_**
