@@ -3,6 +3,11 @@
 
 ## Identification des besoins fonctionnels pour l'hébergement des containers
 
+Sur base du cahier de charge, les besoins suivants ont pu être trouvés : 
+- Besoin principal : Délocalisation des services de l'entreprise dans le Cloud.
+- Cette délocalisation se fait via la mise en oeuvre de containers 
+- 
+
 ## Identification des besoins techniques découlant de l'étape précédente
 
 ## Identification des choix architecturaux à poser :
