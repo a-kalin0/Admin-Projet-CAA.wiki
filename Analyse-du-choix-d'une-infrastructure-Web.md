@@ -71,4 +71,5 @@ Voici une liste des serveur HTTP les plus utilisé actuellement sur le marché.
 - [Tonino Jankov](https://kinsta.com/fr/blog/author/toninojankov/), "Nginx vs Apache" , 22 novembre 2022, [lien url](https://kinsta.com/fr/blog/nginx-vs-apache/)
 - Tim Mocan, "Benefits of proxy servers", 17 Decembre 2018, [lien url](https://www.cactusvpn.com/fr/vpn/benefits-of-proxy-server)
 - Multiples contributeurs, "Wikipédia - Proxy", [lien url](https://fr.wikipedia.org/wiki/Proxy)
+- Auteur(s) Anonyme(s), "What is a web server", [lien url](https://developer.mozilla.org/fr/docs/Learn/Common_questions/Web_mechanics/What_is_a_web_server)
 - Auteur Anonyme, "Types serveurs proxy", 29 mars 2019, [lien url](https://le-routeur-wifi.com/types-serveurs-proxy/)
