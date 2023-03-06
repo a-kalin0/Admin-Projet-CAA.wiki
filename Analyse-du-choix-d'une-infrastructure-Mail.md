@@ -8,35 +8,122 @@ Sur base du cahier de charge, les besoins suivants ont pu être trouvés :
 
 * Fournir une adresse mail à chacun des employés dans le format [nom.prenom@woodytoys.be](mailto:nom.prenom@woodytoys.be).
 * Disposer d'adresses mail génériques : [contact@woodytoys.be](mailto:contact@woodytoys.be) et [b2b@woodytoys.be](mailto:b2b@woodytoys.be).
-* Rediriger les mails envoyés à [contact@woodytoys.be](mailto:contact@woodytoys.be) vers la secrétaire de l'entreprise.
-* Rediriger les mails envoyés à [b2b@woodytoys.be](mailto:b2b@woodytoys.be) vers les commerciaux de l'entreprise.
+   - contact@woodytoys.be : redirige vers le secrétariat
+   - b2b@woodytoys.be : redirige vers les commerciaux.
 * Les employés doivent pouvoir consulter leur courrier électronique à partir des postes de l'entreprise.
 * Les employés doivent être en mesure d'envoyer des e-mails à l'aide d'un client mail classique depuis les postes de l'entreprise.
 * Les employés doivent être en mesure d'utiliser leur courrier électronique en déplacement ou à domicile.
 
-## Identification des besoins techniques découlant de l'étape précédente
+## Identification des besoins techniques
 
 Pour répondre aux besoins identifiés plus haut, il faudra mettre en place les éléments techniques suivants : 
 
-* Mise en place d'un système de messagerie électronique pour l'ensemble de l'entreprise.
-* Configuration de l'infrastructure de messagerie pour créer des adresses e-mail conformes au format [nom.prenom@woodytoys.be](mailto:nom.prenom@woodytoys.be).
-* Configuration des adresses génériques ([contact@woodytoys.be](mailto:contact@woodytoys.be) et [b2b@woodytoys.be](mailto:b2b@woodytoys.be)) pour les rediriger vers les destinataires appropriés.
-* Installation d'un client mail classique sur les ordinateurs des employés.
-* Configuration de l'accès à distance à la messagerie électronique pour permettre aux employés d'utiliser leur courrier électronique en déplacement ou à domicile.
-* Configuration de la sécurité pour protéger les données et empêcher l'accès non autorisé aux comptes de messagerie.
-* Configuration de la sauvegarde et de la restauration pour assurer la disponibilité et la continuité de la messagerie électronique.
+* Un serveur POP et IMAP pour la consultation des mails.
+* Un serveur SMTP pour l'envoi et gestion des mails.
 
-## Identification des choix architecturaux à poser :
-   * Discussion des alternatives possibles
-      * Pour le mail : Gestion des identités utilisateurs, stockage des boites mails, ...
+## Identification des choix architecturaux
 
-   * Justification du choix posé
-   * Traduction du choix d'architecture en schéma réseau
-## Choix des solutions logicielles
-* Détermination des critères de choix en regard de la demande du client
-* Identification des solutions possibles
-* Classification des solutions identifiées en regard des critères, sur base d'éléments factuels référencés
-* Présentation du choix et justification de la solution sélectionnée
+Dans le but de maintenir la cohérence avec la vision du projet, qui consiste à avoir des services répartis sur plusieurs serveurs distincts, nous avons décidé de séparer les services de gestion des mails et de consultation en deux conteneurs distincts, considérés comme deux serveurs différents. Il ne sera pas nécessaire qu'un logiciel serveur soit capable d'utiliser les deux protocoles.
+
+* ### Critère principaux : 
+  - La sécurité est une priorité absolue, les services devront être capables d'utiliser SSL pour garantir la confidentialité des données. La rapidité est également un critère important à prendre en compte.
+  - Dans le cadre de son engagement en faveur du développement durable, l'entreprise privilégiera l'utilisation de logiciels légers.
+  - La popularité du logiciel est importante car elle permet d'avoir plus d'informations disponibles sur celui-ci. De plus, un logiciel populaire est potentiellement moins sujet à des failles importantes.
+  - Les logiciels en accès libre seront privilégiés car ils sont gratuits. Le logiciel devra être en constante évolution pour garantir la correction de potentielles failles.
+
+* ### Critère POP/IMAP : 
+  - Le logiciel prendra en charge l'IPv6 afin de permettre une éventuelle migration vers des serveurs ne supportant que ce protocole à l'avenir.
+  - Les employés auront le choix de la manière dont ils souhaitent consulter leurs courriels grâce au support des deux protocoles.
+
+* ### Critère POP/IMAP : 
+  - Étant donné que l'entreprise ne fournit que des courriels à ses employés, il ne sera pas nécessaire d'utiliser un logiciel spécialisé dans la gestion de grandes quantités de comptes courriels sur le serveur. En effet, une telle caractéristique pourrait être préjudiciable car elle pourrait consommer des ressources supplémentaires inutilement.
+
+## Liste des solutions logicielles
+
+* ### Identification des logiciel serveurs POP ou IMAP :
+  - **Dovecot** son but premier est d’assurer la sécurité. Il prend en charge l’IPv6 et se décrit comme facilement administrable et modulable.
+  - **Cyrus IMAP**, il est principalement destiné à la gestion d’un grand nombre de comptes de courrier électroniques.
+  - **Mercury**, il est très facile à installer et peut être configuré en moins d’une minute. Cependant, sa principale lacune est qu’il est recommandé de l’exécuter sur des serveurs Windows XP. Dans notre cas, nous ne le retiendrons pas comme candidat.
+
+* ### Tableau de comparaison des logiciel serveur POP ou IMAP :
+(a faire)
+
+* ### Identification des logiciel serveurs SMTP : 
+  - **Sendmail** est un logiciel très flexible, mais il est souvent critiqué pour sa lenteur, sa complexité et sa maintenance compliqué.
+  - **Exim**, il ne met pas les courriels en attente, ce qui peut entrainer un temps de traitement très long pour certains courriels.
+  - **PostFix**, il a été conçu comme une alternative à SendMail, mais il est plus simple à administrer et plus sécurisé.
+  - **Qmail**, il est similaire à Exim ou PostFix, mais il possède des commandes simples en respectant la règle du KISS, ce qui le rend efficace. De plus, il a été conçu pour être très sécurisé.
+
+* ### Tableau de comparaison des logiciel serveur SMTP :
+(a faire)
+
+* ### Choix du logiciel répondant au besoin client :
+    * **_Les logiciels POP/IMAP :_**
+
+        La consultation des courriels avec Mercury peut poser des problèmes car il ne peut pas être utilisé sous Linux. C'est pourquoi cette solution a 
+        été 
+        directement écartée, ne laissant plus que Cyrus IMAP et Dovecot comme options envisageables.
+
+        **_Avantages de Cyrus IMAP :_** 
+        * Son design de base de données offre une grande efficacité, évolutivité et facilité d'administration
+        * Il permet la connexion à plusieurs boîtes mails différentes 
+        * La gestion des permissions d'accès aux boîtes mails
+
+        **_Inconvénient de Cyrus IMAP :_**
+        * Il peut être difficile à comprendre
+
+       **_Avantages de Dovecot :_**
+       * Faible maintenance une fois déployé
+       * Faible utilisation de ressources
+       * Ses outils de migration pour les boîtes mails
+       * Facile à configurer
+       * Utilisation répandue, ce qui en facilite le support
+
+    Nous choisirons donc Dovecot, car il présente un avantage supplémentaire pour l'entreprise en raison de sa faible consommation de ressources. De 
+    plus, la 
+    popularité de Dovecot par rapport à Cyrus IMAP garantit une détection rapide et une résolution efficace des vulnérabilités. Il est même possible 
+    de 
+    migrer d'un serveur de messagerie existant vers le nouveau serveur en utilisant les outils de migration de Dovecot.
+
+    * **_Les logiciels SMTP :_**
+
+         Puisque la lenteur est un défaut connu, Exim et Sendmail sont exclus de la liste des logiciels possibles pour la gestion des mails. Ainsi, seuls 
+         qmail et Postfix seront retenu.
+
+       **_Avantages de Postfix :_**
+       * Efficace et rapide avec une utilisation optimale des ressources
+       * Une documentation de qualité incluant des exemples pratiques
+       * Un développement actif avec des mises à jour régulières tous les 2 à 3 mois
+       * La configuration est facilement compréhensible par les utilisateurs
+
+       **_Désavantages de Postfix :_**
+       * La configuration de Postfix est très complexe et peut prendre beaucoup de temps. Il n'est pas recommandé pour les configurations à mettre en 
+         place rapidement
+
+       **_Avantages de qmail :_**
+       * Qmail a été conçu avec une priorité sur la sécurité
+       * La gestion parallèle des mails permet d'augmenter la vitesse de traitement
+       * La configuration est simple à mettre en place
+
+       **_Désavantages de qmail :_**
+       * L'installation de qmail peut être difficile car le package est parfois difficile à trouver sur certaines distributions Linux qui ne sont plus 
+         maintenues par son développeur original. Depuis, il est dans le domaine public
+       * Pas de support pour l'IPv6
+
+    En prenant en compte cette liste d'avantages/désavantages, il semble que Postfix soit une option plus intéressante que qmail pour l'entreprise. Tout d'abord, Postfix est plus efficace dans la gestion de ses ressources, ce qui est en accord avec les valeurs de développement durable de l'entreprise.
+
+    De plus, le fait que qmail ne puisse pas utiliser l'IPv6 est un inconvénient majeur pour une potentielle migration vers ce protocole.
+
+    Bien que la configuration de Postfix soit difficile, la documentation complète et la popularité du logiciel assurent un grand nombre de ressources en ligne pour aider à sa configuration.
+
 ## Synthèse de la solution finale et de son architecture : Description de l'ensemble et identification des éléments importants de la configuration.
+
+Woodytoys utilisera deux conteneurs pour son service mail, l'un pour gérer et envoyer les mails via SMTP, et l'autre pour la consultation via POP ou IMAP.
+
+Pour la consultation des mails, Woodytoys utilisera le serveur logiciel Dovecot, qui offre des outils de migration des boîtes mails, une configuration simple, une grande popularité et une faible consommation de ressources.
+
+Pour la gestion des mails, Woodytoys utilisera le serveur logiciel Postfix en raison de sa popularité, de ses mises à jour fréquentes, de son support pour IPv6, ainsi que de sa faible consommation de ressources, ce qui correspond à l'engagement de l'entreprise en matière de développement durable.
+
+
 ## Bibliographie 
 - Exemple : NOM PRENOM AUTEUR, "titre article", date de publication (N.A. si pas), lien url, dernière date de consultation
