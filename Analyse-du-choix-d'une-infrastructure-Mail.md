@@ -137,7 +137,7 @@ Pour la gestion des mails, Woodytoys utilisera le serveur logiciel Postfix en ra
 
 
 ## Bibliographie 
-* [1] Wikipédia, Liste de serveurs de mail [https://fr.wikipedia.org/wiki/Liste_de_serveurs_de_mail#Comparaison_des_serveurs_de_courrier], version du 17 mai 2020, consulté le 06/03/2023
+* [1] Wikipédia, Liste de serveurs de mail (https://fr.wikipedia.org/wiki/Liste_de_serveurs_de_mail#Comparaison_des_serveurs_de_courrier), version du 17 mai 2020, consulté le 06/03/2023
 * [2] Wikipédia, Dovecot, version du 26 janvier 2021, consulté le 06/03/2023
 * [3] Wikipédia, Cyrus IMAP server, version du 10 novembre 2022, consulté le 06/03/2023
 * [4] Wikipédia, Mercury Mail Transport System, version du 4 novembre 2022, consulté le 06/03/2023
