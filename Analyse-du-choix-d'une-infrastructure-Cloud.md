@@ -21,5 +21,6 @@ Sur base du cahier de charge, les besoins suivants ont pu être trouvés :
    * Présentation du choix et justification de la solution sélectionnée
 ## Synthèse de la solution finale et de son architecture : Description de l'ensemble et identification des éléments importants de l'infrastructure.
 ## Bibliographie 
-* Exemple : NOM PRENOM AUTEUR, "titre article", date de publication (N.A. si pas), lien url, dernière date de consultation
+* Exemple : NOM PRENOM AUTEUR, "titre article", date de publication ou de dernière modification (N.A. si pas), lien url, dernière date de consultation
 * ALFA-SAFETY EXPERTS CLOUD ET DEVOPS, "Notre expertise Cloud", 2023, [lien url](https://www.alfa-safety.fr/hebergement-cloud/), 06/03/2023
+* BLOGUE EN RÉFÉRENCEMENT WEB (SEO) MÉDIAs SOCIAUX ET MARKETING INTERNET, "Les 6 principes à suivre pour une efficacité du Cloud Computing", 2023, [lien url](https://www.dannykronstrom.com/blog-marketing-web/6-principes-cloud-computing/), 06/03/2023
