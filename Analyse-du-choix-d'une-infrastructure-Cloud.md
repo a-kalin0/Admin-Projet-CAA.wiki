@@ -5,12 +5,11 @@
 
 Sur base du cahier de charge, les besoins suivants ont pu être trouvés : 
 - Délocalisation des services (DNS, Mail, Web) de l'entreprise dans un service Cloud.
-- Le service Cloud doit respecter les démarches du développement durable.
 
-## Identification des besoins techniques découlant de l'étape précédente
-- Le service Cloud doit être privée pour l'entreprise 
-- Le service Cloud doit pouvoir héberger les conteneurs Docker. 
--
+
+## Identification des besoins techniques découlant de l'étape précédente 
+- Le service Cloud doit pouvoir héberger les conteneurs des différents services. 
+- Le service Cloud doit respecter les démarches du développement durable.
 
 ## Identification des choix architecturaux à poser :
    * Discussion des alternatives possibles
