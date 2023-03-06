@@ -10,6 +10,10 @@
 
 ## Identification des choix architecturaux à poser :
    * Discussion des alternatives possibles 
+     1.  
+     2.
+     3.
+
    * Justification du choix posé
    * Traduction du choix d'architecture en schéma réseau
 ## Choix des solutions d'hébergement
