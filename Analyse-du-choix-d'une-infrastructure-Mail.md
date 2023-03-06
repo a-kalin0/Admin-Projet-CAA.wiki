@@ -126,14 +126,13 @@ Pour la gestion des mails, Woodytoys utilisera le serveur logiciel Postfix en ra
 
 
 ## Bibliographie 
-- Exemple : NOM PRENOM AUTEUR, "titre article", date de publication (N.A. si pas), lien url, dernière date de consultation
-[1] Wikipédia, Liste de serveurs de mail, version du 17 mai 2020, consulté le 06/03/2023
-[2] Wikipédia, Dovecot, version du 26 janvier 2021, consulté le 06/03/2023
-[3] Wikipédia, Cyrus IMAP server, version du 10 novembre 2022, consulté le 06/03/2023
-[4] Wikipédia, Mercury Mail Transport System, version du 4 novembre 2022, consulté le 06/03/2023
-[5] Wikipédia, Sendmail, version du 1 janvier 2022, consulté le 06/03/2023
-[6] Wikipédia, Exim, version du 9 avril 2022, consulté le 06/03/2023
-[7] Wikipédia, Postfix, version du 22 avril 2022, consulté le 06/03/2023
-[8] Wikipédia, qmail, version du 20 février 2023, consulté le 06/03/2023
-[9] stackoverflow, Difference between Dovecot and Cyrus, version du 02 octobre 2013, consulté le 06/03/2023
-[10] StackExchange, Do you use postfix or qmail and why, version du 15 juillet 2015, consulté le 06/03/2023 
+* [1] Wikipédia, Liste de serveurs de mail, version du 17 mai 2020, consulté le 06/03/2023
+* [2] Wikipédia, Dovecot, version du 26 janvier 2021, consulté le 06/03/2023
+* [3] Wikipédia, Cyrus IMAP server, version du 10 novembre 2022, consulté le 06/03/2023
+* [4] Wikipédia, Mercury Mail Transport System, version du 4 novembre 2022, consulté le 06/03/2023
+* [5] Wikipédia, Sendmail, version du 1 janvier 2022, consulté le 06/03/2023
+* [6] Wikipédia, Exim, version du 9 avril 2022, consulté le 06/03/2023
+* [7] Wikipédia, Postfix, version du 22 avril 2022, consulté le 06/03/2023
+* [8] Wikipédia, qmail, version du 20 février 2023, consulté le 06/03/2023
+* [9] stackoverflow, Difference between Dovecot and Cyrus, version du 02 octobre 2013, consulté le 06/03/2023
+* [10] StackExchange, Do you use postfix or qmail and why, version du 15 juillet 2015, consulté le 06/03/2023 
