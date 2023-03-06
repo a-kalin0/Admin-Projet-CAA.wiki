@@ -11,7 +11,7 @@
    * Une partie privée accessible uniquement aux employés de l'entreprise Woodytoys.
    * Une partie publique accessible aux employés et au public.
 
-## Identification des choix architecturaux à poser :
+## Identification des choix architecturaux à poser : [4]
    * Discussion des alternatives possibles  
    1. IaaS (Infrastructure as a Service) : [10][15]  
         
@@ -29,21 +29,23 @@
      
 
 ## Choix des solutions d'hébergement
-   * Détermination des critères de choix en regard des besoins  
+   * Détermination des critères de choix en regard des besoins [1][2][3][4]
    1. Respect des démarches du développement durable (énorme enjeu)
    2. Rapport qualité/prix correct  
    3. Évolutivité de l'espace de stockage (pour ne pas en louer inutilement)  
    4. Mise en place simple  
    5. Haute sécurité  
 
-   * Identification des solutions possibles
-   1. 
-   2.
-   3.
-   4.
-   5.
-   6.
-   7.
+   * Identification des solutions possibles [5][6][7][13]
+   1. Digital Ocean 
+   2. Planet Hoster
+   3. O2Switch
+   4. Infomaniak
+   5. Ex2
+   6. Hostinger
+   7. LWS
+   8. pCloud
+   9. Google Drive
 
    * Classification des solutions identifiées en regard des critères, sur base d'éléments factuels référencés
 
