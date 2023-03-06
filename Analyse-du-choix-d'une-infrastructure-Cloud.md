@@ -7,15 +7,27 @@
 ## Identification des besoins techniques découlant de l'étape précédente 
 - Le service Cloud doit pouvoir héberger les conteneurs des différents services. 
 - Le service Cloud doit respecter les démarches du développement durable.
+- Le service Cloud doit être composé de 2 parties : 
+   * Une partie privée accessible uniquement aux employés de l'entreprise Woodytoys.
+   * Une partie publique accessible aux employés et au public.
 
 ## Identification des choix architecturaux à poser :
-   * Discussion des alternatives possibles 
-     1.  
-     2.
-     3.
+   * Discussion des alternatives possibles  
+     1. IaaS (Infrastructure as a Service) : [10][15]  
+        
+     2. CaaS (Contenair as a Service) : [12][15]  
+        
+     3. PaaS (Platform as a Service) : [9][15]  
+        
+     4. SaaS (Software as a Service) : [11][15]  
+        
 
-   * Justification du choix posé
-   * Traduction du choix d'architecture en schéma réseau
+   * Justification du choix posé  
+     ==> CaaS : 
+
+   * Traduction du choix d'architecture en schéma réseau  
+     
+
 ## Choix des solutions d'hébergement
    * Détermination des critères de choix en regard des besoins
    * Identification des solutions possibles
