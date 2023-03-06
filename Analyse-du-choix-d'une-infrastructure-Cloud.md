@@ -9,7 +9,6 @@ Sur base du cahier de charge, les besoins suivants ont pu être trouvés :
 
 ## Identification des besoins techniques découlant de l'étape précédente
 - Le service Cloud doit être privée pour l'entreprise 
-- 
 - Le service Cloud doit pouvoir héberger les conteneurs Docker. 
 -
 
