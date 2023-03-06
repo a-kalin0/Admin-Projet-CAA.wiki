@@ -68,6 +68,7 @@ Voici une liste des serveur HTTP les plus utilisé actuellement sur le marché.
 * Présentation du choix et justification de la solution sélectionnée
 ## Synthèse de la solution finale et de son architecture : Description de l'ensemble et identification des éléments importants de la configuration.
 ## Bibliographie 
-- [Tonino Jankov](https://kinsta.com/fr/blog/author/toninojankov/), 22 novembre 2022, [https://kinsta.com/fr/blog/nginx-vs-apache/](https://kinsta.com/fr/blog/nginx-vs-apache/)
-- Tim Mocan, 17 Decembre 2018, [https://www.cactusvpn.com/fr/vpn/benefits-of-proxy-server](https://www.cactusvpn.com/fr/vpn/benefits-of-proxy-server)
-- [https://fr.wikipedia.org/wiki/Proxy](https://fr.wikipedia.org/wiki/Proxy)
+- [Tonino Jankov](https://kinsta.com/fr/blog/author/toninojankov/), 22 novembre 2022, [lien url](https://kinsta.com/fr/blog/nginx-vs-apache/)
+- Tim Mocan, 17 Decembre 2018, [lien url](https://www.cactusvpn.com/fr/vpn/benefits-of-proxy-server)
+- Multiples contributeurs [lien url](https://fr.wikipedia.org/wiki/Proxy)
+- Auteur Anonyme, 29 mars 2019, [lien url](https://le-routeur-wifi.com/types-serveurs-proxy/)
