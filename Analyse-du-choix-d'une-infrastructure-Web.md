@@ -28,7 +28,7 @@ Ils nous faut donc :
 ## Identification des choix architecturaux à poser :
    * Discussion des alternatives possibles
       * Pour le web : Positionnement et communication serveurs web / DB, utilisation éventuelle de proxy, ...
-![Schema Webserver](https://zupimages.net/viewer.php?id=23/10/435x.png)
+![Schema Webserver](https://zupimages.net/up/23/10/435x.png)
    * Justification du choix posé
    * Traduction du choix d'architecture en schéma réseau
 ## Choix des solutions logicielles
