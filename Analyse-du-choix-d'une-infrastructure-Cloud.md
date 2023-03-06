@@ -9,7 +9,8 @@
 - Le service Cloud doit respecter les démarches du développement durable.
 
 ## Identification des choix architecturaux à poser :
-   * Discussion des alternatives possibles et Justification du choix posé
+   * Discussion des alternatives possibles 
+   * Justification du choix posé
    * Traduction du choix d'architecture en schéma réseau
 ## Choix des solutions d'hébergement
    * Détermination des critères de choix en regard des besoins
