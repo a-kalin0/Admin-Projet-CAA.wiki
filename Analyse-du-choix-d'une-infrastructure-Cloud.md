@@ -25,3 +25,4 @@
 * [4] WIKIPÉDIA L'ENCYCLOPÉDIE LIBRE, "Cloud computing, Informatique en nuage", 10/02/2023, [lien url](https://fr.wikipedia.org/wiki/Cloud_computing), 06/03/2023
 * [5] PRESSECITRON, "Stockage en ligne gratuit : top 6 des meilleurs clouds vraiment gratuit en 2023", 2023, [lien URL](https://www.presse-citron.net/stockage-en-ligne/cloud-gratuit/), 06/02/2023
 * [6] PRESSECITRON, "Hébergeur web écologique : quel hébergement choisir ?", 2023, [lien url](https://www.presse-citron.net/hebergeur/ecologique/), 06/02/2023
+* [7] BACK4APP, "Qu'est ce que Digital Ocean", 2022, [lien url](https://blog.back4app.com/fr/quest-ce-que-digital-ocean/), 06/02/2023
