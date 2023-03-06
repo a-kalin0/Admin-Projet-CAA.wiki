@@ -28,3 +28,4 @@ Sur base du cahier de charge, les besoins suivants ont pu être trouvés :
 * BLOGUE EN RÉFÉRENCEMENT WEB (SEO) MÉDIAs SOCIAUX ET MARKETING INTERNET, "Les 6 principes à suivre pour une efficacité du Cloud Computing", 2023, [lien url](https://www.dannykronstrom.com/blog-marketing-web/6-principes-cloud-computing/), 06/03/2023
 * CENTRE D'ARCHITECTURE CLOUD, "Bonnes pratiques et architecture de référence pour la conception de VPC", 2023, [lien url](https://cloud.google.com/architecture/best-practices-vpc-design?hl=fr), 06/03/2023
 * WIKIPÉDIA L'ENCYCLOPÉDIE LIBRE, "Cloud computing, Informatique en nuage", 10/02/2023, [lien url](https://fr.wikipedia.org/wiki/Cloud_computing), 06/03/2023
+* PRESSECITRON, "Stockage en ligne gratuit : top 6 des meilleurs clouds vraiment gratuit en 2023", 2023, [lien URL](https://www.presse-citron.net/stockage-en-ligne/cloud-gratuit/), 06/02/2023
