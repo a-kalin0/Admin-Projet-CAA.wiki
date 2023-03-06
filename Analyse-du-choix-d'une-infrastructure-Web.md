@@ -45,13 +45,16 @@ Voici une liste des serveur HTTP les plus utilisé actuellement sur le marché.
 > Nginx a de meilleurs performances que Apache, meilleure croissance en terme d'utilisation, mais moins configurable qu'Apache, n'est pas parfait dans des environnements partagés.
 * Utilisation d'un serveur IIS-Windows:
 > Fonctionne mieux sur Windows, Payant (nécessite une licence Windows), exclusivité sur ASP(x) : Active Server Page (framework), dispose d'un personnel dédié a la résolution des problème,
+
 ### Choix du protocole :
 * protocole HTTPS :
-> HTTPS est l'un des protocole les plus utilisé et fiable.
+- HTTPS est l'un des protocole les plus utilisé et fiable. L'utilisation du protocole HTTP va repousser les prospects car cela signifie qu'il y a moins de sécurité pour eux, ce qui est un gros malus pour notre client.
+-> HTTPS est tout simplement une combinaison du protocole HTTP avec une couche de chiffrement SSL ou TLS. Il faudra donc mettre en place un certificat SSL sur notre serveur HTTP.
+
 
 
 * Classification des solutions identifiées en regard des critères, sur base d'éléments factuels référencés
 * Présentation du choix et justification de la solution sélectionnée
 ## Synthèse de la solution finale et de son architecture : Description de l'ensemble et identification des éléments importants de la configuration.
 ## Bibliographie 
-- Exemple : NOM PRENOM AUTEUR, "titre article", date de publication (N.A. si pas), lien url, dernière date de consultation
+- [Tonino Jankov](https://kinsta.com/fr/blog/author/toninojankov/), 22 novembre 2022, [https://kinsta.com/fr/blog/nginx-vs-apache/](https://kinsta.com/fr/blog/nginx-vs-apache/)
