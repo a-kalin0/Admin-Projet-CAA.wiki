@@ -53,9 +53,9 @@ Voici une liste des serveur HTTP les plus utilisé actuellement sur le marché.
 
 ### Choix du Proxy : 
 * Proxy HTTP : 
-> Couche de sécurité supplémentaire, Permet de réguler l'accès a des sites qui ne sont pas utile pour le travail. Eviter le fichier de log.
+> Simple, facile a configurer et temps de réponse rapide. Mais cela ne peut pas etre utilisé dans d'autre protocole comme le FTP ou SMTP.
 * Proxy transparent:
-> Proxy situé entre les PCs et le modem routeur, permet d'avoir une trace complète des données, pas l'idéal niveau vie privé.
+> Proxy situé entre les PCs et le modem routeur, permet d'avoir une trace complète des données, pas l'idéal RGPD.
 * Cache proxy:
 > Permet de garder en mémoire les serveurs récemment visitée, et permet une économie de la bande passante.
 * Serveur proxy FTP:
@@ -69,3 +69,5 @@ Voici une liste des serveur HTTP les plus utilisé actuellement sur le marché.
 ## Synthèse de la solution finale et de son architecture : Description de l'ensemble et identification des éléments importants de la configuration.
 ## Bibliographie 
 - [Tonino Jankov](https://kinsta.com/fr/blog/author/toninojankov/), 22 novembre 2022, [https://kinsta.com/fr/blog/nginx-vs-apache/](https://kinsta.com/fr/blog/nginx-vs-apache/)
+- Tim Mocan, 17 Decembre 2018, [https://www.cactusvpn.com/fr/vpn/benefits-of-proxy-server](https://www.cactusvpn.com/fr/vpn/benefits-of-proxy-server)
+- [https://fr.wikipedia.org/wiki/Proxy](https://fr.wikipedia.org/wiki/Proxy)
