@@ -4,11 +4,14 @@
 ## Identification des besoins fonctionnels pour l'hébergement des containers
 
 Sur base du cahier de charge, les besoins suivants ont pu être trouvés : 
-- Besoin principal : Délocalisation des services de l'entreprise dans le Cloud.
-- Cette délocalisation se fait via la mise en oeuvre de containers 
-- 
+- Délocalisation des services de l'entreprise dans un service Cloud.
+- Le service Cloud doit respecter les démarches du développement durable.
 
 ## Identification des besoins techniques découlant de l'étape précédente
+- Le service Cloud doit être privée pour l'entreprise 
+- 
+- Le service Cloud doit pouvoir héberger les conteneurs Docker. 
+-
 
 ## Identification des choix architecturaux à poser :
    * Discussion des alternatives possibles
