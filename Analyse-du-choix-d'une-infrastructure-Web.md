@@ -4,7 +4,22 @@
 
 ## Identification dans le cahier des charges des fonctionnalités et demandes liée au service
 
+Le client a besoin de stocker 3 services web:
+1. Un portail Web public afin d'afficher et présenter les produit commercialisé par WoodyToys,
+2. Un site de vente en ligne type utilisateur portail réservé aux vendeurs.
+3. Un ERP qui servira pour la gestion interne de l'entreprise, notamment pour numériser certaines tâche comme par exemple la gestion du personnel.
+
+Il faut trouver une solution pour stocker et permettre soit aux employé ou aux personnes extérieur d'accéder aux différents sites selon leurs permissions. Il faut choisir un serveur et une technologie adapté a leurs besoin et optimisé.
+
+Il faut donc trouver et installer un serveur qui va gérer la mise en place des sites web avec le software pour l'ERP, ainsi qu'un protocole et un proxy qui permettra au site d'être sécurisé. Ensuite, on va devoir configurer un serveur web ainsi que le proxy.
+
+
 ## Identification des besoins techniques découlant de l'étape précédente
+
+En terme de besoin technique, nous avons donc besoin d'un serveur possédant un minimum de capacité de stockage ainsi qu'une certaine puissance de processeur afin d'accueillir les prospects dans les meilleurs dispositions possible, c'est-à-dire en évitant au possible les désagrèment qu'une faible performance serveur pourrait engendrer. De plus, nous devons mettre en place une base de données, afin de pouvoir manipuler et utiliser au mieux l'outil de gestion interne ainsi que le site portail pour les revendeurs. Finalement, pour permettre aux utilisateur d'accéder aux différents site et gérer l'accès aux différents sites, nous allons avoir besoin d'un 
+
+Ils nous faut donc : 
+* Un serveur
 ## Identification des choix architecturaux à poser :
    * Discussion des alternatives possibles
       * Pour le web : Positionnement et communication serveurs web / DB, utilisation éventuelle de proxy, ...
