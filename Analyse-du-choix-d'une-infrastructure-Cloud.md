@@ -28,3 +28,5 @@
 * [7] BACK4APP, "Qu'est ce que Digital Ocean", 2022, [lien url](https://blog.back4app.com/fr/quest-ce-que-digital-ocean/), 06/02/2023
 * [8] HASHDORK, "10 meilleures alternatives Heroku (gratuites, open source et premium)", 1/12/2022, [lien url](https://hashdork.com/fr/best-heroku-alternatives/), 06/02/2023
 * [9] RED HAT, "Le PaaS, qu'est-ce que c'est ?", 26/08/2022, [lien url](https://www.redhat.com/fr/topics/cloud-computing/what-is-paas), 06/02/2023
+* [10] RED HAT, "L'Iaas, qu'est-ce que c'est ?", 22/06/2022, [lien url](https://www.redhat.com/fr/topics/cloud-computing/what-is-iaas), 06/02/2023
+* [11] RED HAT, "Le SaaS, qu'est-ce que c'est ?", 25/03/2022, [lien url](https://www.redhat.com/fr/topics/cloud-computing/what-is-saas), 06/02/2023
