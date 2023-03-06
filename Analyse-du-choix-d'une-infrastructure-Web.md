@@ -48,9 +48,20 @@ Voici une liste des serveur HTTP les plus utilisé actuellement sur le marché.
 
 ### Choix du protocole :
 * protocole HTTPS :
-- HTTPS est l'un des protocole les plus utilisé et fiable. L'utilisation du protocole HTTP va repousser les prospects car cela signifie qu'il y a moins de sécurité pour eux, ce qui est un gros malus pour notre client.
--> HTTPS est tout simplement une combinaison du protocole HTTP avec une couche de chiffrement SSL ou TLS. Il faudra donc mettre en place un certificat SSL sur notre serveur HTTP.
+> HTTPS est l'un des protocole les plus utilisé et fiable. L'utilisation du protocole HTTP va repousser les prospects car cela signifie qu'il y a moins de sécurité pour eux, ce qui est un gros malus pour notre client.
+> HTTPS est tout simplement une combinaison du protocole HTTP avec une couche de chiffrement SSL ou TLS. Il faudra donc mettre en place un certificat SSL sur notre serveur HTTP.
 
+### Choix du Proxy : 
+* Proxy HTTP : 
+> Couche de sécurité supplémentaire, Permet de réguler l'accès a des sites qui ne sont pas utile pour le travail. Eviter le fichier de log.
+* Proxy transparent:
+> Proxy situé entre les PCs et le modem routeur, permet d'avoir une trace complète des données, pas l'idéal niveau vie privé.
+* Cache proxy:
+> Permet de garder en mémoire les serveurs récemment visitée, et permet une économie de la bande passante.
+* Serveur proxy FTP:
+> Même chose que pour le proxy HTTP sauf que lui va s'occuper des protocoles FTP (upload, download...)
+* Reverse Proxy : 
+> Améliore la sécurité du réseau web, ainsi que les performances et la fiabilité. S'occupe des données entrantes, il va router les différentes demandes entrante sur le bon serveur, il a de plus une fonction serveur cache aux connections entrante (pratique si on héberge un site web sur le réseau).
 
 
 * Classification des solutions identifiées en regard des critères, sur base d'éléments factuels référencés
