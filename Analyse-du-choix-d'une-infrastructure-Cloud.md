@@ -2,10 +2,7 @@
 # Groupe : 2TL1 - 1
 
 ## Identification des besoins fonctionnels pour l'hébergement des containers
-
-Sur base du cahier de charge, les besoins suivants ont pu être trouvés : 
 - Délocalisation des services (DNS, Mail, Web) de l'entreprise dans un service Cloud.
-
 
 ## Identification des besoins techniques découlant de l'étape précédente 
 - Le service Cloud doit pouvoir héberger les conteneurs des différents services. 
