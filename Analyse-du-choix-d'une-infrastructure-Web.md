@@ -16,10 +16,15 @@ Il faut donc trouver et installer un serveur qui va gérer la mise en place des 
 
 ## Identification des besoins techniques découlant de l'étape précédente
 
-En terme de besoin technique, nous avons donc besoin d'un serveur possédant un minimum de capacité de stockage ainsi qu'une certaine puissance de processeur afin d'accueillir les prospects dans les meilleurs dispositions possible, c'est-à-dire en évitant au possible les désagrèment qu'une faible performance serveur pourrait engendrer. De plus, nous devons mettre en place une base de données, afin de pouvoir manipuler et utiliser au mieux l'outil de gestion interne ainsi que le site portail pour les revendeurs. Finalement, pour permettre aux utilisateur d'accéder aux différents site et gérer l'accès aux différents sites, nous allons avoir besoin d'un 
+En terme de besoin technique, nous avons donc besoin d'un serveur possédant un minimum de capacité de stockage ainsi qu'une certaine puissance de processeur afin d'accueillir les prospects dans les meilleurs dispositions possible, c'est-à-dire en évitant au possible les désagrément qu'une faible performance serveur pourrait engendrer. 
+De plus, nous devons mettre en place une base de données, afin de pouvoir manipuler et utiliser au mieux l'outil de gestion interne ainsi que le site portail pour les revendeurs. 
+Finalement, pour permettre aux utilisateur d'accéder aux différents site et gérer l'accès aux différents sites, nous allons avoir besoin d'un logiciel de service de ressources web, aussi appelé Serveur HTTP ou Web.
 
 Ils nous faut donc : 
-* Un serveur
+* Un serveur (physique ou virtuel),
+* Un serveur HTTP,
+* Une base de donnée.
+
 ## Identification des choix architecturaux à poser :
    * Discussion des alternatives possibles
       * Pour le web : Positionnement et communication serveurs web / DB, utilisation éventuelle de proxy, ...
