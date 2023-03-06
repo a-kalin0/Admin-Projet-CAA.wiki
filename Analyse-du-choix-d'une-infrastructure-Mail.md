@@ -4,6 +4,8 @@
 
 ## Identification dans le cahier des charges des fonctionnalités et demandes liée au service
 
+Sur base du cahier de charge, les besoins suivants ont pu être trouvés :
+
 * Fournir une adresse mail à chacun des employés dans le format [nom.prenom@woodytoys.be](mailto:nom.prenom@woodytoys.be).
 * Disposer d'adresses mail génériques : [contact@woodytoys.be](mailto:contact@woodytoys.be) et [b2b@woodytoys.be](mailto:b2b@woodytoys.be).
 * Rediriger les mails envoyés à [contact@woodytoys.be](mailto:contact@woodytoys.be) vers la secrétaire de l'entreprise.
@@ -13,6 +15,8 @@
 * Les employés doivent être en mesure d'utiliser leur courrier électronique en déplacement ou à domicile.
 
 ## Identification des besoins techniques découlant de l'étape précédente
+
+Pour répondre aux besoins identifiés plus haut, il faudra mettre en place les éléments techniques suivants : 
 
 * Mise en place d'un système de messagerie électronique pour l'ensemble de l'entreprise.
 * Configuration de l'infrastructure de messagerie pour créer des adresses e-mail conformes au format [nom.prenom@woodytoys.be](mailto:nom.prenom@woodytoys.be).
