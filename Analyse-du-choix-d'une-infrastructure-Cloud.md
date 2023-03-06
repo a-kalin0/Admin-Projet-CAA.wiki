@@ -1,8 +1,10 @@
-# Étudiant : 
-# Groupe : 
+# Étudiant : Arthur Kalinowska
+# Groupe : 2TL1 - 1
 
 ## Identification des besoins fonctionnels pour l'hébergement des containers
+
 ## Identification des besoins techniques découlant de l'étape précédente
+
 ## Identification des choix architecturaux à poser :
    * Discussion des alternatives possibles
    * Justification du choix posé
@@ -15,3 +17,4 @@
 ## Synthèse de la solution finale et de son architecture : Description de l'ensemble et identification des éléments importants de l'infrastructure.
 ## Bibliographie 
 * Exemple : NOM PRENOM AUTEUR, "titre article", date de publication (N.A. si pas), lien url, dernière date de consultation
+* ALFA-SAFETY EXPERTS CLOUD ET DEVOPS, "Notre expertise Cloud", 2023, [lien url](https://www.alfa-safety.fr/hebergement-cloud/), 06/03/2023
