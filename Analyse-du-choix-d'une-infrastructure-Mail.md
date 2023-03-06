@@ -40,21 +40,21 @@ Dans le but de maintenir la cohérence avec la vision du projet, qui consiste à
 
 ## Liste des solutions logicielles
 
-* ### Identification des logiciel serveurs POP ou IMAP :
-  - **Dovecot** son but premier est d’assurer la sécurité. Il prend en charge l’IPv6 et se décrit comme facilement administrable et modulable.
-  - **Cyrus IMAP**, il est principalement destiné à la gestion d’un grand nombre de comptes de courrier électroniques.
-  - **Mercury**, il est très facile à installer et peut être configuré en moins d’une minute. Cependant, sa principale lacune est qu’il est recommandé de l’exécuter sur des serveurs Windows XP. Dans notre cas, nous ne le retiendrons pas comme candidat.
+* ### Identification des logiciel serveurs POP ou IMAP : [1]
+  - **Dovecot** son but premier est d’assurer la sécurité. Il prend en charge l’IPv6 et se décrit comme facilement administrable et modulable. [2]
+  - **Cyrus IMAP**, il est principalement destiné à la gestion d’un grand nombre de comptes de courrier électroniques. [3]
+  - **Mercury**, il est très facile à installer et peut être configuré en moins d’une minute. Cependant, sa principale lacune est qu’il est recommandé de l’exécuter sur des serveurs Windows XP. Dans notre cas, nous ne le retiendrons pas comme candidat. [4]
 
-* ### Tableau de comparaison des logiciel serveur POP ou IMAP :
+* ### Tableau de comparaison des logiciel serveur POP ou IMAP : [1]
 (a faire)
 
-* ### Identification des logiciel serveurs SMTP : 
-  - **Sendmail** est un logiciel très flexible, mais il est souvent critiqué pour sa lenteur, sa complexité et sa maintenance compliqué.
-  - **Exim**, il ne met pas les courriels en attente, ce qui peut entrainer un temps de traitement très long pour certains courriels.
-  - **PostFix**, il a été conçu comme une alternative à SendMail, mais il est plus simple à administrer et plus sécurisé.
-  - **Qmail**, il est similaire à Exim ou PostFix, mais il possède des commandes simples en respectant la règle du KISS, ce qui le rend efficace. De plus, il a été conçu pour être très sécurisé.
+* ### Identification des logiciel serveurs SMTP : [1]
+  - **Sendmail** est un logiciel très flexible, mais il est souvent critiqué pour sa lenteur, sa complexité et sa maintenance compliqué. [5]
+  - **Exim**, il ne met pas les courriels en attente, ce qui peut entrainer un temps de traitement très long pour certains courriels. [6]
+  - **PostFix**, il a été conçu comme une alternative à SendMail, mais il est plus simple à administrer et plus sécurisé. [7]
+  - **Qmail**, il est similaire à Exim ou PostFix, mais il possède des commandes simples en respectant la règle du KISS, ce qui le rend efficace. De plus, il a été conçu pour être très sécurisé. [8]
 
-* ### Tableau de comparaison des logiciel serveur SMTP :
+* ### Tableau de comparaison des logiciel serveur SMTP : [1]
 (a faire)
 
 * ### Choix du logiciel répondant au besoin client :
@@ -64,7 +64,7 @@ Dans le but de maintenir la cohérence avec la vision du projet, qui consiste à
         été 
         directement écartée, ne laissant plus que Cyrus IMAP et Dovecot comme options envisageables.
 
-        **_Avantages de Cyrus IMAP :_** 
+        **_Avantages de Cyrus IMAP :_** [3]
         * Son design de base de données offre une grande efficacité, évolutivité et facilité d'administration
         * Il permet la connexion à plusieurs boîtes mails différentes 
         * La gestion des permissions d'accès aux boîtes mails
@@ -72,7 +72,7 @@ Dans le but de maintenir la cohérence avec la vision du projet, qui consiste à
         **_Inconvénient de Cyrus IMAP :_**
         * Il peut être difficile à comprendre
 
-       **_Avantages de Dovecot :_**
+       **_Avantages de Dovecot :_** [9]
        * Faible maintenance une fois déployé
        * Faible utilisation de ressources
        * Ses outils de migration pour les boîtes mails
@@ -90,7 +90,7 @@ Dans le but de maintenir la cohérence avec la vision du projet, qui consiste à
          Puisque la lenteur est un défaut connu, Exim et Sendmail sont exclus de la liste des logiciels possibles pour la gestion des mails. Ainsi, seuls 
          qmail et Postfix seront retenu.
 
-       **_Avantages de Postfix :_**
+       **_Avantages de Postfix :_** [10]
        * Efficace et rapide avec une utilisation optimale des ressources
        * Une documentation de qualité incluant des exemples pratiques
        * Un développement actif avec des mises à jour régulières tous les 2 à 3 mois
@@ -100,7 +100,7 @@ Dans le but de maintenir la cohérence avec la vision du projet, qui consiste à
        * La configuration de Postfix est très complexe et peut prendre beaucoup de temps. Il n'est pas recommandé pour les configurations à mettre en 
          place rapidement
 
-       **_Avantages de qmail :_**
+       **_Avantages de qmail :_** [10]
        * Qmail a été conçu avec une priorité sur la sécurité
        * La gestion parallèle des mails permet d'augmenter la vitesse de traitement
        * La configuration est simple à mettre en place
@@ -127,3 +127,13 @@ Pour la gestion des mails, Woodytoys utilisera le serveur logiciel Postfix en ra
 
 ## Bibliographie 
 - Exemple : NOM PRENOM AUTEUR, "titre article", date de publication (N.A. si pas), lien url, dernière date de consultation
+[1] Wikipédia, Liste de serveurs de mail, version du 17 mai 2020, consulté le 06/03/2023
+[2] Wikipédia, Dovecot, version du 26 janvier 2021, consulté le 06/03/2023
+[3] Wikipédia, Cyrus IMAP server, version du 10 novembre 2022, consulté le 06/03/2023
+[4] Wikipédia, Mercury Mail Transport System, version du 4 novembre 2022, consulté le 06/03/2023
+[5] Wikipédia, Sendmail, version du 1 janvier 2022, consulté le 06/03/2023
+[6] Wikipédia, Exim, version du 9 avril 2022, consulté le 06/03/2023
+[7] Wikipédia, Postfix, version du 22 avril 2022, consulté le 06/03/2023
+[8] Wikipédia, qmail, version du 20 février 2023, consulté le 06/03/2023
+[9] stackoverflow, Difference between Dovecot and Cyrus, version du 02 octobre 2013, consulté le 06/03/2023
+[10] StackExchange, Do you use postfix or qmail and why, version du 15 juillet 2015, consulté le 06/03/2023 
