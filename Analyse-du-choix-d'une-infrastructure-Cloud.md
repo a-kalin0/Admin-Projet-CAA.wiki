@@ -29,11 +29,30 @@
      
 
 ## Choix des solutions d'hébergement
-   * Détermination des critères de choix en regard des besoins
+   * Détermination des critères de choix en regard des besoins  
+   1. Respect des démarches du développement durable (énorme enjeu)
+   2. Rapport qualité/prix correct  
+   3. Évolutivité de l'espace de stockage (pour ne pas en louer inutilement)  
+   4. Mise en place simple  
+   5. Haute sécurité  
+
    * Identification des solutions possibles
+   1. 
+   2.
+   3.
+   4.
+   5.
+   6.
+   7.
+
    * Classification des solutions identifiées en regard des critères, sur base d'éléments factuels référencés
+
    * Présentation du choix et justification de la solution sélectionnée
+   ==> Planet Hoster 
+
 ## Synthèse de la solution finale et de son architecture : Description de l'ensemble et identification des éléments importants de l'infrastructure.
+
+
 ## Bibliographie 
 * Exemple : NOM PRENOM AUTEUR, "titre article", date de publication ou de dernière modification (N.A. si pas), lien url, dernière date de consultation
 * [1] ALFA-SAFETY EXPERTS CLOUD ET DEVOPS, "Notre expertise Cloud", 2023, [lien url](https://www.alfa-safety.fr/hebergement-cloud/), 06/03/2023
