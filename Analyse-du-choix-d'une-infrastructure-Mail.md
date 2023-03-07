@@ -137,13 +137,13 @@ Pour la gestion des mails, Woodytoys utilisera le serveur logiciel Postfix en ra
 
 
 ## Bibliographie 
-* [1] Wikipédia, Liste de serveurs de mail (https://fr.wikipedia.org/wiki/Liste_de_serveurs_de_mail#Comparaison_des_serveurs_de_courrier), version du 17 mai 2020, consulté le 06/03/2023
-* [2] Wikipédia, Dovecot, version du 26 janvier 2021, consulté le 06/03/2023
-* [3] Wikipédia, Cyrus IMAP server, version du 10 novembre 2022, consulté le 06/03/2023
-* [4] Wikipédia, Mercury Mail Transport System, version du 4 novembre 2022, consulté le 06/03/2023
-* [5] Wikipédia, Sendmail, version du 1 janvier 2022, consulté le 06/03/2023
-* [6] Wikipédia, Exim, version du 9 avril 2022, consulté le 06/03/2023
-* [7] Wikipédia, Postfix, version du 22 avril 2022, consulté le 06/03/2023
-* [8] Wikipédia, qmail, version du 20 février 2023, consulté le 06/03/2023
-* [9] stackoverflow, Difference between Dovecot and Cyrus, version du 02 octobre 2013, consulté le 06/03/2023
-* [10] StackExchange, Do you use postfix or qmail and why, version du 15 juillet 2015, consulté le 06/03/2023 
+* [1] Wikipédia, [Liste de serveurs de mail](https://fr.wikipedia.org/wiki/Liste_de_serveurs_de_mail#Comparaison_des_serveurs_de_courrier), version du 17 mai 2020, consulté le 06/03/2023
+* [2] Wikipédia, [Dovecot](https://fr.wikipedia.org/wiki/Dovecot), version du 26 janvier 2021, consulté le 06/03/2023
+* [3] Wikipédia, [Cyrus IMAP server](https://en.wikipedia.org/wiki/Cyrus_IMAP_server), version du 10 novembre 2022, consulté le 06/03/2023
+* [4] Wikipédia, [Mercury Mail Transport System](https://en.wikipedia.org/wiki/Mercury_Mail_Transport_System), version du 4 novembre 2022, consulté le 06/03/2023
+* [5] Wikipédia, [Sendmail](https://fr.wikipedia.org/wiki/Sendmail), version du 1 janvier 2022, consulté le 06/03/2023
+* [6] Wikipédia, [Exim](https://fr.wikipedia.org/wiki/Exim), version du 9 avril 2022, consulté le 06/03/2023
+* [7] Wikipédia, [Postfix](https://fr.wikipedia.org/wiki/Postfix), version du 22 avril 2022, consulté le 06/03/2023
+* [8] Wikipédia, [qmail](https://fr.wikipedia.org/wiki/Qmail), version du 20 février 2023, consulté le 06/03/2023
+* [9] stackoverflow, [Difference between Dovecot and Cyrus](https://stackoverflow.com/questions/19130421/differences-between-dovecot-and-cyrus), version du 02 octobre 2013, consulté le 06/03/2023
+* [10] StackExchange, [Do you use postfix or qmail and why](https://serverfault.com/questions/126951/do-you-use-postfix-or-qmail-and-why), version du 15 juillet 2015, consulté le 06/03/2023 
