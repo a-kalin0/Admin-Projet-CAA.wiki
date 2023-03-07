@@ -59,14 +59,24 @@ Légende : **Géré par le fournisseur Cloud** / Géré par le client
 
    * Identification des solutions possibles [5][6][7][13]
    1. Digital Ocean 
-   2. Planet Hoster
-   3. O2Switch
-   4. Infomaniak
-   5. Ex2
-   6. Hostinger
-   7. LWS
-   8. pCloud
-   9. Google Drive
+   2. Planet Hoster  
+> Comme son nom l’indique, PlanetHoster est un hébergeur web tourné vers la préservation de notre planète et donc de l’environnement. En plus de la mise en place de pas mal d’actions écologiques, PlanetHoster propose un service de qualité, le tout à un prix abordable. [6]  
+   3. O2Switch  
+> Après avoir réalisé pas mal de recherches et de tests, o2switch nous semble être le meilleur hébergeur web écologique de 2023. En optant pour cet hébergeur web français, sachez tout d’abord que vous allez opter pour la simplicité. En effet, contrairement à la grande majorité de ses concurrents, o2switch ne propose qu’une seule offre d’hébergement web. L’écologie, ça passe aussi par la sobriété. [6]  
+   4. Infomaniak  
+> Infomaniak est un autre hébergeur à considérer si vous cherchez une entreprise écoresponsable. Bien que ce ne soit pas mis en avant au travers de son logo, son nom ou une offre dédiée, énormément de choses sont mises en place par l’hébergeur en 2023 (retrouvez plus de détails en fin de présentation). Infomaniak proposes des hébergements mutualisés et Cloud. Vous retrouverez des offres capables de répondre aux besoins d’un particulier tout comme une entreprise de grande taille. [6]  
+   5. Microsoft Azure  
+>
+   6. Hostinger  
+> Vous êtes à la recherche du meilleur hébergement Cloud en terme de rapport qualité/prix ? Si la réponse est oui, Hostinger est définitivement le prestataire à privilégier. L’entreprise basée en Lituanie dispose d’un grand nombre de datacenters à travers le monde (dont la majorité en Europe) et surtout, elle propose des plans répondant à tous les besoins, avec des prix défiants toute concurrence. [13]  
+   7. LWS  
+>LWS est au même titre que OVH, un hébergeur qui opère en France. L’ensemble de ses équipes sont basés à Paris, tout comme les serveurs de l’entreprise. Vous allez donc pouvoir profiter d’un service totalement français. [13]
+   8. pCloud  
+> Le meilleur stockage en ligne gratuit en 2023 est pCloud. Encore inconnu au bataillon il y a quelques années, il fait aujourd’hui figure de référence sur le marché du cloud. [5]  
+   9. Google Drive  
+> Dans ce classement de meilleurs stockages cloud gratuits de 2023, impossible de passer à côté de Google Drive. Mondialement connu, le service de stockage en ligne de Google est efficace et très simple à activer. Dès que vous avez un compte Gmail, Youtube ou Google, vous aurez accès à votre “Drive” dans lequel vous aurez, de base, un stockage en ligne gratuit de 15 Go. Contrairement à pCloud, celui-ci ne peut pas être augmenté en réalisant des tâches ou en partageant un lien de parrainage avec des amis. [5]  
+   10. AWS
+>  
 
    * Classification des solutions identifiées en regard des critères, sur base d'éléments factuels référencés
 
@@ -85,7 +95,7 @@ Légende : **Géré par le fournisseur Cloud** / Géré par le client
 * [5] PRESSECITRON, "Stockage en ligne gratuit : top 6 des meilleurs clouds vraiment gratuit en 2023", 2023, [lien URL](https://www.presse-citron.net/stockage-en-ligne/cloud-gratuit/), 06/03/2023
 * [6] PRESSECITRON, "Hébergeur web écologique : quel hébergement choisir ?", 2023, [lien url](https://www.presse-citron.net/hebergeur/ecologique/), 06/03/2023
 * [7] BACK4APP, "Qu'est ce que Digital Ocean", 2022, [lien url](https://blog.back4app.com/fr/quest-ce-que-digital-ocean/), 06/03/2023
-* [8] HASHDORK, "10 meilleures alternatives Heroku (gratuites, open source et premium)", 1/12/2022, [lien url](https://hashdork.com/fr/best-heroku-alternatives/), 06/03/2023
+* [8] EDWARD JONES, "AWS vs Azure : Comparaison des géants du cloud computing", 11/01/2023, [lien url](https://kinsta.com/fr/blog/aws-vs-azure/#pourquoi-aws-vs-azure), 07/03/2023
 * [9] RED HAT, "Le PaaS, qu'est-ce que c'est ?", 26/08/2022, [lien url](https://www.redhat.com/fr/topics/cloud-computing/what-is-paas), 06/03/2023
 * [10] RED HAT, "L'Iaas, qu'est-ce que c'est ?", 22/06/2022, [lien url](https://www.redhat.com/fr/topics/cloud-computing/what-is-iaas), 06/03/2023
 * [11] RED HAT, "Le SaaS, qu'est-ce que c'est ?", 25/03/2022, [lien url](https://www.redhat.com/fr/topics/cloud-computing/what-is-saas), 06/03/2023
