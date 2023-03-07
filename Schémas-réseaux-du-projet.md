@@ -10,7 +10,7 @@
 
 - Pares-feu : Pour la sécurité du réseau.
 
-- DMZ :
+- DMZ : Serveur web + Base de données, Serveur POP/IMAP et SMTP
 
 
 ## Schéma Infra 
