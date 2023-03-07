@@ -14,7 +14,7 @@
 ## Identification des choix architecturaux à poser : [4]
    * Discussion des alternatives possibles  
    1. IaaS (Infrastructure as a Service) : [10][15]  
-        
+      > L'IaaS (Infrastructure-as-a-Service), ou services d'infrastructure cloud, est une forme de cloud computing où l'infrastructure informatique est fournie aux utilisateurs finaux sur Internet. L'IaaS est généralement associée à l'informatique serverless.  
    2. CaaS (Contenair as a Service) : [12][15]  
         
    3. PaaS (Platform as a Service) : [9][15]  
