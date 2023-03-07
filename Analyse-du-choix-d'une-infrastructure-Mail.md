@@ -108,8 +108,7 @@ Qmail | Oui | Non| Non | Oui | Non | Non
        * La configuration est facilement compréhensible par les utilisateurs
 
        **_Désavantages de Postfix :_**
-       * La configuration de Postfix est très complexe et peut prendre beaucoup de temps. Il n'est pas recommandé pour les configurations à mettre en 
-         place rapidement
+       * La configuration de Postfix est très complexe et peut prendre beaucoup de temps
 
        **_Avantages de qmail :_** [10]
        * Qmail a été conçu avec une priorité sur la sécurité
