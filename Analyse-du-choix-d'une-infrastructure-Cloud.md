@@ -58,7 +58,8 @@ Légende : **Géré par le fournisseur Cloud** / Géré par le client
    5. Haute sécurité  
 
    * Identification des solutions possibles [5][6][7][13]
-   1. Digital Ocean 
+   1. Digital Ocean  
+> Digital Ocean est une solution de service en cloud populaire, dotée d’une infrastructure robuste et offrant de multiples services. Il est principalement utilisé pour l’hébergement d’applications et de sites web et est préféré par les utilisateurs en raison de sa facilité d’utilisation. Les centres de données Digital Ocean offrent un haut niveau de sécurité pour les applications. [7]
    2. Planet Hoster  
 > Comme son nom l’indique, PlanetHoster est un hébergeur web tourné vers la préservation de notre planète et donc de l’environnement. En plus de la mise en place de pas mal d’actions écologiques, PlanetHoster propose un service de qualité, le tout à un prix abordable. [6]  
    3. O2Switch  
@@ -66,7 +67,7 @@ Légende : **Géré par le fournisseur Cloud** / Géré par le client
    4. Infomaniak  
 > Infomaniak est un autre hébergeur à considérer si vous cherchez une entreprise écoresponsable. Bien que ce ne soit pas mis en avant au travers de son logo, son nom ou une offre dédiée, énormément de choses sont mises en place par l’hébergeur en 2023 (retrouvez plus de détails en fin de présentation). Infomaniak proposes des hébergements mutualisés et Cloud. Vous retrouverez des offres capables de répondre aux besoins d’un particulier tout comme une entreprise de grande taille. [6]  
    5. Microsoft Azure  
->
+>Azure est la plateforme de services cloud de Microsoft. Il offre des services d'hébergement cloud de base tels que des machines virtuelles, des services cloud avancés tels que le déploiement alimenté par le moteur Kubernetes, l'apprentissage automatique, des services de bot alimentés par l'IA, etc. [8]  
    6. Hostinger  
 > Vous êtes à la recherche du meilleur hébergement Cloud en terme de rapport qualité/prix ? Si la réponse est oui, Hostinger est définitivement le prestataire à privilégier. L’entreprise basée en Lituanie dispose d’un grand nombre de datacenters à travers le monde (dont la majorité en Europe) et surtout, elle propose des plans répondant à tous les besoins, avec des prix défiants toute concurrence. [13]  
    7. LWS  
@@ -76,7 +77,8 @@ Légende : **Géré par le fournisseur Cloud** / Géré par le client
    9. Google Drive  
 > Dans ce classement de meilleurs stockages cloud gratuits de 2023, impossible de passer à côté de Google Drive. Mondialement connu, le service de stockage en ligne de Google est efficace et très simple à activer. Dès que vous avez un compte Gmail, Youtube ou Google, vous aurez accès à votre “Drive” dans lequel vous aurez, de base, un stockage en ligne gratuit de 15 Go. Contrairement à pCloud, celui-ci ne peut pas être augmenté en réalisant des tâches ou en partageant un lien de parrainage avec des amis. [5]  
    10. AWS
->  
+> Amazon Web Services (AWS) est un fournisseur de services cloud qui utilise la propre infrastructure et l’expérience d’Amazon. Plutôt qu’une division de l’entreprise, comme Azure de Microsoft, AWS est une filiale d’Amazon.
+ AWS propose une large gamme de services cloud, de l’hébergement et du déploiement de base à l’analyse, la blockchain, l’apprentissage automatique, etc. [8]    
 
    * Classification des solutions identifiées en regard des critères, sur base d'éléments factuels référencés
 
