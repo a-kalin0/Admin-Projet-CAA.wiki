@@ -90,9 +90,9 @@ Légende : **Géré par le fournisseur Cloud** / Géré par le client
    ==> Niveau rapport qualité/prix : Les tops sont Hostinger, Planet Hoster, Infomaniak, Azure, AWS et les flops sont Google Drive et pCloud.  
    ==> Niveau évolutivité, simplicité et sécurité/fiabilité : Les tops sont Planet Hoster, Infomaniak, Azure, AWS et Hostinger tandis que les flops sont Google Drive et pCloud.  
 
-   * Présentation du choix et justification de la solution sélectionnée
-   ==> Planet Hoster : Au regard des différents critères de l'entreprise, Planet Hoster semble être le plus approprié pour l'hébergement cloud.
-   ==> Ci dessous, un avis de test ainsi que le test complet sur ce lien : [ici](https://www.presse-citron.net/hebergeur/planethoster/) 
+   * Présentation du choix et justification de la solution sélectionnée  
+   ==> Planet Hoster : Au regard des différents critères de l'entreprise, Planet Hoster semble être le plus approprié pour l'hébergement cloud.  
+   ==> Ci dessous, un avis de test ainsi que le test complet sur ce lien : [ici](https://www.presse-citron.net/hebergeur/planethoster/)  
 
 ![image](https://user-images.githubusercontent.com/114411228/223373636-f5904b2b-13a8-4f77-9a35-38693937ea1f.png)
 
