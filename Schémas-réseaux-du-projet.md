@@ -4,6 +4,14 @@
 
 ### Explication et justification
 
+- Intranet  : 
+
+- Employés : Zone public dédié aux employés de Woodytoys.
+
+- Pares-feu : Pour la sécurité du réseau.
+
+- DMZ : 
+
 ## Schéma Infra 
 
 ![image](https://user-images.githubusercontent.com/114411228/223449122-cded5786-c063-432c-a26a-9522748e7663.png)
