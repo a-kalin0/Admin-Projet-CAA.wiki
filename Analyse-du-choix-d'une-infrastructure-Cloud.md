@@ -52,6 +52,7 @@ Légende : **Géré par le fournisseur Cloud** / Géré par le client
 
    * Traduction du choix d'architecture en schéma réseau  
      
+     [lien url](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Schémas-réseaux-du-projet#schéma-infra)
 
 ## Choix des solutions d'hébergement
    * Détermination des critères de choix en regard des besoins [1][2][3][4]
