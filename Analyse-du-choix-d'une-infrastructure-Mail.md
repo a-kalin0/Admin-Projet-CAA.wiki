@@ -35,7 +35,7 @@ Dans le but de maintenir la cohérence avec la vision du projet, qui consiste à
   - Le logiciel prendra en charge l'IPv6 afin de permettre une éventuelle migration vers des serveurs ne supportant que ce protocole à l'avenir.
   - Les employés auront le choix de la manière dont ils souhaitent consulter leurs courriels grâce au support des deux protocoles.
 
-* ### Critère POP/IMAP : 
+* ### Critère SMTP : 
   - Étant donné que l'entreprise ne fournit que des courriels à ses employés, il ne sera pas nécessaire d'utiliser un logiciel spécialisé dans la gestion de grandes quantités de comptes courriels sur le serveur. En effet, une telle caractéristique pourrait être préjudiciable car elle pourrait consommer des ressources supplémentaires inutilement.
 
 ## Liste des solutions logicielles
