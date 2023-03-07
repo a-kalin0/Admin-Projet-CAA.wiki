@@ -44,7 +44,11 @@ Légende : **Géré par le fournisseur Cloud** / Géré par le client
 
 
    * Justification du choix posé  
-     ==> CaaS : 
+     ==> CaaS : Étant donné que l'on travaille avec des conteneurs pour utiliser les différents services, l'utilisation d'un CaaS pour le Cloud semble plus que logique. Comme vu plus haut, le fournisseur Cloud s'occupe du réseau, du stockage, de la gestion des serveurs, de la virtualisation, des conteneurs, etc... De plus, ce type d'architecture répond parfaitement aux critères du développement durable ainsi qu'à ceux du Cahier de Charges du projet. [14]
+    ==> Image tirée de la source numéro 14 représentant les différents avantages du CaaS
+    
+![image](https://user-images.githubusercontent.com/114411228/223367367-ffb8c9a3-bca2-4d5c-868a-c260bc2d22d5.png)
+
 
    * Traduction du choix d'architecture en schéma réseau  
      
