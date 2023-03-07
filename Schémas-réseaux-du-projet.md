@@ -21,4 +21,6 @@
 
 ==> Même chose que le schéma Woodytoys mais version Cloud
 
+==> A CORRIGER !!! PAS "serveurs" mais "conteneurs" 
+
 - Auteurs des deux schémas : Arthur Kalinowska et Anthony Iv.
