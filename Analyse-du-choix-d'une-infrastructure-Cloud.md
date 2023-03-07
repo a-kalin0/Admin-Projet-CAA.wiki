@@ -99,6 +99,7 @@ Légende : **Géré par le fournisseur Cloud** / Géré par le client
 
 ## Synthèse de la solution finale et de son architecture : Description de l'ensemble et identification des éléments importants de l'infrastructure.
 
+Le choix final se porte donc sur Planet Hoster comme hébergeur cloud qui n'est certes pas aussi populaire que Azure et AWS, mais qui respecte déjà des engagements écologiques là où les grosses sociétés sont à la peine pour le moment. Il offre aussi une migration gratuite, ce qui peut être un plus pour des petites entreprises. Enfin, les CaaS offrent une légèreté et une facilité de migration qui n'est pas à négliger dans le cadre de Woodytoys.
 
 ## Bibliographie 
 * Exemple : NOM PRENOM AUTEUR, "titre article", date de publication ou de dernière modification (N.A. si pas), lien url, dernière date de consultation
