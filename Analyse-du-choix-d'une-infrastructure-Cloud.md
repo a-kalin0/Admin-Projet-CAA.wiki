@@ -26,6 +26,22 @@
  préfèrent une gestion plus simple des coûts par les coûts d'exploitation (OpEx), plutôt que par les dépenses d'investissement (CapEx),
  rencontrent des problèmes relativement courants,
  privilégient les modèles de souscription pour les logiciels.  
+   * Comparaison entre ces 4 solutions possibles
+
+IaaS | CaaS | PaaS | SaaS
+-----|------|------|-----
+Data|Data|Data|**Data**
+Application|Application|Application|**Application**
+Runtime|Runtime|**Runtime**|**Runtime**
+Container Tech|**Container Tech**|**Container Tech**|**Container Tech**
+Operating System|**Operating System**|**Operating System**|**Operating System**
+**Virtualization**|**Virtualization**|**Virtualization**|**Virtualization**
+**Servers**|**Servers**|**Servers**|**Servers**
+**Storage**|**Storage**|**Storage**|**Storage**
+**Network**|**Network**|**Network**|**Network**
+
+Légende : **Géré par le fournisseur Cloud** / Géré par le client 
+
 
    * Justification du choix posé  
      ==> CaaS : 
