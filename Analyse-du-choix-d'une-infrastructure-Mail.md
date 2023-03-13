@@ -148,6 +148,20 @@ Pour la consultation des mails, Woodytoys utilisera le serveur logiciel Dovecot,
 
 Pour la gestion des mails, Woodytoys utilisera le serveur logiciel Postfix en raison de sa popularité, de ses mises à jour fréquentes, de son support pour IPv6, ainsi que de sa faible consommation de ressources, ce qui correspond à l'engagement de l'entreprise en matière de développement durable.
 
+### Les étapes de configuration : 
+
+Dovecot :
+
+* limiter la taille des mails
+* Configurer l'authentification
+* Limiter les interfaces d'écoute
+* Activer le chiffrement SSL
+* Autoriser les ports sur le pare-feu
+
+Postfix : 
+* Modifier les ports pour permettre le trafic sortant
+* Définir les adresses de redirection (email forwarding)
+* Autoriser le pare-feu avec les ports nécessaires 
 
 ## Bibliographie 
 * [1] Wikipédia, [Liste de serveurs de mail](https://fr.wikipedia.org/wiki/Liste_de_serveurs_de_mail#Comparaison_des_serveurs_de_courrier), version du 17 mai 2020, consulté le 06/03/2023
