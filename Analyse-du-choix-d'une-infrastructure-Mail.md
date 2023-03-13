@@ -38,6 +38,20 @@ Dans le but de maintenir la cohérence avec la vision du projet, qui consiste à
 * ### Critère SMTP : 
   - Étant donné que l'entreprise ne fournit que des courriels à ses employés, il ne sera pas nécessaire d'utiliser un logiciel spécialisé dans la gestion de grandes quantités de comptes courriels sur le serveur. En effet, une telle caractéristique pourrait être préjudiciable car elle pourrait consommer des ressources supplémentaires inutilement.
 
+* ### Implication des 2 serveurs mail :
+
+En séparant les services de gestion et la consultation des mails, cela pourrait :
+
+1. Répartir la charge de "travail" : Si le service mail est très utilisé, la séparation des deux services peut permettre de répartir la charge entre les deux serveurs, ce qui peut améliorer les performances globales du système.
+
+2. Simplifier la gestion : La séparation des deux services peut faciliter la gestion et la maintenance du système. Par exemple, il est plus facile de mettre à jour ou de réparer un seul serveur à la fois plutôt que de devoir tout faire en même temps.
+
+3. Un coût supplémentaire : La séparation des deux services implique la création et la gestion de deux serveurs distincts, ce qui peut entraîner des coûts supplémentaires en termes d'infrastructure et de personnel.
+
+* ### Stockage des mails :
+
+* ### Authentification des utilisateurs : 
+
 ## Liste des solutions logicielles
 
 * ### Identification des logiciel serveurs POP ou IMAP : [1]
