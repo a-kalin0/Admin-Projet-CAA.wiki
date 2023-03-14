@@ -2,15 +2,19 @@
 
 ![image](https://user-images.githubusercontent.com/114411228/225030746-a57c550b-b834-4aa3-9a89-6dc01cb8470f.png)
 
+* Auteurs : Arthur Kalinowska et Anthony Iv  
+
 ### Explication et justification
 
-- DMZ_1 : Serveurs mail, web et résolveur. Accessbiles depuis l'extérieur de l'entreprise.  
-- DMZ_2 : DB. En dehors de la DMZ_1 pour des raisons de sécurité et ainsi éviter des attaques de type injection de requêtes.  
-- Intranet : Serveurs web interne et SOA.  
-- LAN : Réseau local avec 6 sous-réseaux (30 adresses ip disponibles dans chaque sous-réseau).  
+Pour le schéma réseau de Woodytoys, nous sommes partis sur les choix suivants :  
+
+- DMZ_1 : Cette zone contient les serveurs mail, web et le résolveur. Elle est accessbile depuis l'extérieur de l'entreprise étant donné que c'est une zone publique.  
+- DMZ_2 : Cette zone contient la base de données de l'entreprise Woodytoys. Elle est située en dehors de la DMZ_1 pour des raisons de sécurité et pour ainsi éviter des attaques de type injection de requêtes qui pourraient permettre à des personnes malveillantes de récupérer des données sensibles sur les clients de Woodytoys.  
+- Intranet : Cette zone contient le serveur web interne et le SOA.  
+- LAN : C'est un réseau local composé de 6 sous-réseaux (30 adresses ip disponibles dans chaque sous-réseau).  
 - Firewalls :  
-   * Le premier pour isoler Internet et la DMZ_1 et ainsi filtrer le trafic externe pour éviter des attaques par Internet.  
-   * Le second pour isoler l'intranet et le LAN. Il permet aussi de protéger la DB. 
+   * Le premier pare-feu sert à isoler Internet et la DMZ_1 et ainsi filtrer le trafic externe pour éviter des attaques par Internet.  
+   * Le second pare-feu permet d'isoler l'intranet et le LAN. Il permet aussi de protéger la DB. C'est un ajout de sécurité non-négligeable.
 
 
 ## Schéma Infra 
