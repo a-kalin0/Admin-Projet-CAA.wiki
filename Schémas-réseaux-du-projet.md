@@ -9,7 +9,7 @@
 Pour le schéma réseau de Woodytoys, nous sommes partis sur les choix suivants :  
 
 - DMZ_1 : Cette zone contient les serveurs mail, web et le résolveur. Elle est accessible depuis l'extérieur de l'entreprise étant donné que c'est une zone publique.  
-- DMZ_2 : Cette zone contient la base de données de l'entreprise Woodytoys. Elle est située en dehors de la DMZ_1 pour des raisons de sécurité et pour ainsi éviter des attaques de type injection de requêtes qui pourraient permettre à des personnes malveillantes de récupérer des données sensibles sur les clients de Woodytoys.  
+- DMZ_2 : Cette zone contient la base de données de l'entreprise Woodytoys. Elle est située en dehors de la DMZ_1 pour des raisons de sécurité et pour ainsi éviter des attaques qui pourraient permettre à des personnes malveillantes de récupérer des données sensibles sur les clients de Woodytoys.  
 - Intranet : Cette zone contient le serveur web interne et le SOA. Une autre raison du fait qu'on a pas mit la base de données dans la zone intranet et que si la basse de données crash cela affectera pas les autres serveurs.
 - LAN : C'est un réseau local composé de 6 sous-réseaux (30 adresses ip disponibles dans chaque sous-réseau).  
 - Firewalls :  
