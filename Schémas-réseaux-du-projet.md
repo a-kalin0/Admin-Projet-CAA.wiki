@@ -1,6 +1,6 @@
 ## Schéma Woodytoys
 
-![image](https://user-images.githubusercontent.com/114411228/223445229-ffde9910-7554-491d-93b5-a16070807fbc.png)
+![image](https://user-images.githubusercontent.com/114411228/225030746-a57c550b-b834-4aa3-9a89-6dc01cb8470f.png)
 
 ### Explication et justification
 
