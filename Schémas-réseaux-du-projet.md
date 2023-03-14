@@ -1,6 +1,6 @@
 ## Schéma Woodytoys
 
-![image](https://user-images.githubusercontent.com/114411228/225030746-a57c550b-b834-4aa3-9a89-6dc01cb8470f.png)
+![image](https://user-images.githubusercontent.com/114411228/225039412-c667af9f-696b-44dc-aa27-876b631ede4f.png)
 
 * Auteurs : Arthur Kalinowska et Anthony Iv  
 
