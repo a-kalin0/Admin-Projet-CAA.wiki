@@ -14,7 +14,7 @@
 ## Identification des choix architecturaux à poser : [4]
    * Discussion des alternatives possibles  
    1. IaaS (Infrastructure as a Service) : [10][15]  
-      > L'IaaS (Infrastructure-as-a-Service), ou services d'infrastructure cloud, est une forme de cloud computing où l'infrastructure informatique est fournie aux utilisateurs finaux sur Internet. L'IaaS est généralement associée à l'informatique serverless.  
+    L'IaaS permet aux utilisateurs de gérer son infrastructure de manière flexible et simple. 
    2. CaaS (Contenair as a Service) : [12][15]  
       > Les conteneurs en tant que service (CaaS) sont un service cloud qui permet la gestion et le déploiement des applications au moyen d'une abstraction basée sur les conteneurs. Il est possible de déployer le CaaS sur site ou dans un cloud. Le CaaS aide surtout les développeurs à créer des applications conteneurisées plus sécurisées et évolutives. Les utilisateurs peuvent acheter uniquement les ressources nécessaires (capacités de planification, équilibrage de charge, etc.), et ainsi économiser et gagner en efficacité.
   
