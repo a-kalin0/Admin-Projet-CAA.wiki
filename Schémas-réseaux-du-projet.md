@@ -4,13 +4,13 @@
 
 ### Explication et justification
 
-- Intranet  : Connexion en http et https. Http car uniquement l'entreprise peut s'y connecter donc pas de risque normalement. 
-
-- Employés : Zone public dédié aux employés de Woodytoys.
-
-- Pares-feu : Pour la sécurité du réseau.
-
-- DMZ : Serveur web + Base de données, Serveur POP/IMAP et SMTP
+- DMZ_1 : Serveurs mail, web et résolveur. Accessbiles depuis l'extérieur de l'entreprise.  
+- DMZ_2 : DB. En dehors de la DMZ_1 pour des raisons de sécurité et ainsi éviter des attaques de type injection de requêtes.  
+- Intranet : Serveurs web interne et SOA.  
+- LAN : Réseau local avec 6 sous-réseaux (30 adresses ip disponibles dans chaque sous-réseau).  
+- Firewalls :  
+   * Le premier pour isoler Internet et la DMZ_1 et ainsi filtrer le trafic externe pour éviter des attaques par Internet.  
+   * Le second pour isoler l'intranet et le LAN. Il permet aussi de protéger la DB. 
 
 
 ## Schéma Infra 
