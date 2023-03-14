@@ -19,6 +19,8 @@ Pour le schéma réseau de Woodytoys, nous sommes partis sur les choix suivants 
 
 ## Schéma Infra 
 
+MISE A JOUR A VENIR
+
 ![image](https://user-images.githubusercontent.com/114411228/223449122-cded5786-c063-432c-a26a-9522748e7663.png)
 
 ### Explication et justification 
