@@ -19,27 +19,43 @@
 
 - Microsoft Azure
 
+**Avantages**
+
+**Inconvénients**
 
 - Amazon AWS
 
+**Avantages**
+
+**Inconvénients**
 
 - Digital Ocean 
 
+Digital Ocean est une solution populaire de services en cloud dotée d’une infrastructure robuste et qui fournit de multiples services tels que des machines virtuelles, des équilibreurs de charge, des bases de données, des outils pour les développeurs, etc.
+
+**Avantages**
+
+**Inconvénients**
 
 - Planet Hoster
 
+**Avantages**
+
+**Inconvénients**
 
 - Hostinger
 
+**Avantages**
 
+**Inconvénients**
 
-   * Justification du choix posé  
+* Justification du choix posé  
 
     
 
 
 
-   * Traduction du choix d'architecture en schéma réseau  
+* Traduction du choix d'architecture en schéma réseau  
      
      [lien url](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Schémas-réseaux-du-projet#schéma-infra)
 
