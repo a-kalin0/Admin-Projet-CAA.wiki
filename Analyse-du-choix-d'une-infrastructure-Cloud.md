@@ -19,15 +19,52 @@
 
 - Microsoft Azure
 
+Il a été lancé le 1er février 2010, soit nettement plus tard que son principal concurrent, AWS. Azure est un service de cloud computing créé par Microsoft pour déployer, construire, tester et gérer des services et des applications par le biais des centres de données Microsoft. Il prend en charge différents langages de programmation, frameworks et outils, y compris des logiciels et systèmes tiers et spécifiques à Microsoft.
+Il est gratuit au départ et suit un modèle de paiement à l’utilisation, ce qui signifie que vous ne payez que pour les services que vous choisissez.
+Azure prend en charge plusieurs langages de programmation, notamment [Java](https://mobiskill.fr/emploi/developpeur-java/), [Node Js](https://mobiskill.fr/emploi/developpeur-node-js/) et [C#](https://mobiskill.fr/emploi/developpeur-c-2/).
+Un autre avantage d’Azure est le nombre de centres de données qu’il possède dans le monde. Il existe 42 centres de données Azure répartis dans le monde entier, ce qui représente le nombre le plus élevé de centres de données pour une plateforme de cloud computing.
+
 **Avantages**
 
+– Sur le plan économique
+Le stockage et la gestion des données nécessitent souvent une infrastructure informatique et des moyens humains coûteux pour l’entreprise. Cela est d’autant plus vrai lorsque la quantité de données est importante, car cette situation implique l’acquisition de centres de données et de serveur s. En outre, la gestion d’un centre de données exige également des mises à jour régulières du serveur, une surveillance constante de la température des appareils de stockage, ainsi qu’une consommation électrique élevée. Aussi, le choix de l’externalisation du stockage des données en mode SaaS permet à l’entreprise de diminuer certains coûts de façon substantielle. A cet égard, Azure propose des prix particulièrement attractifs pour les entreprises, ceux-ci étant adaptés notamment en fonction de la quantité de stockage et du type de services utilisés.
+
+– Sur le plan de la sécurité
+Azure porte une attention particulière aux questions de sécurité des données, dans un contexte de plus en plus exposé au piratage et aux contraintes normatives ([RGPD](https://www.cnil.fr/fr/rgpd-de-quoi-parle-t-on)). La société figure d’ailleurs comme le leader en matière de sécurité par rapport à ses principaux concurrents, en proposant une protection à plusieurs niveaux. C’est sans doute pourquoi, les institutions publiques françaises ont choisi de confier l’hébergement des données de santé à Microsoft Azure. Par ailleurs, les données conservées dans le cloud ne sont pas exposées aux risques inhérents à la gestion locale dans l’entreprise, comme les virus ou l’absence de sauvegarde sur le disque dur.
+
+– Sur le plan qualitatif
+Azure est également réputé pour la disponibilité et la qualité de de service. L’entreprise affiche en ce sens un score de 99,95 % en matière de « [Service Level Agreement](https://www.cio.com/article/2438284/outsourcing-sla-definitions-and-solutions.html) » (SLA), c’est-à-dire en ce qui concerne le niveau de qualité de service contractuellement exigé. Celui-ci est proche de la perfection, ce qui explique la montée en puissance de la firme.
+
+– Sur le plan pratique
+Outre le stockage des données permis par le cloud computing, Azure propose aussi d’autres services en lien avec les technologies propriétaires de Microsoft ou non. Ainsi, on trouve des services de networking, d’analyses de données, ou encore d’intégration, de développement mobile et web.
+
 **Inconvénients**
+
+Si Azure présente de nombreux avantages, la solution n’est cependant pas exempte d’inconvénients. Le premier, qui n’est pas propre à Microsoft Azure mais à toutes les plateformes cloud, tient à la dépendance à une connexion internet. Une absence ou une mauvaise connexion sont susceptibles d’altérer l’accès aux données ou aux services et, par conséquent, de porter atteinte à la bonne marche de l’entreprise. Le second inconvénient relève de l’expertise nécessaire au fonctionnement des éléments mobiles. Celui-ci peut être néanmoins surmonté en confiant la gestion du mode SaaS aux partenaires de Microsoft Azure. Enfin, le dernier inconvénient, et non des moindre, concerne la sécurité des données. L’externalisation du stockage des données confère au prestataire un accès illimité aux données stockées. Toutefois, ce risque s’amenuise devant les contraintes réglementaires et les obligations contractuelles du prestataire.
+
+A la pesée avantages/inconvénients, les bénéfices de cette plateforme cloud dominent. C’est notamment la simplicité de la migration vers un mode SaaS qui séduira en premier lieu les éditeurs de logiciels, comme par exemple Lascom avec son [offre PLM Lascom Lime Cloud sous Microsoft Azure](https://www.lascom.fr/lascom-lime-cloud-un-plm-sous-microsoft-azure/). De nombreux logiciels peuvent en effet être hébergés et fonctionner sur Azure, permettant ainsi d’accélérer le lancement de projets clients. De nombreux cabinets de conseil comme ATEXO, mc²i ou Projexion peuvent aussi [accompagner les entreprises autour de ces enjeux IT](https://www.projexion.com/metier/conseil-systeme-information/).
 
 - Amazon AWS
 
+Amazon Web Services ou AWS (abréviation) est un fournisseur de services en cloud populaire qui offre des services à la demande, tels que le calcul, le stockage, la mise en réseau, la sécurité, les bases de données, etc., accessibles par Internet dans le monde entier, sans que l’utilisateur ait à gérer ou à surveiller ces ressources. Il est également polyvalent, sûr et fiable et est le plus recherché sur le marché en matière de cloud computing et de compétences matérielles. La raison principale en est la portée du marché d’Amazon Web Services, la qualité des services et du support qu’il fournit et les avantages qu’il offre.
+Il est un leader mondial en termes de part de marché du cloud public et fournit des solutions de cloud dans 245 pays différents à travers le monde.  Il fournit plus de 200 services de cloud computing, qui touchent des domaines tels que l’informatique, la santé, la sécurité, l’environnement, l’éducation et la santé.
+
 **Avantages**
 
+Le fait qu’AWS possède plus de 10 ans d’expérience dans le cloud computing garantit de nombreux avantages de la plate-forme. Pas pour rien, de nombreuses organisations renommées confient leurs données, projets, analyses, rapports et même toute leur infrastructure à ce service. Les principaux avantages d’AWS sont:
+
+Le réseau le plus large dans les centres de données du monde entier: il offre une grande fiabilité et sécurité dans ses services et dans l’infrastructure réseau qu’il propose à ses clients. Sa vaste expérience a également permis à la gamme de services qu’elle propose d’être beaucoup plus large que celle d’autres plates-formes similaires.
+Excellente flexibilité pour les projets de développement: quel que soit le type de produit, de projet ou de solution que vous devez intégrer dans votre équipe de travail ou votre entreprise, vous trouverez dans AWS tous les services nécessaires pour le réaliser. Les outils sont très adaptables et faciles à personnaliser en fonction des besoins de chaque environnement.
+Faible coût et opportunité d’économies: en n’ayant pas à investir dans la maintenance et la rénovation du matériel et des logiciels, vous pouvez vous concentrer sur les objectifs fondamentaux de votre entreprise ou organisation. De plus, AWS ne facture que l’utilisation des services et est évolutif, par exemple les prix et les fonctionnalités proposés par Amazon Elastic Compute Cloud.
+
 **Inconvénients**
+
+
+Bien que le potentiel d’AWS soit vraiment grand, il existe des cas dans lesquels les services, la structure de travail et la gestion de la plate-forme peuvent être négatifs. Par conséquent, en tenant compte des caractéristiques de votre entreprise, organisation ou projet, vous devez prendre en compte les inconvénients suivants que vous pourriez avoir lors de la migration vers le cloud AWS.
+
+Très compliqué pour les utilisateurs inexpérimentés: si vous souhaitez effectuer des tâches simples ou créer un logiciel par vous-même et que vous n’avez aucune expérience, AWS n’est pas la meilleure option pour vous. Les outils sont un peu compliqués pour les utilisateurs débutants, dans ces cas il vaut mieux décider de créer un compte sur Google Cloud , ses outils sont plus faciles à utiliser.
+Il n’est pas adapté à des environnements spécifiques: étant une plateforme aussi grande et variée, il est très facile de se perdre dans la quantité de services proposés et de laisser de côté le travail, le projet ou les besoins de l’entreprise. Si vous recherchez une plate-forme avec des outils pour les environnements réglementés, AWS n’est pas la plus adaptée.
+Budget et planification des coûts difficiles: si dans certains cas, les frais d’utilisation peuvent être un avantage, dans d’autres non. Lorsque la planification des coûts est stricte, il peut être très difficile de déterminer le montant total des frais pour les services achetés , en particulier lorsque le flux de travail est plus intense.
 
 - Digital Ocean 
 
@@ -45,13 +82,59 @@ Digital Ocean est une solution populaire de services en cloud dotée d’une inf
 
 **Avantages**
 
+Respect de l'environnement durable : 
+
+Plutôt que de faire de longues phrases, nous vous proposons un listing des différentes mesures qui permettent de qualifier PlanetHoster d’hébergeur web vert :
+
+Énergie provenant à 100% de barrages hydroélectriques pour alimenter son datacenter canadien
+Utilisation d’énergies renouvelables pour l’alimentation de ses datacenters situés en France et en Suisse
+Sélection des serveurs en fonction de leur efficacité énergétique
+Éclairage LED dans les bureaux
+Tri sélectif et bureau sans papiers
+Dons à des organismes et associations caritatives
+Incitation des employés de l’entreprise au covoiturage ou à l’utilisation d’un moyen de déplacement écoresponsable (vélo, transports en commun)
+
+Service Clientèle : 
+
+Sécurité et fiabilité : 
+
+Optimisation : 
+
 **Inconvénients**
+
+Prix : 
 
 - Hostinger
 
+Les formules d’hébergement Cloud de Hostinger sont aussi faciles et simples à utiliser que leurs options d’hébergement partagé, mais elles sont dotées de fonctionnalités plus puissantes. Il semble qu’ils aient combiné les meilleures caractéristiques des VPS et de l’hébergement partagé pour créer leurs super formules d’hébergement Cloud.
+
+Vous bénéficierez d’une sauvegarde quotidienne gratuite, d’un SSL gratuit à vie, d’une protection Cloudflare intégrée, d’une adresse IP dédiée… bref, de tout ce dont vous avez besoin. Avec leur support dédié disponible 24h/24 et 7j/7, vous n’aurez pratiquement pas à vous soucier du back-end, car Hostinger s’occupera de tout ça à votre place.
+
 **Avantages**
 
+Rapidité : 
+
+Disponibilité : 
+
+Service clientèle : 
+
+Prix : 
+
+https://www.bitcatcha.fr/hebergeur/hostinger/
+
 **Inconvénients**
+
+1. Pas de sauvegarde quotidienne
+
+L’absence de cette fonctionnalité m’a littéralement brisé le cœur et m’a fait verser une petite larme. Nous étions tellement habitués à des sauvegardes quotidiennes avec les autres hébergeurs web que cela nous a procuré une sensation d’insécurité
+
+Cette fonctionnalité est gratuite, mais uniquement lorsque l’on choisit leur formule d’hébergement partagé Business (qui coûte plus cher, évidemment) ou bien elle peut être achetée au prix de 0,99 €/mois. C’est dommage qu’elle ne soit pas gratuite avec la formule d’hébergement partagé Premium, mais voyez les choses ainsi : les prix de lancement de Hostinger sont déjà les plus bas du marché. Ils méritent de gagner un peu plus d’argent grâce à certaines fonctionnalités.
+
+Si vous ne voulez pas payer plus cher pour les services de sauvegarde, rassurez-vous: Hostinger fournit une sauvegarde hebdomadaire gratuite pour tous ses comptes.
+
+Ce n’est pas aussi bien qu’une sauvegarde quotidienne, mais c’est déjà ça et … c’est gratuit.
+
+
 
 * Justification du choix posé  
 
