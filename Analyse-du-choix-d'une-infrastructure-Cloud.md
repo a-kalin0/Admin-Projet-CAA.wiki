@@ -6,10 +6,13 @@
 - Le service Cloud doit pouvoir héberger les conteneurs des différents services. 
 - Le service Cloud doit respecter les démarches du développement durable.
 - Le service Cloud doit être flexible pour la migration de données et sécurisé.
+- Le servide Cloud peut-être composé de 2 parties : 
+   - Une partie publique.
+   - Une partie privée pour les employés de l'entreprise uniquement.
 
 ## Identification des besoins techniques découlant de l'étape précédente 
 
-1. Hébergement de conteneurs : Besoin d'une infrastructure cloud compatible avec des technologies de conteneurisation telles que Docker. Cela peut se faire via une architecture de type CaaS (Containers as a Service).  
+1. Hébergement de conteneurs : Besoin d'une infrastructure cloud compatible avec des technologies de conteneurisation telles que Docker. Cela peut se faire via une architecture de type CaaS (Containers as a Service) ou des VPS (Virtual Private Server).  
 2. Respect des démarches du développement durable : Besoin d'une infrastructure cloud responsable par rapport à l'environnement, chose importante à prendre en compte actuellement.    
 3. Flexibilité et sécurité : Besoin d'une infrastructure cloud avec une haute sécurité et facilitant la migration de données. 
 
@@ -17,6 +20,30 @@
 ## Identification des choix architecturaux à poser : [4]
    * Discussion des alternatives possibles  
 
+1. VPS
+
+2. CaaS
+
+* Justification du choix posé  
+
+    
+
+
+
+* Traduction du choix d'architecture en schéma réseau  
+     
+     [lien url](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Schémas-réseaux-du-projet#schéma-infra)
+
+## Choix des solutions d'hébergement
+   * Détermination des critères de choix en regard des besoins [1][2][3][4]
+   1. Respect des démarches du développement durable (énorme enjeu)
+   2. Rapport qualité/prix correct  
+   3. Évolutivité de l'espace de stockage (pour ne pas en louer inutilement)  
+   4. Mise en place simple  
+   5. Haute sécurité  
+
+   * Identification des solutions possibles [5][6][7][13]
+   
 - Microsoft Azure
 
 Il a été lancé le 1er février 2010, soit nettement plus tard que son principal concurrent, AWS. Azure est un service de cloud computing créé par Microsoft pour déployer, construire, tester et gérer des services et des applications par le biais des centres de données Microsoft. Il prend en charge différents langages de programmation, frameworks et outils, y compris des logiciels et systèmes tiers et spécifiques à Microsoft.
@@ -134,28 +161,6 @@ Si vous ne voulez pas payer plus cher pour les services de sauvegarde, rassurez-
 
 Ce n’est pas aussi bien qu’une sauvegarde quotidienne, mais c’est déjà ça et … c’est gratuit.
 
-
-
-* Justification du choix posé  
-
-    
-
-
-
-* Traduction du choix d'architecture en schéma réseau  
-     
-     [lien url](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Schémas-réseaux-du-projet#schéma-infra)
-
-## Choix des solutions d'hébergement
-   * Détermination des critères de choix en regard des besoins [1][2][3][4]
-   1. Respect des démarches du développement durable (énorme enjeu)
-   2. Rapport qualité/prix correct  
-   3. Évolutivité de l'espace de stockage (pour ne pas en louer inutilement)  
-   4. Mise en place simple  
-   5. Haute sécurité  
-
-   * Identification des solutions possibles [5][6][7][13]
-   
 
    * Classification des solutions identifiées en regard des critères, sur base d'éléments factuels référencés
 
