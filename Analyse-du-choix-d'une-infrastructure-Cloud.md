@@ -68,7 +68,7 @@ Les conteneurs créent des environnements cohérents dans lesquels vous pouvez d
 
 ==> CaaS : Étant donné que l'on travaille avec des conteneurs pour utiliser les différents services, l'utilisation d'un CaaS pour le Cloud semble plus que logique. Comme vu plus haut, le fournisseur Cloud s'occupe du réseau, du stockage, de la gestion des serveurs, de la virtualisation, des conteneurs, etc... De plus, ce type d'architecture répond parfaitement aux critères du développement durable ainsi qu'à ceux du Cahier de Charges du projet.
     
-* Traduction du choix d'architecture en schéma réseau  
+### Traduction du choix d'architecture en schéma réseau  
      
      [Cliquez ici](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Schémas-réseaux-du-projet#schéma-infra)
 
