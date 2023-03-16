@@ -19,7 +19,7 @@
 
 
 ## Identification des choix architecturaux à poser : [4]
-   * Discussion des alternatives possibles  
+   ### Discussion des alternatives possibles  
 
 1. VPS
 
@@ -64,7 +64,7 @@ Le CaaS aide surtout les développeurs à créer des applications conteneurisée
 Les conteneurs créent des environnements cohérents dans lesquels vous pouvez développer et fournir rapidement des applications qui s'exécutent partout.
 
 
-* Justification du choix posé  
+    ### Justification du choix posé  
 
 ==> CaaS : Étant donné que l'on travaille avec des conteneurs pour utiliser les différents services, l'utilisation d'un CaaS pour le Cloud semble plus que logique. Comme vu plus haut, le fournisseur Cloud s'occupe du réseau, du stockage, de la gestion des serveurs, de la virtualisation, des conteneurs, etc... De plus, ce type d'architecture répond parfaitement aux critères du développement durable ainsi qu'à ceux du Cahier de Charges du projet.
     
