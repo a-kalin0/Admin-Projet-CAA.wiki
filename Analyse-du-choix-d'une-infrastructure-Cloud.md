@@ -43,11 +43,7 @@ L’hébergement VPS est l’équilibre parfait entre prix, performances, sécur
 
 2. CaaS
 
-Les conteneurs en tant que service (CaaS) sont un [service cloud](https://www.redhat.com/fr/topics/cloud-computing/what-are-cloud-services) qui permet la gestion et le déploiement des applications au moyen d'une abstraction basée sur les conteneurs. Il est possible de déployer le CaaS sur site ou dans un cloud.
-
-Parmi les services de [cloud computing](https://www.redhat.com/fr/topics/cloud), le CaaS est considéré comme une sous-catégorie de l'[IaaS (Infrastructure-as-a-Service)](https://www.redhat.com/fr/topics/cloud-computing/what-is-iaas) et se place entre l'IaaS et le [PaaS (Platform-as-a-Service)](https://www.redhat.com/fr/topics/cloud-computing/what-is-paas).
-
-Les ressources fondamentales du CaaS sont les conteneurs, un mécanisme couramment utilisé pour le déploiement des [applications cloud-native](https://www.redhat.com/fr/topics/cloud-native-apps) et des [microservices](https://www.redhat.com/fr/topics/microservices/what-are-microservices). Le CaaS permet aussi d'améliorer la portabilité entre les environnements, qu'ils soient [hybrides](https://www.redhat.com/fr/topics/cloud-computing/what-is-hybrid-cloud) ou [multicloud](https://www.redhat.com/fr/topics/cloud-computing/what-is-multicloud).
+Les CaaS (Container as a Service) sont un service cloud qui permet de gérer des applications au moyen d'une infrastructure basée sur les conteneurs. Il est possible de déployer le CaaS sur site ou dans un cloud. Il se situe entre l'IaaS et le PaaS, deux autres types d'infrastructures cloud.
 
 **Avantages**
 
