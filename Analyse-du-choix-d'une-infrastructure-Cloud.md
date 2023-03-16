@@ -35,6 +35,10 @@ Digital Ocean est une solution populaire de services en cloud dotée d’une inf
 
 **Avantages**
 
+- Prix abordable 
+
+
+
 **Inconvénients**
 
 - Planet Hoster
