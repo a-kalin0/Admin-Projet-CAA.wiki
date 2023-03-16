@@ -24,7 +24,7 @@
 1. VPS
 
 Un VPS (Virtual Private Server) est une méthode pour diviser un service en plusieurs serveurs virtuels tout en disposant de ses propres ressources.
-A contrario, l’hébergement VPS offre plus de de possibilité, une plus grande personnalisation et de meilleures performances. Cependant, le prix est souvent plus onéreux. De plus, avec l’hébergement VPS, vous disposerez d’un plus grand espace disque et d’une plus grande disponibilité globale des ressources. En effet, cela est nécessaire si vous désirez développer votre activité.
+Comparé à un hébergement mutualisé, il offre une plus grande personnalisation, de meilleures performances, un plus grand espace disque et une plus grande disponibilité globale des ressources. 
 
 **Avantages**
 
@@ -33,13 +33,7 @@ A contrario, l’hébergement VPS offre plus de de possibilité, une plus grande
 - Sécurité : Disposition d’un environnement isolé et donc pas de problèmes d'affectation pouvant atteindre d’autres clients partageant le même serveur.
 L’hébergement VPS est l’équilibre parfait entre prix, performances, sécurité, accessibilité et confidentialité.
 
-- Chaque serveur virtuel peut être redémarré indépendamment.
-Chaque VPS a son propre système d’exploitation.
-Le client peut choisir tout type de système d’exploitation selon ces besoins.
-Un serveur virtuel est très stable et ne partage pas ces ressources avec d’autres clients.
-L’hébergement VPS offre plus de liberté et de fonctionnalité que les hébergements mutualisés.
-Un serveur virtuel permet d’héberger de nombreux sites Web.
-Vous pouvez disposer d’un accès Root sur votre serveur.
+- Possibilité de configuration : Dans un VPS, chaque serveur virtuel peut être configuré de manière indépendante (redémarrage, choix d'os, ...). Il est aussi très stable.
 
 **Inconvénients**
 
