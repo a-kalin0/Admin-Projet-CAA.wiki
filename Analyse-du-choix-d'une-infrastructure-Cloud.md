@@ -39,8 +39,7 @@ L’hébergement VPS est l’équilibre parfait entre prix, performances, sécur
 
 - Prix : Un hébergement VPS est plus cher qu’un hébergement mutualisé.
 
-- Complexité : Il est nécessaire de disposer de certaines connaissances afin d’administrer votre serveur.
-Il faut avoir un minimum de connaissance en matière de sécurité, en effet un serveur mal configuré peut entraîner des failles de sécurité et rendre votre serveur virtuel ingérable.
+- Complexité : Il faut avoir un minimum de connaissance pour admninistrer et sécuriser le serveur car sinonil pourrait entraîner des failles de sécurité et rendre votre serveur virtuel vulnérable aux attaques.
 
 2. CaaS
 
