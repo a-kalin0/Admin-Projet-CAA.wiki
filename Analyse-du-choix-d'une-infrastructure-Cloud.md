@@ -23,17 +23,64 @@
 
 1. VPS
 
+Comme son nom l’indique, VPS signifie Virtual Private server. La technologie de virtualisation est le moyen par lequel un service est divisé en plusieurs serveurs virtuels. Même si un serveur dédié est partagé en plusieurs serveurs virtuels, ce dernier dispose de ces propres ressources. De ce fait, vous n’aurez pas à partager votre processeur, vos RAM et toutes autres données.
+
+Un serveur VPS permet de disposer :
+
+De performance garantie : En effet, vous disposez de vos propres ressources dédiés (CPU, RAM, stockage et bande passante)
+Sécurité de votre site : Dans la mesure où vous disposez d’un environnement isolé, vous ne serez pas affecté par des problèmes pouvant atteindre d’autres clients partageant le même serveur dédié.
+L’hébergement VPS est l’équilibre parfait entre prix, performances, sécurité, accessibilité et confidentialité.
+
+Hébergement mutualisé vs hébergement VPS : différences
+L’hébergement mutualisé signifie que votre site partagera le même serveur que de nombreux autres sites Web. Il s’agit généralement de la formule la moins chère, cependant elle est dotée de capacités limitées en termes de bande passante, d’administration et de performances.
+
+A contrario, l’hébergement VPS offre plus de de possibilité, une plus grande personnalisation et de meilleures performances. Cependant, le prix est souvent plus onéreux. De plus, avec l’hébergement VPS, vous disposerez d’un plus grand espace disque et d’une plus grande disponibilité globale des ressources. En effet, cela est nécessaire si vous désirez développer votre activité.
+
+L’hébergement VPS peut être une solution idéale lors du déploiement de votre site Web. Les avantages de l’utilisation d’un VPS sont les suivants :
+
+Chaque serveur virtuel peut être redémarré indépendamment.
+Chaque VPS a son propre système d’exploitation.
+Le client peut choisir tout type de système d’exploitation selon ces besoins.
+Un serveur virtuel est très stable et ne partage pas ces ressources avec d’autres clients.
+L’hébergement VPS offre plus de liberté et de fonctionnalité que les hébergements mutualisés.
+Un serveur virtuel permet d’héberger de nombreux sites Web.
+Vous pouvez disposer d’un accès Root sur votre serveur.
+Il existe également quelques inconvénients à l’utilisation d’un serveur VPS qui sont les suivants :
+
+L’hébergement VPS est plus cher qu’un hébergement mutualisé.
+Il est nécessaire de disposer de certaines connaissances afin d’administrer votre serveur.
+Il faut avoir un minimum de connaissance en matière de sécurité, en effet un serveur mal configuré peut entraîner des failles de sécurité et rendre votre serveur virtuel ingérable.
+
 2. CaaS
+
+Les conteneurs en tant que service (CaaS) sont un [service cloud](https://www.redhat.com/fr/topics/cloud-computing/what-are-cloud-services) qui permet la gestion et le déploiement des applications au moyen d'une abstraction basée sur les conteneurs. Il est possible de déployer le CaaS sur site ou dans un cloud.
+
+Parmi les services de [cloud computing](https://www.redhat.com/fr/topics/cloud), le CaaS est considéré comme une sous-catégorie de l'[IaaS (Infrastructure-as-a-Service)](https://www.redhat.com/fr/topics/cloud-computing/what-is-iaas) et se place entre l'IaaS et le [PaaS (Platform-as-a-Service)](https://www.redhat.com/fr/topics/cloud-computing/what-is-paas).
+
+Les ressources fondamentales du CaaS sont les conteneurs, un mécanisme couramment utilisé pour le déploiement des [applications cloud-native](https://www.redhat.com/fr/topics/cloud-native-apps) et des [microservices](https://www.redhat.com/fr/topics/microservices/what-are-microservices). Le CaaS permet aussi d'améliorer la portabilité entre les environnements, qu'ils soient [hybrides](https://www.redhat.com/fr/topics/cloud-computing/what-is-hybrid-cloud) ou [multicloud](https://www.redhat.com/fr/topics/cloud-computing/what-is-multicloud).
+
+Les conteneurs présentent de nombreux avantages :
+
+Portabilité : les applications développées dans des conteneurs disposent de tout le nécessaire pour leur exécution et peuvent être déployées dans divers environnements, notamment dans des clouds [privés](https://www.redhat.com/fr/topics/cloud-computing/what-is-private-cloud) et [publics](https://www.redhat.com/fr/topics/cloud-computing/what-is-public-cloud). Avec des applications portables, vous gagnez en flexibilité, car vous pouvez déplacer plus facilement les charges de travail entre les environnements et les fournisseurs. 
+Évolutivité : les conteneurs évoluent horizontalement, ce qui signifie que vous pouvez multiplier des conteneurs identiques dans un même cluster, pour l'étendre selon vos besoins. En limitant l'utilisation et les exécutions au strict nécessaire, vous pouvez réduire drastiquement les coûts. 
+Efficacité : les conteneurs demandent moins de ressources que les [machines virtuelles](https://www.redhat.com/fr/topics/virtualization/what-is-a-virtual-machine), puisqu'ils n'ont pas besoin d'un système d'exploitation séparé. Il est possible d'exécuter plusieurs conteneurs sur un seul serveur et comme ils nécessitent moins de matériel bare metal, ils coûtent moins cher.
+Sécurité renforcée : puisque les conteneurs sont isolés les uns des autres, si l'un d'eux est compromis, les autres ne sont pas affectés.Créez des [images maître](https://www.redhat.com/fr/topics/linux/what-is-a-golden-image) qui tiennent compte de vos pratiques et exigences en matière de sécurité, afin d'assurer la sécurité dans l'entreprise, même si celle-ci utilise plusieurs environnements cloud et infrastructures.
+Vitesse : étant donné qu'ils sont autonomes vis-à-vis du système d'exploitation, les conteneurs ne mettent que quelques secondes à démarrer et à s'arrêter. Cela permet d'accélérer le développement et la vitesse d'exploitation, ainsi que de profiter d'une expérience utilisateur plus fluide et rapide.
+
+Le [fournisseur](https://www.redhat.com/fr/topics/cloud-computing/what-are-cloud-providers) met à disposition le framework, ou la plateforme d'[orchestration](https://www.redhat.com/fr/topics/containers/what-is-container-orchestration), qui permet de déployer et [gérer](https://www.redhat.com/fr/topics/management) les conteneurs. C'est cette orchestration qui permet l'[automatisation](https://www.redhat.com/fr/topics/automation) des fonctions informatiques clés.
+
+Le CaaS aide surtout les développeurs à créer des applications conteneurisées plus sécurisées et évolutives. Les utilisateurs peuvent acheter uniquement les ressources nécessaires (capacités de planification, équilibrage de charge, etc.), et ainsi économiser et gagner en efficacité.
+
+Les conteneurs créent des environnements cohérents dans lesquels vous pouvez développer et fournir rapidement des applications qui s'exécutent partout.
+
 
 * Justification du choix posé  
 
+==> CaaS : Étant donné que l'on travaille avec des conteneurs pour utiliser les différents services, l'utilisation d'un CaaS pour le Cloud semble plus que logique. Comme vu plus haut, le fournisseur Cloud s'occupe du réseau, du stockage, de la gestion des serveurs, de la virtualisation, des conteneurs, etc... De plus, ce type d'architecture répond parfaitement aux critères du développement durable ainsi qu'à ceux du Cahier de Charges du projet.
     
-
-
-
 * Traduction du choix d'architecture en schéma réseau  
      
-     [lien url](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Schémas-réseaux-du-projet#schéma-infra)
+     [Cliquez ici](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Schémas-réseaux-du-projet#schéma-infra)
 
 ## Choix des solutions d'hébergement
    * Détermination des critères de choix en regard des besoins [1][2][3][4]
