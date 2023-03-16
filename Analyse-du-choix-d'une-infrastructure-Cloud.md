@@ -23,8 +23,8 @@
 
 1. VPS
 
-Un VPS (Virtual Private Server) est une méthode pour diviser un service en plusieurs serveurs virtuels tout en disposant de ses propres ressources
-
+Un VPS (Virtual Private Server) est une méthode pour diviser un service en plusieurs serveurs virtuels tout en disposant de ses propres ressources.
+A contrario, l’hébergement VPS offre plus de de possibilité, une plus grande personnalisation et de meilleures performances. Cependant, le prix est souvent plus onéreux. De plus, avec l’hébergement VPS, vous disposerez d’un plus grand espace disque et d’une plus grande disponibilité globale des ressources. En effet, cela est nécessaire si vous désirez développer votre activité.
 
 **Avantages**
 
@@ -33,22 +33,19 @@ Un VPS (Virtual Private Server) est une méthode pour diviser un service en plus
 - Sécurité : Disposition d’un environnement isolé et donc pas de problèmes d'affectation pouvant atteindre d’autres clients partageant le même serveur.
 L’hébergement VPS est l’équilibre parfait entre prix, performances, sécurité, accessibilité et confidentialité.
 
-
-A contrario, l’hébergement VPS offre plus de de possibilité, une plus grande personnalisation et de meilleures performances. Cependant, le prix est souvent plus onéreux. De plus, avec l’hébergement VPS, vous disposerez d’un plus grand espace disque et d’une plus grande disponibilité globale des ressources. En effet, cela est nécessaire si vous désirez développer votre activité.
-
-L’hébergement VPS peut être une solution idéale lors du déploiement de votre site Web. Les avantages de l’utilisation d’un VPS sont les suivants :
-
-Chaque serveur virtuel peut être redémarré indépendamment.
+- Chaque serveur virtuel peut être redémarré indépendamment.
 Chaque VPS a son propre système d’exploitation.
 Le client peut choisir tout type de système d’exploitation selon ces besoins.
 Un serveur virtuel est très stable et ne partage pas ces ressources avec d’autres clients.
 L’hébergement VPS offre plus de liberté et de fonctionnalité que les hébergements mutualisés.
 Un serveur virtuel permet d’héberger de nombreux sites Web.
 Vous pouvez disposer d’un accès Root sur votre serveur.
-Il existe également quelques inconvénients à l’utilisation d’un serveur VPS qui sont les suivants :
 
-L’hébergement VPS est plus cher qu’un hébergement mutualisé.
-Il est nécessaire de disposer de certaines connaissances afin d’administrer votre serveur.
+**Inconvénients**
+
+- Prix : Un hébergement VPS est plus cher qu’un hébergement mutualisé.
+
+- Complexité : Il est nécessaire de disposer de certaines connaissances afin d’administrer votre serveur.
 Il faut avoir un minimum de connaissance en matière de sécurité, en effet un serveur mal configuré peut entraîner des failles de sécurité et rendre votre serveur virtuel ingérable.
 
 2. CaaS
