@@ -6,9 +6,9 @@
 - Le service Cloud doit pouvoir héberger les conteneurs des différents services. 
 - Le service Cloud doit respecter les démarches du développement durable.
 - Le service Cloud doit être flexible pour la migration de données et sécurisé.
-- Le servide Cloud peut-être composé de 2 parties : 
-   - Une partie publique.
-   - Une partie privée pour les employés de l'entreprise uniquement.
+- Le service Cloud doit être composé de 2 parties : 
+   * Une partie privée accessible uniquement aux employés de l'entreprise Woodytoys.
+   * Une partie publique accessible aux employés et au public.
 
 ## Identification des besoins techniques découlant de l'étape précédente 
 
