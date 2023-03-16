@@ -23,16 +23,16 @@
 
 1. VPS
 
-Comme son nom l’indique, VPS signifie Virtual Private server. La technologie de virtualisation est le moyen par lequel un service est divisé en plusieurs serveurs virtuels. Même si un serveur dédié est partagé en plusieurs serveurs virtuels, ce dernier dispose de ces propres ressources. De ce fait, vous n’aurez pas à partager votre processeur, vos RAM et toutes autres données.
+Un VPS (Virtual Private Server) est une méthode pour diviser un service en plusieurs serveurs virtuels tout en disposant de ses propres ressources
 
-Un serveur VPS permet de disposer :
 
-De performance garantie : En effet, vous disposez de vos propres ressources dédiés (CPU, RAM, stockage et bande passante)
-Sécurité de votre site : Dans la mesure où vous disposez d’un environnement isolé, vous ne serez pas affecté par des problèmes pouvant atteindre d’autres clients partageant le même serveur dédié.
+**Avantages**
+
+- Performances : Étant donné qu'un VPS dispose En effet, vous disposez de vos propres ressources dédiés (CPU, RAM, stockage et bande passante)
+
+- Sécurité : Disposition d’un environnement isolé et donc pas de problèmes d'affectation pouvant atteindre d’autres clients partageant le même serveur.
 L’hébergement VPS est l’équilibre parfait entre prix, performances, sécurité, accessibilité et confidentialité.
 
-Hébergement mutualisé vs hébergement VPS : différences
-L’hébergement mutualisé signifie que votre site partagera le même serveur que de nombreux autres sites Web. Il s’agit généralement de la formule la moins chère, cependant elle est dotée de capacités limitées en termes de bande passante, d’administration et de performances.
 
 A contrario, l’hébergement VPS offre plus de de possibilité, une plus grande personnalisation et de meilleures performances. Cependant, le prix est souvent plus onéreux. De plus, avec l’hébergement VPS, vous disposerez d’un plus grand espace disque et d’une plus grande disponibilité globale des ressources. En effet, cela est nécessaire si vous désirez développer votre activité.
 
