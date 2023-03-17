@@ -52,16 +52,16 @@ Les ports utilisés pour le service mail seront les ports 25 et 587 pour SMTP, l
 
 * ### Identification des logiciel serveurs POP ou IMAP : [1]
   - **Dovecot** :  Il est open source et prend en charge les protocoles IMAP et POP3. Cette application est à la fois rapide, évolutive et dotée de fonctionnalités avancées telles que la recherche de texte intégral et le support de SSL/TLS. La sécurité est la priorité de Dovecot, ce qui explique sa grande popularité et sa facilité d'utilisation et de configuration.
-  - **Cyrus IMAP**, il est principalement destiné à la gestion d’un grand nombre de comptes de courrier électroniques. [3]
-  - **Mercury**, il est très facile à installer et peut être configuré en moins d’une minute. Cependant, sa principale lacune est qu’il est recommandé de l’exécuter sur des serveurs Windows XP. Dans notre cas, nous ne le retiendrons pas comme candidat. [4]
+  - **Cyrus IMAP** : Il est open source et il est principalement destiné à la gestion d’un grand nombre de comptes de courrier électroniques. [3]
+  - **Mercury** : Il est open source et il est très facile à installer et peut être configuré en moins d’une minute. Cependant, sa principale lacune est qu’il est recommandé de l’exécuter sur des serveurs Windows XP. Dans notre cas, nous ne le retiendrons pas comme candidat. [4]
 
 * ### Tableau de comparaison des logiciel serveur POP ou IMAP : [1]
 
-Logiciel|Linux|Windows|Mac OS X|POP|IMAP|IPv6|SSL
-----------|-------------|------------------|------------------|------------------|------------------|------------------|------------------
-Dovecot | Oui | Non | Non | Oui | Oui | Oui| Oui
-Cyrus| Oui | Non | Oui | Oui | Oui | Oui | Oui | Oui
-Mercury | Non | Oui | Non | Oui | Oui | Non | Oui
+Logiciel|Linux|Windows|Mac OS X|POP|IMAP|IPv6|SSL|Open Source
+----------|-------------|------------------|------------------|------------------|------------------|------------------|------------------|------------------
+Dovecot | Oui | Non | Non | Oui | Oui | Oui| Oui| Oui
+Cyrus| Oui | Non | Oui | Oui | Oui | Oui | Oui | Oui | Oui
+Mercury | Non | Oui | Non | Oui | Oui | Non | Oui | Oui
 
 * ### Identification des logiciel serveurs SMTP : [1]
   - **Sendmail** : C'est un MTA open source souvent utilisé avec des serveurs Linux sur Docker. Bien qu'il soit connu pour sa capacité à gérer de gros volumes de courrier électronique, sa lenteur, sa complexité et sa maintenance difficile ont fait l'objet de nombreuses critiques. Toutefois, Sendmail est également reconnu pour sa sécurité et sa flexibilité. [5]
