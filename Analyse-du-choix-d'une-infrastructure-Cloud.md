@@ -71,11 +71,10 @@ Les conteneurs créent des environnements cohérents dans lesquels vous pouvez d
 ## Choix des solutions d'hébergement
 ### Détermination des critères de choix en regard des besoins [1][2][3][4]
 
-   1. Respect des démarches du développement durable (énorme enjeu)
-   2. Rapport qualité/prix correct  
-   3. Évolutivité de l'espace de stockage (pour ne pas en louer inutilement)  
-   4. Mise en place simple  
-   5. Haute sécurité  
+   1. Respect des démarches du développement durable 
+   2. Prix
+   3. Évolutivité et flexibilité  
+   4. Sécurité  
 
 ### Identification des solutions possibles [5][6][7][13]
    
@@ -85,25 +84,36 @@ Lancé en 2010 par Microsoft, Azure est un service de cloud computing conçu pou
 
 **Avantages**
 
-– Sur le plan économique
-Le stockage et la gestion des données nécessitent souvent une infrastructure informatique et des moyens humains coûteux pour l’entreprise. Cela est d’autant plus vrai lorsque la quantité de données est importante, car cette situation implique l’acquisition de centres de données et de serveur s. En outre, la gestion d’un centre de données exige également des mises à jour régulières du serveur, une surveillance constante de la température des appareils de stockage, ainsi qu’une consommation électrique élevée. Aussi, le choix de l’externalisation du stockage des données en mode SaaS permet à l’entreprise de diminuer certains coûts de façon substantielle. A cet égard, Azure propose des prix particulièrement attractifs pour les entreprises, ceux-ci étant adaptés notamment en fonction de la quantité de stockage et du type de services utilisés.
+Flexibilité hybride
+Vous pouvez migrer un serveur Windows vers Azure et gagner en agilité et en efficacité. De cette manière, vous maintenez la cohérence entre les environnements en nuage. Microsoft Azure offre le type CaaS (Container as a Service).
 
-– Sur le plan de la sécurité
-Azure porte une attention particulière aux questions de sécurité des données, dans un contexte de plus en plus exposé au piratage et aux contraintes normatives (RGPD). La société figure d’ailleurs comme le leader en matière de sécurité par rapport à ses principaux concurrents, en proposant une protection à plusieurs niveaux. C’est sans doute pourquoi, les institutions publiques françaises ont choisi de confier l’hébergement des données de santé à Microsoft Azure. Par ailleurs, les données conservées dans le cloud ne sont pas exposées aux risques inhérents à la gestion locale dans l’entreprise, comme les virus ou l’absence de sauvegarde sur le disque dur.
+Prix
+Pour Azure, le service qui nous intéresse le plus est Microsoft Azure Container Service. Son utilisation est gratuite, les utilisateurs ne paient que pour les ressources utilisées par la plateforme de Cloud Computing sous-jacente Azure.
+
+Facilité de déploiement
+Possibilité de migrer des applications/pages existantes sans modifications. Azure est une solution sans maintenance. Lorsqu'une application est déployée, Microsoft s'occupe du logiciel, des correctifs et des sauvegardes.
+
+Sécurité
+Azure porte une attention particulière aux questions de sécurité des données. La société figure d’ailleurs comme le leader en matière de sécurité par rapport à la concurrence via une protection sur plusieurs niveaux. De plus, les données conservées dans le cloud ne sont pas exposées aux risques inhérents à la gestion locale dans l’entreprise, comme les virus ou l’absence de sauvegarde sur le disque dur.
+
+Évolutivité
+L'évolutivité d'Azure est bonne. Si l'application/le serveur web grandit et compte de nombreux utilisateurs ou consomme une quantité massive de données. Dans ce cas, l'ajout de machines supplémentaires avec Azure est aussi simple que la modification d'une valeur dans le fichier de configuration.
 
 – Sur le plan qualitatif
-Azure est également réputé pour la disponibilité et la qualité de de service. L’entreprise affiche en ce sens un score de 99,95 % en matière de « [Service Level Agreement](https://www.cio.com/article/2438284/outsourcing-sla-definitions-and-solutions.html) » (SLA), c’est-à-dire en ce qui concerne le niveau de qualité de service contractuellement exigé. Celui-ci est proche de la perfection, ce qui explique la montée en puissance de la firme.
-
-– Sur le plan pratique
-Outre le stockage des données permis par le cloud computing, Azure propose aussi d’autres services en lien avec les technologies propriétaires de Microsoft ou non. Ainsi, on trouve des services de networking, d’analyses de données, ou encore d’intégration, de développement mobile et web.
+Azure est également réputé pour la disponibilité et la qualité de de service. L’entreprise affiche en ce sens un score de 99,95 % en matière de « Service Level Agreement » (SLA), c’est-à-dire en ce qui concerne le niveau de qualité de service contractuellement exigé. Celui-ci est proche de la perfection, ce qui explique la montée en puissance de la firme.
 
 **Inconvénients**
 
-Si Azure présente de nombreux avantages, la solution n’est cependant pas exempte d’inconvénients. Le premier, qui n’est pas propre à Microsoft Azure mais à toutes les plateformes cloud, tient à la dépendance à une connexion internet. Une absence ou une mauvaise connexion sont susceptibles d’altérer l’accès aux données ou aux services et, par conséquent, de porter atteinte à la bonne marche de l’entreprise. Le second inconvénient relève de l’expertise nécessaire au fonctionnement des éléments mobiles. Celui-ci peut être néanmoins surmonté en confiant la gestion du mode SaaS aux partenaires de Microsoft Azure. Enfin, le dernier inconvénient, et non des moindre, concerne la sécurité des données. L’externalisation du stockage des données confère au prestataire un accès illimité aux données stockées. Toutefois, ce risque s’amenuise devant les contraintes réglementaires et les obligations contractuelles du prestataire.
+- Dépendance à une connexion internet 
 
-A la pesée avantages/inconvénients, les bénéfices de cette plateforme cloud dominent. C’est notamment la simplicité de la migration vers un mode SaaS qui séduira en premier lieu les éditeurs de logiciels, comme par exemple Lascom avec son offre PLM Lascom Lime Cloud sous Microsoft Azure. De nombreux logiciels peuvent en effet être hébergés et fonctionner sur Azure, permettant ainsi d’accélérer le lancement de projets clients. De nombreux cabinets de conseil comme ATEXO, mc²i ou Projexion peuvent aussi accompagner les entreprises autour de ces enjeux IT.
+Propre à toutes les plateformes cloud, une absence ou une mauvaise connexion sont susceptibles d’altérer l’accès aux données ou aux services et, par conséquent, de porter atteinte à la bonne marche de l’entreprise. 
 
-- Amazon AWS
+- Sécurité des données
+
+L’externalisation du stockage des données confère au prestataire un accès illimité aux données stockées. Toutefois, ce risque s’amenuise devant les contraintes réglementaires et les obligations contractuelles du prestataire.
+
+
+**2. Amazon AWS**
 
 Amazon Web Services ou AWS (abréviation) est un fournisseur de services en cloud populaire qui offre des services à la demande, tels que le calcul, le stockage, la mise en réseau, la sécurité, les bases de données, etc., accessibles par Internet dans le monde entier, sans que l’utilisateur ait à gérer ou à surveiller ces ressources. Il est également polyvalent, sûr et fiable et est le plus recherché sur le marché en matière de cloud computing et de compétences matérielles. La raison principale en est la portée du marché d’Amazon Web Services, la qualité des services et du support qu’il fournit et les avantages qu’il offre.
 Il est un leader mondial en termes de part de marché du cloud public et fournit des solutions de cloud dans 245 pays différents à travers le monde.  Il fournit plus de 200 services de cloud computing, qui touchent des domaines tels que l’informatique, la santé, la sécurité, l’environnement, l’éducation et la santé.
