@@ -98,13 +98,11 @@ Pour le critère base de données, cela correspond à un système de stockage qu
         * Il peut être difficile à comprendre
 
        **_Avantages de Dovecot :_** [9]
-       * Faible maintenance une fois déployé
-       * Faible utilisation de ressources
-       * Ses outils de migration pour les boîtes mails
-       * Facile à configurer
-       * Utilisation répandue, ce qui en facilite le support
+       * Faible taux de pannes et une haute disponibilité grâce à la réplication des données.
+       * Open-source et gratuit
+       * Dovecot est facile à configurer et une grande quantité de documentation est disponible.
 
-    Nous choisirons donc Dovecot, car il présente un avantage supplémentaire pour l'entreprise en raison de sa faible consommation de ressources. De 
+    Nous choisirons donc Dovecot, car en terme de fiabilité et de rapidité de transmission Dovecot est performant et répondent aux besoin de l'entreprise. De 
     plus, la 
     popularité de Dovecot par rapport à Cyrus IMAP garantit une détection rapide et une résolution efficace des vulnérabilités. Il est même possible 
     de 
@@ -119,7 +117,6 @@ Pour le critère base de données, cela correspond à un système de stockage qu
        * Efficace et rapide avec une utilisation optimale des ressources
        * Une documentation de qualité incluant des exemples pratiques
        * Un développement actif avec des mises à jour régulières tous les 2 à 3 mois
-       * La configuration est facilement compréhensible par les utilisateurs
 
        **_Désavantages de Postfix :_**
        * La configuration de Postfix est très complexe et peut prendre beaucoup de temps
@@ -127,7 +124,6 @@ Pour le critère base de données, cela correspond à un système de stockage qu
        **_Avantages de qmail :_** [10]
        * Qmail a été conçu avec une priorité sur la sécurité
        * La gestion parallèle des mails permet d'augmenter la vitesse de traitement
-       * La configuration est simple à mettre en place
 
        **_Désavantages de qmail :_**
        * L'installation de qmail peut être difficile car le package est parfois difficile à trouver sur certaines distributions Linux qui ne sont plus 
