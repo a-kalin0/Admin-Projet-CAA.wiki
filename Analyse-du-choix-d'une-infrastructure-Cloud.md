@@ -155,9 +155,24 @@ Digital Ocean est une solution populaire de services en cloud dotée d’une inf
 
 **Avantages**
 
-- Prix abordable 
+- Abordable
 
+DigitalOcean est une option abordable pour les petites et moyennes entreprises qui cherchent à héberger leurs applications ou sites web sur le cloud. Les tarifs sont compétitifs, avec une tarification simple et transparente qui permet aux utilisateurs de prévoir facilement leurs coûts.
 
+- Serveurs performants
+
+DigitalOcean utilise des serveurs performants et modernes avec des disques SSD pour offrir des temps de chargement rapides et une expérience utilisateur fluide.
+
+- Flexibilité en termes de choix de configuration
+
+Les utilisateurs peuvent choisir parmi une variété de tailles de serveurs, de distributions Linux et de régions de datacenters, ce qui permet de personnaliser l'infrastructure en fonction des besoins spécifiques de l'entreprise. Cette flexibilité permet également de s'adapter aux pics de trafic et à la croissance future de l'entreprise.
+
+- Haute disponibilité
+Les serveurs de DigitalOcean sont situés dans des centres de données de haute qualité et la plateforme offre des garanties de disponibilité élevées pour assurer la disponibilité des applications et des données. Les temps de réponse rapides et la bonne connectivité réseau offrent une expérience utilisateur fluide et efficace.
+
+- Service à la clientèle
+
+DigitalOcean propose un service à la clientèle réactif et efficace, avec un support disponible 24 heures sur 24 et 7 jours sur 7 par chat en direct et par courrier électronique.
 
 **Inconvénients**
 
