@@ -69,14 +69,15 @@ Les conteneurs créent des environnements cohérents dans lesquels vous pouvez d
 [Cliquez ici](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Schémas-réseaux-du-projet#schéma-infra)
 
 ## Choix des solutions d'hébergement
-   * Détermination des critères de choix en regard des besoins [1][2][3][4]
+### Détermination des critères de choix en regard des besoins [1][2][3][4]
+
    1. Respect des démarches du développement durable (énorme enjeu)
    2. Rapport qualité/prix correct  
    3. Évolutivité de l'espace de stockage (pour ne pas en louer inutilement)  
    4. Mise en place simple  
    5. Haute sécurité  
 
-   * Identification des solutions possibles [5][6][7][13]
+### Identification des solutions possibles [5][6][7][13]
    
 - Microsoft Azure
 
