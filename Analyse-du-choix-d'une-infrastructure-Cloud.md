@@ -185,17 +185,17 @@ Malheureusement, Digital Ocean ne propose pas de plan de départ gratuit. Ce qui
 
 **Avantages**
 
-Respect de l'environnement durable : 
+- Respect de l'environnement durable : 
 
-Plutôt que de faire de longues phrases, nous vous proposons un listing des différentes mesures qui permettent de qualifier PlanetHoster d’hébergeur web vert :
-
-Énergie provenant à 100% de barrages hydroélectriques pour alimenter son datacenter canadien
-Utilisation d’énergies renouvelables pour l’alimentation de ses datacenters situés en France et en Suisse
-Sélection des serveurs en fonction de leur efficacité énergétique
-Éclairage LED dans les bureaux
-Tri sélectif et bureau sans papiers
-Dons à des organismes et associations caritatives
-Incitation des employés de l’entreprise au covoiturage ou à l’utilisation d’un moyen de déplacement écoresponsable (vélo, transports en commun)
+En matière de responsabilité envers l'environnement, Planet Hoster est ce qu'on peut appeler un hébergeur web vert pour les différents engagements qu'il indique :  
+  
+   - Éclairage LED dans les bureaux
+   - Tri sélectif et bureau sans papiers
+   - Dons à des organismes et associations caritatives
+   - Incitation des employés de l’entreprise au covoiturage ou à l’utilisation d’un moyen de déplacement écoresponsable (vélo, transports en commun)
+   - Énergie provenant à 100% de barrages hydroélectriques pour alimenter son datacenter canadien
+   - Utilisation d’énergies renouvelables pour l’alimentation de ses datacenters situés en France et en Suisse
+   - Sélection des serveurs en fonction de leur efficacité énergétique
 
 Service Clientèle : 
 
@@ -206,6 +206,8 @@ Optimisation :
 **Inconvénients**
 
 Prix : 
+
+Malheureusement, Planet Hoster ne propose pas de plan de départ gratuit. Ce qui est dommage au vu des nombreuses qualités du service d'hébergement. Le service propose une offre d'hébergement cloud à 35 euros/mois, ce qui est plutôt cher pour notre projet de 3 mois. En revanche pour de grosses entreprises, c'est une offre raisonnable à considérer.
 
 **5. Hostinger**
 
