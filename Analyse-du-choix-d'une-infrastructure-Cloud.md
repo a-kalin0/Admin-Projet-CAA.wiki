@@ -197,11 +197,13 @@ En matière de responsabilité envers l'environnement, Planet Hoster est ce qu'o
    6. Utilisation d’énergies renouvelables pour l’alimentation de ses datacenters situés en France et en Suisse
    7. Sélection des serveurs en fonction de leur efficacité énergétique
 
-Service Clientèle : 
+- Service Clientèle : 
 
-Sécurité et fiabilité : 
+Planet Hoster possède une service clientèle réactif et disponible tout le temps. Basé en France, c'est l'une des meilleures qualités du service.
 
-Optimisation : 
+- Optimisation : 
+
+Les performances de Planet Hoster sont très bonnes. Le service est simple d'utilisation et très rapide. Ces performances font de lui l'un des meilleurs hébergeurs cloud verts de 2023.
 
 **Inconvénients**
 
