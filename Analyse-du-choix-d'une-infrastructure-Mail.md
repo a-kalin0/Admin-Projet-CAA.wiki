@@ -51,7 +51,7 @@ Les ports utilisés pour le service mail seront les ports 25 et 587 pour SMTP, l
 ## Liste des solutions logicielles
 
 * ### Identification des logiciel serveurs POP ou IMAP : [1]
-  - **Dovecot** son but premier est d’assurer la sécurité. Il prend en charge l’IPv6 et se décrit comme facilement administrable et modulable. [2]
+  - **Dovecot** :  Il est open source et prend en charge les protocoles IMAP et POP3. Cette application est à la fois rapide, évolutive et dotée de fonctionnalités avancées telles que la recherche de texte intégral et le support de SSL/TLS. La sécurité est la priorité de Dovecot, ce qui explique sa grande popularité et sa facilité d'utilisation et de configuration.
   - **Cyrus IMAP**, il est principalement destiné à la gestion d’un grand nombre de comptes de courrier électroniques. [3]
   - **Mercury**, il est très facile à installer et peut être configuré en moins d’une minute. Cependant, sa principale lacune est qu’il est recommandé de l’exécuter sur des serveurs Windows XP. Dans notre cas, nous ne le retiendrons pas comme candidat. [4]
 
@@ -64,19 +64,23 @@ Cyrus| Oui | Non | Oui | Oui | Oui | Oui | Oui | Oui
 Mercury | Non | Oui | Non | Oui | Oui | Non | Oui
 
 * ### Identification des logiciel serveurs SMTP : [1]
-  - **Sendmail** est un logiciel très flexible, mais il est souvent critiqué pour sa lenteur, sa complexité et sa maintenance compliqué. [5]
-  - **Exim**, il ne met pas les courriels en attente, ce qui peut entrainer un temps de traitement très long pour certains courriels. [6]
-  - **PostFix**, il a été conçu comme une alternative à SendMail, mais il est plus simple à administrer et plus sécurisé. [7]
-  - **Qmail**, il est similaire à Exim ou PostFix, mais il possède des commandes simples en respectant la règle du KISS, ce qui le rend efficace. De plus, il a été conçu pour être très sécurisé. [8]
+  - **Sendmail** : C'est un MTA open source souvent utilisé avec des serveurs Linux sur Docker. Bien qu'il soit connu pour sa capacité à gérer de gros volumes de courrier électronique, sa lenteur, sa complexité et sa maintenance difficile ont fait l'objet de nombreuses critiques. Toutefois, Sendmail est également reconnu pour sa sécurité et sa flexibilité. [5]
+  - **Exim** : C'est un MTA open source très flexible et facile à utiliser, qui est couramment utilisé avec des serveurs Linux sur Docker. Il est apprécié par de grosses entreprises qui peuvent traiter efficacement plusieurs milliers de messages à l'heure. De plus, Exim est connu pour sa fiabilité et sa sécurité. [6]
+  - **PostFix** : il est open source et très utilisé pour la livraison de courriels. Il s'agit d'une alternative plus rapide et facile à administrer que Sendmail, appréciée pour sa sécurité, sa simplicité, sa fiabilité et sa stabilité, surtout lorsqu'il est comparé à d'autres services similaires. [7]
+  - **Qmail** : il est similaire à Exim ou PostFix, mais il possède des commandes simples en respectant la règle du KISS, ce qui le rend efficace. De plus, il a été conçu pour être très sécurisé. [8]
 
 * ### Tableau de comparaison des logiciel serveur SMTP : [1]
 
-Logiciel|Linux|Windows|Mac OS X|SSL|Sauvegarde|Base de données
-----------|-------------|------------------|------------------|------------------|------------------|------------------
-SendMail| Oui | Oui| Non | Oui | Non | Non
-Exim | Oui | Non | Non | Oui | Non | Oui | Non
-PostFix | Oui | Non| Oui | Oui | Non | Oui
-Qmail | Oui | Non| Non | Oui | Non | Non
+Logiciel|Linux|Windows|Mac OS X|SSL|Sauvegarde|Base de données|Open Source
+----------|-------------|------------------|------------------|------------------|------------------|------------------|------------------
+SendMail| Oui | Oui| Non | Oui | Non | Non | Oui
+Exim | Oui | Non | Non | Oui | Non | Oui | Non | Oui
+PostFix | Oui | Non| Oui | Oui | Non | Oui | Oui
+Qmail | Oui | Non| Non | Oui | Non | Non | Oui
+
+Pour le critère sauvegarde, cela consiste à effectuer une copie de sécurité des données stockées sur le serveur, telles que les comptes d'utilisateurs, les messages en attente de livraison, les messages envoyés, etc. La sauvegarde est importante car elle permet de récupérer les données en cas de défaillance matérielle ou logicielle, de perte de données ou de piratage. Elle peut également être utilisée pour migrer les données d'un serveur à un autre ou pour tester des configurations différentes sans risquer de perdre des données importantes.
+
+Pour le critère base de données, cela correspond à un système de stockage qui contient les informations relatives aux utilisateurs, aux boîtes aux lettres, aux messages électroniques et aux paramètres de configuration. Cette base de données permet au serveur de messagerie de vérifier les identifiants des utilisateurs, de gérer les boîtes aux lettres, de filtrer les spams et de stocker les messages électroniques.
 
 * ### Choix du logiciel répondant au besoin client :
     * **_Les logiciels POP/IMAP :_**
