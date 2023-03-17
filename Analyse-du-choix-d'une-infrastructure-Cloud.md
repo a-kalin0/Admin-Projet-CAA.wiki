@@ -21,7 +21,7 @@
 ## Identification des choix architecturaux à poser : [4]
 ### Discussion des alternatives possibles  
 
-1. VPS
+**1. VPS**
 
 Un VPS (Virtual Private Server) est une méthode pour diviser un service en plusieurs serveurs virtuels tout en disposant de ses propres ressources.
 Comparé à un hébergement mutualisé, il offre une plus grande personnalisation, de meilleures performances, un plus grand espace disque et une plus grande disponibilité globale des ressources. 
@@ -41,7 +41,7 @@ L’hébergement VPS est l’équilibre parfait entre prix, performances, sécur
 
 - Complexité : Il faut avoir un minimum de connaissance pour admninistrer et sécuriser le serveur car sinonil pourrait entraîner des failles de sécurité et rendre votre serveur virtuel vulnérable aux attaques.
 
-2. CaaS
+**2. CaaS**
 
 Les CaaS (Container as a Service) sont un service cloud qui permet de gérer des applications au moyen d'une infrastructure basée sur les conteneurs. Il est possible de déployer le CaaS sur site ou dans un cloud. Il se situe entre l'IaaS et le PaaS, deux autres types d'infrastructures cloud. 
 
