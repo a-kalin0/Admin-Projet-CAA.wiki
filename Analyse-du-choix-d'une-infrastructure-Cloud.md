@@ -269,7 +269,10 @@ Contrairement aux autre hébergeurs, Hostinger ne fournit pas de sauvegarde quot
 
 ## Synthèse de la solution finale et de son architecture : Description de l'ensemble et identification des éléments importants de l'infrastructure.
 
+Architecture : CaaS 
+Hébergeur Cloud : Microsoft Azure Container Service
 
+L'ensemble de l'infrastructure cloud se baserai sur des conteneurs abritant les différents services du réseau de l'entreprise Woodytoys (SOA, mail, web, firewall, DB, ...). Pour cela, il suffirait de repartir sur les fichiers de configuration du premier quadri sur lesquels on a travaillé en cours. 
 
 ## Bibliographie 
 * Exemple : NOM PRENOM AUTEUR, "titre article", date de publication ou de dernière modification (N.A. si pas), lien url, dernière date de consultation
