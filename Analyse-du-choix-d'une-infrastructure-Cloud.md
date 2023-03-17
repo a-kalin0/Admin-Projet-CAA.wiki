@@ -161,7 +161,7 @@ Digital Ocean est une solution populaire de services en cloud dotée d’une inf
 
 **Inconvénients**
 
-- Planet Hoster
+**4. Planet Hoster**
 
 **Avantages**
 
@@ -187,7 +187,7 @@ Optimisation :
 
 Prix : 
 
-- Hostinger
+**5. Hostinger**
 
 Les formules d’hébergement Cloud de Hostinger sont aussi faciles et simples à utiliser que leurs options d’hébergement partagé, mais elles sont dotées de fonctionnalités plus puissantes. Il semble qu’ils aient combiné les meilleures caractéristiques des VPS et de l’hébergement partagé pour créer leurs super formules d’hébergement Cloud.
 
@@ -195,13 +195,13 @@ Vous bénéficierez d’une sauvegarde quotidienne gratuite, d’un SSL gratuit 
 
 **Avantages**
 
-Rapidité : 
+- Rapidité : 
 
-Disponibilité : 
+- Disponibilité : 
 
-Service clientèle : 
+- Service clientèle : 
 
-Prix : 
+- Prix : 
 
 https://www.bitcatcha.fr/hebergeur/hostinger/
 
@@ -212,11 +212,11 @@ https://www.bitcatcha.fr/hebergeur/hostinger/
 Contrairement aux autre hébergeurs, Hostinger ne fournit pas de sauvegarde quotidienne gratuite (Sauf si on passe à un abonnement plus cher). Il existe seulement une sauvegarde hebdomadaire gratuite. Dans le cadre de notre projet, cela pourrait potentiellement suffire (et encore) mais pour une entreprise de taille conséquente cela peut poser problème. Après, les prix de Hostinger restent les plus bas du marché.
 
 
-   * Classification des solutions identifiées en regard des critères, sur base d'éléments factuels référencés
+### Classification des solutions identifiées en regard des critères, sur base d'éléments factuels référencés
 
  
 
-   * Présentation du choix et justification de la solution sélectionnée  
+### Présentation du choix et justification de la solution sélectionnée  
    ==> Planet Hoster : Au regard des différents critères de l'entreprise, Planet Hoster semble être le plus approprié pour l'hébergement cloud.  
    ==> Ci dessous, un avis de test ainsi que le test complet sur ce lien : [ici](https://www.presse-citron.net/hebergeur/planethoster/)  
 
