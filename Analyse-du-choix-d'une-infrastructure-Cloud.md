@@ -212,6 +212,9 @@ Prix :
 
 Malheureusement, Planet Hoster ne propose pas de plan de départ gratuit. Ce qui est dommage au vu des nombreuses qualités du service d'hébergement. Le service propose une offre d'hébergement cloud à 35 euros/mois, ce qui est plutôt cher pour notre projet de 3 mois. En revanche pour de grosses entreprises, c'est une offre raisonnable à considérer.
 
+![image](https://user-images.githubusercontent.com/114411228/226057808-a200ebf4-6eed-4b50-ac5b-421e152267b0.png)
+
+
 **5. Hostinger**
 
 Les formules d’hébergement Cloud de Hostinger sont aussi faciles et simples à utiliser que leurs options d’hébergement partagé, mais elles sont dotées de fonctionnalités plus puissantes. Il semble qu’ils aient combiné les meilleures caractéristiques des VPS et de l’hébergement partagé pour créer leurs super formules d’hébergement Cloud.
