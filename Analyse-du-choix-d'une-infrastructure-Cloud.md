@@ -291,3 +291,8 @@ L'ensemble de l'infrastructure cloud se baserai sur des conteneurs abritant les 
 * [13] PRESSECITRON, "Meilleur hébergement Cloud : lequel choisir en 2023 ?", 2023, [lien url](https://www.presse-citron.net/hebergeur/cloud/), 06/03/2023
 * [14] HEBERGEURCLOUD LES HÉBERGEURS CLOUD, "IaaS vs CaaS vs PaaS vs FaaS vs SaaS – Quelle différence entre les services de cloud computing ?", 13/12/2022, [lien url](https://www.hebergeurcloud.com/difference-iaas-caas-paas-faas-saas/), 06/03/2023
 * [15] RED HAT, "Types de cloud computing", 15/03/2018, [lien url](https://www.redhat.com/fr/topics/cloud-computing/public-cloud-vs-private-cloud-and-hybrid-cloud), 06/03/2023 
+* [16]
+* [17]
+* [18]
+* [19]
+* [20]
