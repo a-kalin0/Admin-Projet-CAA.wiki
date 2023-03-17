@@ -43,21 +43,21 @@ L’hébergement VPS est l’équilibre parfait entre prix, performances, sécur
 
 2. CaaS
 
-Les CaaS (Container as a Service) sont un service cloud qui permet de gérer des applications au moyen d'une infrastructure basée sur les conteneurs. Il est possible de déployer le CaaS sur site ou dans un cloud. Il se situe entre l'IaaS et le PaaS, deux autres types d'infrastructures cloud.
-
-**Avantages**
-
-- Portabilité : les applications développées dans des conteneurs disposent de tout le nécessaire pour leur exécution et peuvent être déployées dans divers environnements, notamment dans des clouds privés et publics. Avec des applications portables, vous gagnez en flexibilité, car vous pouvez déplacer plus facilement les charges de travail entre les environnements et les fournisseurs. 
-- Évolutivité : les conteneurs évoluent horizontalement, ce qui signifie que vous pouvez multiplier des conteneurs identiques dans un même cluster, pour l'étendre selon vos besoins. En limitant l'utilisation et les exécutions au strict nécessaire, vous pouvez réduire drastiquement les coûts. 
-- Efficacité : les conteneurs demandent moins de ressources que les machines virtuelles, puisqu'ils n'ont pas besoin d'un système d'exploitation séparé. Il est possible d'exécuter plusieurs conteneurs sur un seul serveur et comme ils nécessitent moins de matériel bare metal, ils coûtent moins cher.
-- Sécurité renforcée : puisque les conteneurs sont isolés les uns des autres, si l'un d'eux est compromis, les autres ne sont pas affectés.Créez des images maître qui tiennent compte de vos pratiques et exigences en matière de sécurité, afin d'assurer la sécurité dans l'entreprise, même si celle-ci utilise plusieurs environnements cloud et infrastructures.
-- Vitesse : étant donné qu'ils sont autonomes vis-à-vis du système d'exploitation, les conteneurs ne mettent que quelques secondes à démarrer et à s'arrêter. Cela permet d'accélérer le développement et la vitesse d'exploitation, ainsi que de profiter d'une expérience utilisateur plus fluide et rapide.
-
-Le [fournisseur](https://www.redhat.com/fr/topics/cloud-computing/what-are-cloud-providers) met à disposition le framework, ou la plateforme d'[orchestration](https://www.redhat.com/fr/topics/containers/what-is-container-orchestration), qui permet de déployer et [gérer](https://www.redhat.com/fr/topics/management) les conteneurs. C'est cette orchestration qui permet l'[automatisation](https://www.redhat.com/fr/topics/automation) des fonctions informatiques clés.
+Les CaaS (Container as a Service) sont un service cloud qui permet de gérer des applications au moyen d'une infrastructure basée sur les conteneurs. Il est possible de déployer le CaaS sur site ou dans un cloud. Il se situe entre l'IaaS et le PaaS, deux autres types d'infrastructures cloud. 
 
 Le CaaS aide surtout les développeurs à créer des applications conteneurisées plus sécurisées et évolutives. Les utilisateurs peuvent acheter uniquement les ressources nécessaires (capacités de planification, équilibrage de charge, etc.), et ainsi économiser et gagner en efficacité.
 
 Les conteneurs créent des environnements cohérents dans lesquels vous pouvez développer et fournir rapidement des applications qui s'exécutent partout.
+
+**Avantages**
+
+- Évolutivité : On peut multiplier des conteneurs identiques dans un même cluster pour l’étendre selon nos besoins. On peut donc réduire drastiquement les coûts en se limitant au strict nécessaire.
+
+- Vitesse : Comme vu au cours, les conteneurs sont autonomes vis-à-vis de l’OS hôte et sont donc très légers en termes de ressources utilisées. Cela permet une fluidité et une rapidité au niveau de l’expérience utilisateur. 
+
+- Sécurité : Dû à leur isolation entre eux, un conteneur peut être compromis sans pour autant affecter les autres. C’est un plus quand on veut créer une infrastructure cloud sécurisée.
+
+- Portabilité : Dû à leur légèreté, les conteneurs peuvent être facilement transportés d’un environnement de travail à un autre. Les applications conteneurisées et déployées dans une infrastructure cloud nous feraient gagner en flexibilité.
 
 
 ### Justification du choix posé  
