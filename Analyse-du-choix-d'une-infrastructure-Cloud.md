@@ -177,6 +177,10 @@ DigitalOcean propose un service à la clientèle réactif et efficace, avec un s
 
 **Inconvénients**
 
+- Prix
+
+Malheureusement, Digital Ocean ne propose pas de plan de départ gratuit. Ce qui est dommage au vu des nombreuses qualités du service d'hébergement.
+
 **4. Planet Hoster**
 
 **Avantages**
