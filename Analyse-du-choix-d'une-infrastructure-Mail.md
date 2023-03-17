@@ -146,18 +146,12 @@ Pour la gestion des mails, Woodytoys utilisera le serveur logiciel Postfix en ra
 
 ### Les étapes de configuration : 
 
-Dovecot :
-
-* limiter la taille des mails
-* Configurer l'authentification
-* Limiter les interfaces d'écoute
-* Activer le chiffrement SSL
-* Autoriser les ports sur le pare-feu
-
-Postfix : 
-* Modifier les ports pour permettre le trafic sortant
-* Définir les adresses de redirection (email forwarding)
-* Autoriser le pare-feu avec les ports nécessaires 
+1. Disposer d'un service DNS fonctionnel
+2. Ajouter un enregistrement MX pour le domaine dans la configuration du serveur DNS.
+3. Créer un conteneur pour Postfix et le configurer en tant que serveur SMTP
+4. Créer un conteneur pour Dovecot et le configurer en tant que serveur POP3 et IMAP
+5. Vérifier si on a bien une connexion entre les services et la base de donné
+6. Attribuez une adresse mail à chaque employé et gérer les adresses [contact@woodytoys.be](mailto:contact@woodytoys.be) et [b2b@woodytoys.be](mailto:b2b@woodytoys.be).
 
 ## Bibliographie 
 * [1] Wikipédia, [Liste de serveurs de mail](https://fr.wikipedia.org/wiki/Liste_de_serveurs_de_mail#Comparaison_des_serveurs_de_courrier), version du 17 mai 2020, consulté le 06/03/2023
