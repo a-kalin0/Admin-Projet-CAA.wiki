@@ -40,17 +40,24 @@ Dans le but de maintenir la cohérence avec la vision du projet, qui consiste à
 
 * ### Implication des 2 serveurs mail :
 
-En séparant les services de gestion et la consultation des mails, cela pourrait :
+   En séparant les services de gestion et la consultation des mails, cela pourrait :
 
-1. Répartir la charge de "travail" : Si le service mail est très utilisé, la séparation des deux services peut permettre de répartir la charge entre les deux serveurs, ce qui peut améliorer les performances globales du système.
+   1. Répartir la charge de "travail" : Si le service mail est très utilisé, la séparation des deux services peut permettre de répartir la charge entre les deux serveurs, ce qui peut améliorer les performances globales du système.
 
-2. Simplifier la gestion : La séparation des deux services peut faciliter la gestion et la maintenance du système. Par exemple, il est plus facile de mettre à jour ou de réparer un seul serveur à la fois plutôt que de devoir tout faire en même temps.
+   2. Simplifier la gestion : La séparation des deux services peut faciliter la gestion et la maintenance du système. Par exemple, il est plus facile de mettre à jour ou de réparer un seul serveur à la fois plutôt que de devoir tout faire en même temps.
 
-3. Un coût supplémentaire : La séparation des deux services implique la création et la gestion de deux serveurs distincts, ce qui peut entraîner des coûts supplémentaires en termes d'infrastructure et de personnel.
+   3. Un coût supplémentaire : La séparation des deux services implique la création et la gestion de deux serveurs distincts, ce qui peut entraîner des coûts supplémentaires en termes d'infrastructure et de personnel.
 
-* ### Stockage des mails :
+Ensuite, le service mail de Woodytoys sera agencé de manière a ce que en plus des employés, les utilisateurs externes aient accès à celui-ci. C'est pourquoi il sera dans la DMZ au côté du DNS et service web. 
+La DMZ sera quant à elle protégée par un firewall pour empêcher le trafic/mail indésirable d'accéder à d'autres parties du réseau ainsi que la gestion de spams et protection contre les attaques.
 
-* ### Authentification des utilisateurs : 
+La base de donnée sera donc accessible au service mail pour différents raisons:
+
+* La vérification des identifiants des utilisateurs : Lorsqu'un utilisateur va envoyer un e-mail à partir de son compte de messagerie, le serveur mail doit vérifier si les identifiants fournis sont corrects. Pour cela, le serveur mail doit interroger la base de données pour vérifier si l'utilisateur est authentifié.
+* Gestion des boîtes mails : Les boîtes mails sont généralement stockées dans une base de données. Le serveur de messagerie doit accéder à la base de données pour lire ou écrire des messages dans la boîte aux lettres.
+* Filtrage de spam : Les serveurs de messagerie utilisent souvent des filtres de spam pour bloquer les messages indésirables. Les filtres de spam peuvent utiliser des listes noires et des listes blanches pour déterminer quels messages sont autorisés ou bloqués. Ces listes seraient stocké dans la base de données.
+
+Les ports utilisés par le service mail seront les ports 25 et 587 pour SMTP, le port 143 pour IMAP et finalement l'utilisation du port 465 SSL qui permet d'assurer que les informations sensibles telles que les noms d'utilisateur, les mots de passe et les messages électroniques sont chiffrées et protégées contre les attaques malveillantes.
 
 ## Liste des solutions logicielles
 
