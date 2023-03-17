@@ -121,27 +121,35 @@ L’externalisation du stockage des données confère au prestataire un accès i
 
 **2. Amazon AWS**
 
-Amazon Web Services ou AWS (abréviation) est un fournisseur de services en cloud populaire qui offre des services à la demande, tels que le calcul, le stockage, la mise en réseau, la sécurité, les bases de données, etc., accessibles par Internet dans le monde entier, sans que l’utilisateur ait à gérer ou à surveiller ces ressources. Il est également polyvalent, sûr et fiable et est le plus recherché sur le marché en matière de cloud computing et de compétences matérielles. La raison principale en est la portée du marché d’Amazon Web Services, la qualité des services et du support qu’il fournit et les avantages qu’il offre.
-Il est un leader mondial en termes de part de marché du cloud public et fournit des solutions de cloud dans 245 pays différents à travers le monde.  Il fournit plus de 200 services de cloud computing, qui touchent des domaines tels que l’informatique, la santé, la sécurité, l’environnement, l’éducation et la santé.
+Amazon Web Services (AWS) est un fournisseur de services en cloud populaire qui offre des services à la demande comme par exemple le stockage, la mise en réseau, la sécurité, etc.
+Il est un leader mondial en termes de part de marché du cloud public et fournit des solutions de cloud dans 245 pays différents à travers le monde.  Il fournit plus de 200 services de cloud computing, touchant différents domaines tels que l’informatique, la santé, la sécurité, etc.
 
 **Avantages**
 
-Le fait qu’AWS possède plus de 10 ans d’expérience dans le cloud computing garantit de nombreux avantages de la plate-forme. Pas pour rien, de nombreuses organisations renommées confient leurs données, projets, analyses, rapports et même toute leur infrastructure à ce service. Les principaux avantages d’AWS sont:
+- Popularité et expérience
 
-Le réseau le plus large dans les centres de données du monde entier: il offre une grande fiabilité et sécurité dans ses services et dans l’infrastructure réseau qu’il propose à ses clients. Sa vaste expérience a également permis à la gamme de services qu’elle propose d’être beaucoup plus large que celle d’autres plates-formes similaires.
-Excellente flexibilité pour les projets de développement: quel que soit le type de produit, de projet ou de solution que vous devez intégrer dans votre équipe de travail ou votre entreprise, vous trouverez dans AWS tous les services nécessaires pour le réaliser. Les outils sont très adaptables et faciles à personnaliser en fonction des besoins de chaque environnement.
-Faible coût et opportunité d’économies: en n’ayant pas à investir dans la maintenance et la rénovation du matériel et des logiciels, vous pouvez vous concentrer sur les objectifs fondamentaux de votre entreprise ou organisation. De plus, AWS ne facture que l’utilisation des services et est évolutif, par exemple les prix et les fonctionnalités proposés par Amazon Elastic Compute Cloud.
+AWS possède plus de 10 ans d’expérience dans le cloud computing, ce service est très populaire au vu des nombreuses organisations ayant confié leurs infrastructures, données, projets et autres au service d'Amazon.  Il offre une grande fiabilité et sécurité dans ses services et dans l’infrastructure réseau qu’il propose à ses clients. 
+
+- Flexibilité
+
+Peu importe le type de produit, de projet ou de solution que nous devons intégrer dans notre équipe de travail, on peut trouver dans AWS tous les services nécessaires pour le réaliser. Les outils sont très adaptables et facilement personalisables en fonction des besoins de chaque environnement.
+
+- Prix
+
+Nous pouvons nous concentrer sur les objectifs fondamentaux de notre projet car nous n'aurons pas besoin d'investir dans une maintenance. De plus, AWS ne facture que l’utilisation des services et est évolutif.
 
 **Inconvénients**
 
+- Besoin d'expérience
 
-Bien que le potentiel d’AWS soit vraiment grand, il existe des cas dans lesquels les services, la structure de travail et la gestion de la plate-forme peuvent être négatifs. Par conséquent, en tenant compte des caractéristiques de votre entreprise, organisation ou projet, vous devez prendre en compte les inconvénients suivants que vous pourriez avoir lors de la migration vers le cloud AWS.
+Si on veut effectuer des tâches simples ou créer un logiciel par nous et ce sans aucune expérience, AWS ne sera pas la meilleure option pour nous. Les outils sont un peu compliqués pour les utilisateurs débutants.
 
-Très compliqué pour les utilisateurs inexpérimentés: si vous souhaitez effectuer des tâches simples ou créer un logiciel par vous-même et que vous n’avez aucune expérience, AWS n’est pas la meilleure option pour vous. Les outils sont un peu compliqués pour les utilisateurs débutants, dans ces cas il vaut mieux décider de créer un compte sur Google Cloud , ses outils sont plus faciles à utiliser.
-Il n’est pas adapté à des environnements spécifiques: étant une plateforme aussi grande et variée, il est très facile de se perdre dans la quantité de services proposés et de laisser de côté le travail, le projet ou les besoins de l’entreprise. Si vous recherchez une plate-forme avec des outils pour les environnements réglementés, AWS n’est pas la plus adaptée.
-Budget et planification des coûts difficiles: si dans certains cas, les frais d’utilisation peuvent être un avantage, dans d’autres non. Lorsque la planification des coûts est stricte, il peut être très difficile de déterminer le montant total des frais pour les services achetés , en particulier lorsque le flux de travail est plus intense.
+- Inadapté à des environnements spécifiques
 
-- Digital Ocean 
+Étant une plateforme aussi grande et variée, il est très facile de se perdre dans la quantité de services proposés et de laisser de côté le travail, le projet ou les besoins de l’entreprise. Si nous recherchons une plate-forme avec des outils pour les environnements réglementés, AWS n’est pas la plus adaptée.
+
+
+**3. Digital Ocean** 
 
 Digital Ocean est une solution populaire de services en cloud dotée d’une infrastructure robuste et qui fournit de multiples services tels que des machines virtuelles, des équilibreurs de charge, des bases de données, des outils pour les développeurs, etc.
 
