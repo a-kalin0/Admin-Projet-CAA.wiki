@@ -231,6 +231,11 @@ L'une des plus grosses forces de Hostinger est son service client rapide et qual
 
 - Prix : 
 
+Les formules d’hébergement Cloud de Hostinger sont faciles et simples à utiliser. Voici les différentes offres d'hébergement cloud : 
+
+![image](https://user-images.githubusercontent.com/114411228/226053862-37592f84-892c-4c6b-bc42-0703c57604a0.png)
+
+
 https://www.bitcatcha.fr/hebergeur/hostinger/
 
 **Inconvénients**
