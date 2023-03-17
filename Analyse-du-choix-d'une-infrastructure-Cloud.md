@@ -177,7 +177,10 @@ DigitalOcean propose un service à la clientèle réactif et efficace, avec un s
 
 - Prix
 
-Malheureusement, Digital Ocean ne propose pas de plan de départ gratuit. Ce qui est dommage au vu des nombreuses qualités du service d'hébergement.
+Malheureusement, Digital Ocean ne propose qu'un plan d'essai gratuit de 14 jours. Ce qui est dommage au vu des nombreuses qualités du service d'hébergement. 
+
+![image](https://user-images.githubusercontent.com/114411228/226057404-146430bf-2861-46c9-9c1a-eb8cbd99ffd6.png)
+
 
 **4. Planet Hoster**
 
