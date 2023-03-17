@@ -146,8 +146,8 @@ Pour la gestion des mails, Woodytoys utilisera le serveur logiciel Postfix en ra
 
 ### Les étapes de configuration : 
 
-1. Disposer d'un service DNS fonctionnel
-2. Ajouter un enregistrement MX pour le domaine dans la configuration du serveur DNS.
+1. Avoir un service DNS fonctionnel
+2. Ajouter une entrée MX dans la configuration du serveur DNS pour le domaine concerné, afin de spécifier les serveurs de messagerie qui doivent recevoir les e-mails destinés à ce domaine.
 3. Créer un conteneur pour Postfix et le configurer en tant que serveur SMTP
 4. Créer un conteneur pour Dovecot et le configurer en tant que serveur POP3 et IMAP
 5. Vérifier si on a bien une connexion entre les services et la base de donné
