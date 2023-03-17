@@ -189,13 +189,13 @@ Malheureusement, Digital Ocean ne propose pas de plan de départ gratuit. Ce qui
 
 En matière de responsabilité envers l'environnement, Planet Hoster est ce qu'on peut appeler un hébergeur web vert pour les différents engagements qu'il indique :  
   
-    * Éclairage LED dans les bureaux
-    * Tri sélectif et bureau sans papiers
-    * Dons à des organismes et associations caritatives
-    * Incitation des employés de l’entreprise au covoiturage ou à l’utilisation d’un moyen de déplacement écoresponsable (vélo, transports en commun)
-    * Énergie provenant à 100% de barrages hydroélectriques pour alimenter son datacenter canadien
-    * Utilisation d’énergies renouvelables pour l’alimentation de ses datacenters situés en France et en Suisse
-    * Sélection des serveurs en fonction de leur efficacité énergétique
+      1. Éclairage LED dans les bureaux
+      2. Tri sélectif et bureau sans papiers
+      3. Dons à des organismes et associations caritatives
+      4. Incitation des employés de l’entreprise au covoiturage ou à l’utilisation d’un moyen de déplacement écoresponsable (vélo, transports en commun)
+      5. Énergie provenant à 100% de barrages hydroélectriques pour alimenter son datacenter canadien
+      6. Utilisation d’énergies renouvelables pour l’alimentation de ses datacenters situés en France et en Suisse
+      7. Sélection des serveurs en fonction de leur efficacité énergétique
 
 Service Clientèle : 
 
