@@ -275,7 +275,7 @@ Hébergeur Cloud : Microsoft Azure Container Service
 L'ensemble de l'infrastructure cloud se baserai sur des conteneurs abritant les différents services du réseau de l'entreprise Woodytoys (SOA, mail, web, firewall, DB, ...). Pour cela, il suffirait de repartir sur les fichiers de configuration du premier quadri sur lesquels on a travaillé en cours. 
 
 ## Bibliographie 
-* Exemple : NOM PRENOM AUTEUR, "titre article", date de publication ou de dernière modification (N.A. si pas), lien url, dernière date de consultation
+
 * [1] ALFA-SAFETY EXPERTS CLOUD ET DEVOPS, "Notre expertise Cloud", 2023, [lien url](https://www.alfa-safety.fr/hebergement-cloud/), 17/03/2023
 * [2] BLOGUE EN RÉFÉRENCEMENT WEB (SEO) MÉDIAs SOCIAUX ET MARKETING INTERNET, "Les 6 principes à suivre pour une efficacité du Cloud Computing", 2023, [lien url](https://www.dannykronstrom.com/blog-marketing-web/6-principes-cloud-computing/), 17/03/2023
 * [3] CENTRE D'ARCHITECTURE CLOUD, "Bonnes pratiques et architecture de référence pour la conception de VPC", 2023, [lien url](https://cloud.google.com/architecture/best-practices-vpc-design?hl=fr), 17/03/2023
