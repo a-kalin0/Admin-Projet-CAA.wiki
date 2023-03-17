@@ -219,9 +219,9 @@ Vous bénéficierez d’une sauvegarde quotidienne gratuite, d’un SSL gratuit 
 
 **Avantages**
 
-- Rapidité : 
+- Rapidité/Disponibilité : 
 
-- Disponibilité : 
+Hostinger propose un service d'hébergement cloud relativement rapide et efficace. Étant donné que Hostinger possède 6 centres de données dans le monde, chose qui lui garantit 99,9% de disponibilité dans le monde.
 
 - Service clientèle : 
 
