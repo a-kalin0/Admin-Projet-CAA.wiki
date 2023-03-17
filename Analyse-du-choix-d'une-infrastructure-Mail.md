@@ -51,7 +51,7 @@ Les ports utilisés pour le service mail seront les ports 25 et 587 pour SMTP, l
 ## Liste des solutions logicielles
 
 * ### Identification des logiciel serveurs POP ou IMAP : [1]
-  - **Dovecot** :  Il est open source et prend en charge les protocoles IMAP et POP3. Cette application est à la fois rapide, évolutive et dotée de fonctionnalités avancées telles que la recherche de texte intégral et le support de SSL/TLS. La sécurité est la priorité de Dovecot, ce qui explique sa grande popularité et sa facilité d'utilisation et de configuration.
+  - **Dovecot** :  Il est open source et prend en charge les protocoles IMAP et POP3. Cette application est à la fois rapide, évolutive et dotée de fonctionnalités avancées telles que la recherche de texte intégral et le support de SSL/TLS. La sécurité est la priorité de Dovecot, ce qui explique sa grande popularité et sa facilité d'utilisation et de configuration. [14]
   - **Cyrus IMAP** : Il est open source et il est principalement destiné à la gestion d’un grand nombre de comptes de courrier électroniques. [3]
   - **Mercury** : Il est open source et il est très facile à installer et peut être configuré en moins d’une minute. Cependant, sa principale lacune est qu’il est recommandé de l’exécuter sur des serveurs Windows XP. Dans notre cas, nous ne le retiendrons pas comme candidat. [4]
 
@@ -64,9 +64,9 @@ Cyrus| Oui | Non | Oui | Oui | Oui | Oui | Oui | Oui | Oui
 Mercury | Non | Oui | Non | Oui | Oui | Non | Oui | Oui
 
 * ### Identification des logiciel serveurs SMTP : [1]
-  - **Sendmail** : C'est un MTA open source souvent utilisé avec des serveurs Linux sur Docker. Bien qu'il soit connu pour sa capacité à gérer de gros volumes de courrier électronique, sa lenteur, sa complexité et sa maintenance difficile ont fait l'objet de nombreuses critiques. Toutefois, Sendmail est également reconnu pour sa sécurité et sa flexibilité. [5]
-  - **Exim** : C'est un MTA open source très flexible et facile à utiliser, qui est couramment utilisé avec des serveurs Linux sur Docker. Il est apprécié par de grosses entreprises qui peuvent traiter efficacement plusieurs milliers de messages à l'heure. De plus, Exim est connu pour sa fiabilité et sa sécurité. [6]
-  - **PostFix** : il est open source et très utilisé pour la livraison de courriels. Il s'agit d'une alternative plus rapide et facile à administrer que Sendmail, appréciée pour sa sécurité, sa simplicité, sa fiabilité et sa stabilité, surtout lorsqu'il est comparé à d'autres services similaires. [7]
+  - **Sendmail** : C'est un MTA open source souvent utilisé avec des serveurs Linux sur Docker. Bien qu'il soit connu pour sa capacité à gérer de gros volumes de courrier électronique, sa lenteur, sa complexité et sa maintenance difficile ont fait l'objet de nombreuses critiques. Toutefois, Sendmail est également reconnu pour sa sécurité et sa flexibilité. [5][12]
+  - **Exim** : C'est un MTA open source très flexible et facile à utiliser, qui est couramment utilisé avec des serveurs Linux sur Docker. Il est apprécié par de grosses entreprises qui peuvent traiter efficacement plusieurs milliers de messages à l'heure. De plus, Exim est connu pour sa fiabilité et sa sécurité. [6][12][13]
+  - **PostFix** : il est open source et très utilisé pour la livraison de courriels. Il s'agit d'une alternative plus rapide et facile à administrer que Sendmail, appréciée pour sa sécurité, sa simplicité, sa fiabilité et sa stabilité, surtout lorsqu'il est comparé à d'autres services similaires. [7][11][12]
   - **Qmail** : il est similaire à Exim ou PostFix, mais il possède des commandes simples en respectant la règle du KISS, ce qui le rend efficace. De plus, il a été conçu pour être très sécurisé. [8]
 
 * ### Tableau de comparaison des logiciel serveur SMTP : [1]
@@ -97,7 +97,7 @@ Pour le critère base de données, cela correspond à un système de stockage qu
         **_Inconvénient de Cyrus IMAP :_**
         * Il peut être difficile à comprendre
 
-       **_Avantages de Dovecot :_** [9]
+       **_Avantages de Dovecot :_** [9][14]
        * Faible taux de pannes et une haute disponibilité grâce à la réplication des données.
        * Open-source et gratuit
        * Dovecot est facile à configurer et une grande quantité de documentation est disponible.
@@ -113,12 +113,12 @@ Pour le critère base de données, cela correspond à un système de stockage qu
          Puisque la lenteur est un défaut connu, Exim et Sendmail sont exclus de la liste des logiciels possibles pour la gestion des mails. Ainsi, seuls 
          qmail et Postfix seront retenu.
 
-       **_Avantages de Postfix :_** [10]
+       **_Avantages de Postfix :_** [10][12]
        * Efficace et rapide avec une utilisation optimale des ressources
        * Une documentation de qualité incluant des exemples pratiques
        * Un développement actif avec des mises à jour régulières tous les 2 à 3 mois
 
-       **_Désavantages de Postfix :_**
+       **_Désavantages de Postfix :_** [12]
        * La configuration de Postfix est très complexe et peut prendre beaucoup de temps
 
        **_Avantages de qmail :_** [10]
@@ -163,4 +163,8 @@ Pour la gestion des mails, Woodytoys utilisera le serveur logiciel Postfix en ra
 * [7] Wikipédia, [Postfix](https://fr.wikipedia.org/wiki/Postfix), version du 22 avril 2022, consulté le 06/03/2023
 * [8] Wikipédia, [qmail](https://fr.wikipedia.org/wiki/Qmail), version du 20 février 2023, consulté le 06/03/2023
 * [9] stackoverflow, [Difference between Dovecot and Cyrus](https://stackoverflow.com/questions/19130421/differences-between-dovecot-and-cyrus), version du 02 octobre 2013, consulté le 06/03/2023
-* [10] StackExchange, [Do you use postfix or qmail and why](https://serverfault.com/questions/126951/do-you-use-postfix-or-qmail-and-why), version du 15 juillet 2015, consulté le 06/03/2023 
+* [10] StackExchange, [Do you use postfix or qmail and why](https://serverfault.com/questions/126951/do-you-use-postfix-or-qmail-and-why), version du 15 juillet 2015, consulté le 06/03/2023
+* [11] Formatux, [Serveur de messagerie Postfix](https://www.formatux.fr/formatux-services/module-070-postfix/index.html), consultée le 17/03/2023
+* [12] Elvis Plesky, [Postfix vs Sendmail vs Exim](https://www.plesk.com/blog/various/postfix-vs-sendmail-vs-exim/), version du 15 juillet 2021, consultée le 17/03/2023
+* [13] exim, [Exim Internet Mailer](https://www.exim.org/index.html), consultée le 17/03/2023
+* [14] LiveAgent, [Dovecot](https://www.liveagent.fr/integrations/dovecot/), consultée le 17/03/2023
