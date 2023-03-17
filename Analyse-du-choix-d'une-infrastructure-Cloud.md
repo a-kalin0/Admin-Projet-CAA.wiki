@@ -250,11 +250,14 @@ Contrairement aux autre hébergeurs, Hostinger ne fournit pas de sauvegarde quot
  
 
 ### Présentation du choix et justification de la solution sélectionnée  
-   ==> Planet Hoster : Au regard des différents critères de l'entreprise, Planet Hoster semble être le plus approprié pour l'hébergement cloud.  
+   ==> Pour une entreprise qualifiée : Planet Hoster : Au regard des différents critères de l'entreprise, Planet Hoster semble être le plus approprié pour l'hébergement cloud.  
    ==> Ci dessous, un avis de test ainsi que le test complet sur ce lien : [ici](https://www.presse-citron.net/hebergeur/planethoster/)  
 
 ![image](https://user-images.githubusercontent.com/114411228/223373636-f5904b2b-13a8-4f77-9a35-38693937ea1f.png)
 
+
+   ==> Dans le cadre de notre projet : Microsoft Azure Container Service : Pour le projet, Azure semble le plus approprié au vu de ses avantages ainsi que de son offre ACS compatible avec notre choix d'architecture qui partirait sur une infrastructure CaaS (Container as a Service).
+   
 
 ## Synthèse de la solution finale et de son architecture : Description de l'ensemble et identification des éléments importants de l'infrastructure.
 
