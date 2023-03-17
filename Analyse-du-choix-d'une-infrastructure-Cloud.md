@@ -185,15 +185,9 @@ https://www.bitcatcha.fr/hebergeur/hostinger/
 
 **Inconvénients**
 
-1. Pas de sauvegarde quotidienne
+1. Pas de sauvegarde quotidienne gratuite
 
-L’absence de cette fonctionnalité m’a littéralement brisé le cœur et m’a fait verser une petite larme. Nous étions tellement habitués à des sauvegardes quotidiennes avec les autres hébergeurs web que cela nous a procuré une sensation d’insécurité
-
-Cette fonctionnalité est gratuite, mais uniquement lorsque l’on choisit leur formule d’hébergement partagé Business (qui coûte plus cher, évidemment) ou bien elle peut être achetée au prix de 0,99 €/mois. C’est dommage qu’elle ne soit pas gratuite avec la formule d’hébergement partagé Premium, mais voyez les choses ainsi : les prix de lancement de Hostinger sont déjà les plus bas du marché. Ils méritent de gagner un peu plus d’argent grâce à certaines fonctionnalités.
-
-Si vous ne voulez pas payer plus cher pour les services de sauvegarde, rassurez-vous: Hostinger fournit une sauvegarde hebdomadaire gratuite pour tous ses comptes.
-
-Ce n’est pas aussi bien qu’une sauvegarde quotidienne, mais c’est déjà ça et … c’est gratuit.
+Contrairement aux autre hébergeurs, Hostinger ne fournit pas de sauvegarde quotidienne gratuite (Sauf si on passe à un abonnement plus cher). Il existe seulement une sauvegarde hebdomadaire gratuite. Dans le cadre de notre projet, cela pourrait potentiellement suffire (et encore) mais pour une entreprise de taille conséquente cela peut poser problème. Après, les prix de Hostinger restent les plus bas du marché.
 
 
    * Classification des solutions identifiées en regard des critères, sur base d'éléments factuels référencés
