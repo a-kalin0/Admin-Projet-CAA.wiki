@@ -100,11 +100,11 @@ Possibilité de migrer des applications/pages existantes sans modifications. Azu
 
 Azure porte une attention particulière aux questions de sécurité des données. La société figure d’ailleurs comme le leader en matière de sécurité par rapport à la concurrence via une protection sur plusieurs niveaux. De plus, les données conservées dans le cloud ne sont pas exposées aux risques inhérents à la gestion locale dans l’entreprise, comme les virus ou l’absence de sauvegarde sur le disque dur.
 
-- Évolutivité
+- Évolutivité  
 
 L'évolutivité d'Azure est bonne. Si l'application/le serveur web grandit et compte de nombreux utilisateurs ou consomme une quantité massive de données. Dans ce cas, l'ajout de machines supplémentaires avec Azure est aussi simple que la modification d'une valeur dans le fichier de configuration.
 
-– Qualité
+- Qualité  
 
 Azure est également réputé pour la disponibilité et la qualité de de service. L’entreprise affiche en ce sens un score de 99,95 % en matière de « Service Level Agreement » (SLA), c’est-à-dire en ce qui concerne le niveau de qualité de service contractuellement exigé. Celui-ci est proche de la perfection, ce qui explique la montée en puissance de la firme.
 
