@@ -247,8 +247,12 @@ Contrairement aux autre hébergeurs, Hostinger ne fournit pas de sauvegarde quot
 
 ### Classification des solutions identifiées en regard des critères, sur base d'éléments factuels référencés
 
+1. Microsoft Azure
+2. Planet Hoster
+3. Hostinger
+4. AWS
+5. Digital Ocean
  
-
 ### Présentation du choix et justification de la solution sélectionnée  
    ==> Pour une entreprise qualifiée : Planet Hoster : Au regard des différents critères de l'entreprise, Planet Hoster semble être le plus approprié pour l'hébergement cloud.  
    ==> Ci dessous, un avis de test ainsi que le test complet sur ce lien : [ici](https://www.presse-citron.net/hebergeur/planethoster/)  
