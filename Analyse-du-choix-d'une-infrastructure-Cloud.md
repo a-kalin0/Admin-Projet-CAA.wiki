@@ -225,6 +225,10 @@ Vous bénéficierez d’une sauvegarde quotidienne gratuite, d’un SSL gratuit 
 
 - Service clientèle : 
 
+L'une des plus grosses forces de Hostinger est son service client rapide et qualitatif. Comme dit plus bas : 
+
+> Non seulement l’équipe nous a répondu presque immédiatement (nous avons dû attendre quelques secondes, mais c’est assez impressionnant si on compare avec les 30 minutes qu’il a fallu attendre avec un autre hébergeur web), ils étaient bien informés, patients et, je vous le dis, ils étaient également très drôles. Ils vous accompagneront et éluderont les questions qui vous taraudent en vous aidant à résoudre vos problèmes étape par étape.
+
 - Prix : 
 
 https://www.bitcatcha.fr/hebergeur/hostinger/
