@@ -294,5 +294,5 @@ L'ensemble de l'infrastructure cloud se baserai sur des conteneurs abritant les 
 * [16] DAREN LOW, "Avis Hostinger – 10 avantages et 2 inconvénients (vitesse du serveur et disponibilité testées sur 3 sites différents!)", 17/02/2023, [lien URL](https://www.bitcatcha.fr/hebergeur/hostinger/), 17/03/2023
 * [17] FLEXIT-PATRICK, "Tout savoir sur la plateforme de Cloud Microsoft Azure", 6/10/2020, [lien URL](https://flex-it.fr/cloud/tout-savoir-sur-la-plateforme-de-cloud-microsoft-azure/), 17/03/2023
 * [18] MARIANA CLARK-BACK4APP, "Qu’est-ce que Digital Ocean ?", 2022, [lien URL](https://blog.back4app.com/fr/quest-ce-que-digital-ocean/#:~:text=Digital%20Ocean%20ne%20fournit%20pas,un%20inconvénient%20de%20Digital%20Ocean.), 17/03/2023
-* [19]
-* [20]
+* [19] MOBISKILL, "AWS vs Azure: Quelle plateforme cloud choisir?", 4/03/2022, [lien URL](https://mobiskill.fr/blog/conseils-emploi-tech/aws-vs-azure-quelle-plateforme-cloud-choisir/), 17/03/2023
+* [20] MAXIME AULNE-CLUBIC, "Comparatif des meilleurs hébergeurs cloud (2023)", 06/03/2022, [lien URL](https://www.clubic.com/pro/it-business/hebergement-site-web/hebergement-dedie-internet/article-850337-1-selection-meilleurs-hebergements-cloud.html), 17/03/2023
