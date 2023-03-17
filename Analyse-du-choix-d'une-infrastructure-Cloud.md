@@ -18,7 +18,7 @@
 4. Division de l'infrastructure en deux parties : public et privé. Cela peut se faire via l'utilisation d'un cloud hybride, qui se trouve entre le cloud privé et le cloud public.
 
 
-## Identification des choix architecturaux à poser : [4]
+## Identification des choix architecturaux à poser : [1][2][3][4][8][9][10][11][14]
 ### Discussion des alternatives possibles  
 
 **1. VPS**
@@ -74,7 +74,7 @@ Les conteneurs créent des environnements cohérents dans lesquels vous pouvez d
    3. Évolutivité et flexibilité  
    4. Sécurité  
 
-### Identification des solutions possibles [5][6][7][13]
+### Identification des solutions possibles [5][6][7][12][13][16][17][18][19][20]
    
 **1. Microsoft Azure**
 
