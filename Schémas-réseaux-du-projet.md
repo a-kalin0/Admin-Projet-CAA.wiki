@@ -17,11 +17,9 @@ Pour le schéma réseau de Woodytoys, nous sommes partis sur les choix suivants 
    * Le second pare-feu permet d'isoler l'intranet et le LAN. Il permet aussi de protéger la DB. C'est un ajout de sécurité non négligeable.
 
 
-## Schéma Infra 
+## Schéma Infrastructure Cloud et Conteneurisation
 
-MISE A JOUR A VENIR
-
-![image](https://user-images.githubusercontent.com/114411228/223449122-cded5786-c063-432c-a26a-9522748e7663.png)
+![image](https://user-images.githubusercontent.com/114411228/226182483-c9a53daf-ec3a-4788-8486-c378831ae338.png)
 
 ### Explication et justification 
 
