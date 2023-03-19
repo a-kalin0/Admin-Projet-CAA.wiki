@@ -64,7 +64,7 @@ Les conteneurs créent des environnements cohérents dans lesquels vous pouvez d
     
 ### Traduction du choix d'architecture en schéma réseau  
      
-[Cliquez ici](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Schémas-réseaux-du-projet#schéma-infra)
+[Cliquez ici](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Schémas-réseaux-du-projet#schéma-infrastructure-cloud-et-conteneurisation)
 
 ## Choix des solutions d'hébergement
 ### Détermination des critères de choix en regard des besoins [1][2][3][4]
