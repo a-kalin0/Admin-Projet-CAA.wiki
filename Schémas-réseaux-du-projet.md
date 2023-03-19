@@ -23,8 +23,8 @@ Pour le schéma réseau de Woodytoys, nous sommes partis sur les choix suivants 
 
 ### Explication et justification 
 
-==> Même chose que le schéma Woodytoys mais version Cloud
+Nous avons réparti les différents services en fonction de leur emplacement dans la zone. Par conséquent, les services situés dans l'intranet partageront le même réseau et les services situés dans la DMZ en feront de même. Cependant, malgré cette disposition logique, nous avons décidé d'isoler la base de données dans une DMZ distincte pour plus de sécurité.
 
-==> A CORRIGER !!! PAS "serveurs" mais "conteneurs" 
+Un volume a été place dans la même zone que la base de données. Ce volume est utilisé pour stocker les fichiers de données ainsi que les fichiers journaux, lesquels permettent de conserver les informations de façon permanente tout en préservant la cohérence et l'intégrité des données en cas de dysfonctionnement ou d'erreur système.
 
 - Auteurs des deux schémas : Arthur Kalinowska et Anthony Iv.
