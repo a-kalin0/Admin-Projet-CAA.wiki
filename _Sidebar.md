@@ -26,4 +26,4 @@
    * [Bibliographie](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Analyse-du-choix-d'une-infrastructure-Web#bibliographie) 
 5. [Schémas réseaux](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Schémas-réseaux-du-projet)
    * [Woodytoys](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Schémas-réseaux-du-projet#schéma-woodytoys)
-   * [Infra](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Schémas-réseaux-du-projet#schéma-infra)
+   * [Infrasctrure Cloud et Conteneurisation](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Schémas-réseaux-du-projet#schéma-infrastructure-cloud-et-conteneurisation)
