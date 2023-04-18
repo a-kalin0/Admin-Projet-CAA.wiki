@@ -3,9 +3,9 @@
 ## Membres du groupe du projet 
 Nom Prénom|Pseudo GitHub|Sujet de l'analyse
 ----------|-------------|------------------
-DE DRYVER Cédric | DeDryverC | Web
-IV Anthony| Antho3004 | Mail
-KALINOWSKA Arthur | a-kalin0 | Cloud
+DE DRYVER Cédric | DeDryverC | [Web](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Analyse-du-choix-d'une-infrastructure-Web)
+IV Anthony| Antho3004 | [Mail](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Analyse-du-choix-d'une-infrastructure-Mail)
+KALINOWSKA Arthur | a-kalin0 | [Cloud](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Analyse-du-choix-d'une-infrastructure-Cloud)
 
 ## Description du projet 
 
