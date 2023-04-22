@@ -14,7 +14,13 @@
 
 ### Lancement du conteneur
 
+==> Étapes
+
+==> Commandes + images
+
 ### Test de fonctionnement
+
+==> Commandes + images
 
 ## Soa
 
@@ -32,4 +38,10 @@
 
 ### Lancement du conteneur
 
+==> Étapes 
+
+==> Commandes + images
+
 ### Test de fonctionnement
+
+==> Commandes + images
