@@ -11,19 +11,10 @@ User 1 et User 2 sont nos deux conteneurs employés qui vont nous permettre de t
 - Explication : 
 
    - FROM : 
-   - MAINTAINER :
+   - MAINTAINER : 
    - RUN apt : 
-      - 
-      - 
-      - 
-      - 
-      - 
-      - 
-      -
-      -
-      - 
-    - ENTRYPOINT
-    - CMD  
+   - ENTRYPOINT
+   - CMD  
 
 ### Lancement du conteneur
 
