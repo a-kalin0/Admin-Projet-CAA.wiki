@@ -34,7 +34,7 @@
    * [WEB](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/WEB)
       * [Web](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/WEB/Web)
       * [DB](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/WEB/DB)
-   * [MAIL](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Mail)
+   * [MAIL](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/MAIL)
    * [CLOUD](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Cloud)
 7. [Analyse de sécurité](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Analyse-de-sécurité)
    * 1
