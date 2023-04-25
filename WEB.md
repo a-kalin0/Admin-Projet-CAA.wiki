@@ -50,16 +50,16 @@ Explication :
 
 - Mysql -uroot -p / Mysql -u <user>
 
-==> Image
+![image](https://user-images.githubusercontent.com/114412816/234325904-675d66ad-2457-40dc-897a-43e0b6db0805.png)
 
 - Show databases; 
 
-==> Image
+![image](https://user-images.githubusercontent.com/114412816/234325984-215bb335-0cb8-4d31-9ec5-1a154d93400e.png)
 
 - Use <database>;
 
-==> Image
+![image](https://user-images.githubusercontent.com/114412816/234326434-92231557-d5ec-4bcd-9eaf-0ee4bb5e63cf.png)
 
 - SELECT * FROM <table>;
 
-==> Image
+![image](https://user-images.githubusercontent.com/114412816/234326510-f4105072-6d8a-44ce-b736-5d2d06998497.png)
