@@ -24,7 +24,9 @@
 
 ### Test de fonctionnement
 
-==> Commandes + images
+- Links http://www.woodytoys.lab/index.php
+
+==> Image
 
 ## DB
 
@@ -46,4 +48,18 @@
 
 ### Test de fonctionnement
 
-==> Commandes + images
+- Mysql -uroot -p / Mysql -u <user>
+
+==> Image
+
+- Show databases; 
+
+==> Image
+
+- Use <database>;
+
+==> Image
+
+- SELECT * FROM <table>;
+
+==> Image
