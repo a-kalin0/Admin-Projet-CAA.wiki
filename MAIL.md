@@ -25,3 +25,25 @@
 ### Test de fonctionnement
 
 ==> Commandes + images
+
+- Dans le conteneur mail : 
+
+   - Ajouter les users : adduser <user> + mot de passe <user> 
+
+- Dans les 2 conteneurs employé :
+
+   - Ajouter le user dédié : adduser <user> + mot de passe <user>
+
+   ==> image
+
+   - Ajouter les fichiers .muttrc : nano .muttrc 
+
+   ==> image
+
+   - Passer en mode super utilisateur : su <user>
+
+   ==> image
+
+   - Tester le mail : mutt  
+
+   ==> images
