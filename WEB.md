@@ -2,9 +2,9 @@
 
 ### Dockerfile
 
-==> Image 
+![image](https://user-images.githubusercontent.com/114412816/234321426-d1d25cf7-1509-4ba9-9774-46e78e50ab61.png)
 
-==> Explication
+Explication :
 
 ### Apache2
 
