@@ -18,12 +18,29 @@ User 1 et User 2 sont nos deux conteneurs employés qui vont nous permettre de t
 
 ### Lancement du conteneur
 
-- Étapes
+- Étapes 
 
-1. Construire l'image : <docker build -t >
+1. Construire l'image : <docker build -t "userX">
+
+2. Construire le conteneur : <docker run -d --name userX userX>
+
+3. Lancez le conteneur : <docker exec -it userX /bin/bash> 
+
+- Remarque : 
+
+Étant donné que nous utilisons un docker-compose, toutes les étapes de construction et de lancement sont largement simplifiées. Du coup ça donne ; 
+
+1. Construire le docker-compose : <docker-compose build>
+
+2. Lancer le docker-compose : <docker-compose up -d>
+
+3. Vérification : Docker Desktop
+
 
 ==> Commandes + images
 
 ### Test de fonctionnement
 
 ==> Commandes + images
+
+- Via la commande "ifconfig" : 
