@@ -20,6 +20,10 @@
 
 ==> Commandes + images
 
+- ping 
+
+- dig 
+
 ## Soa
 
 ### Dockerfile
@@ -53,3 +57,9 @@
 ### Test de fonctionnement
 
 ==> Commandes + images
+
+- ping 
+
+- dig 
+
+- dig -x 
