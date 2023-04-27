@@ -18,6 +18,8 @@ Explication :
 
 Explication : 
 
+Dans ce fichier php, on se connecte à la base de données pour pouvoir récupérer les données avec une requête SQL et ensuite dès qu'on a récupéré les données qu'on voulait, on les affiche dans un tableau.
+
 ### Lancement du conteneur
 
 - CLIQUEZ [ICI](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/USERS#lancement-du-conteneur)
@@ -41,6 +43,8 @@ Explication :
 ![image](https://user-images.githubusercontent.com/114412816/234324142-19d8797f-5049-401a-9038-741451866c8c.png)
 
 Explication : 
+
+Ce fichier .sql nous permet de tester le service web en créant une base de données. Si le service web fonctionne on devrait retrouvé les données qu'on a insérer dans notre table sur la page 'http://www.woodytoys.lab/index.php'
 
 ### Lancement du conteneur
 
