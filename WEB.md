@@ -50,6 +50,8 @@ Enfin, le script ferme la connexion à la base de données.
 
 Explication : 
 
+ce Dockerfile crée une image Docker de la base de données MySQL, crée une base de données vide et charge un script SQL au démarrage pour la remplir avec des données initiales.
+
 ### Test.sql
 
 ![image](https://user-images.githubusercontent.com/114412816/234324142-19d8797f-5049-401a-9038-741451866c8c.png)
