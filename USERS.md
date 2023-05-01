@@ -10,11 +10,11 @@ User 1 et User 2 sont nos deux conteneurs employés qui vont nous permettre de t
 
 - Explication : 
 
-   - FROM : 
-   - MAINTAINER : 
-   - RUN apt : 
-   - ENTRYPOINT
-   - CMD  
+   - FROM : Elle spécifie l'image de base à partir de laquelle la nouvelle image sera créée. Dans notre cas, l'image ubuntu:latest est utilisée en tant que base pour créer une nouvelle image
+   - MAINTAINER : Elle permet de définir le nom et l'adresse e-mail du mainteneur de l'image Docker. Dans ce cas, "2TL1-1" est le nom du mainteneur.
+   - RUN apt : Installation de plusieurs outils tels que « net-tools », « nano », « iputils-ping », « traceroute », « dnsutils », « links », « tcpdump » et « mutt ».
+   - ENTRYPOINT : Elle spécifie une commande qui sera exécutée lorsque le conteneur sera lancé. Ici, tail est défini comme commande d'entrée.
+   - CMD : Ici, l'argument -f /dev/null est utilisé pour garder le conteneur actif sans rien faire.
 
 ### Lancement du conteneur
 
