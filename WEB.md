@@ -22,7 +22,15 @@ Notre fichier "apache2.conf" est utilisé pour configurer le serveur Apache en s
 
 Explication : 
 
-Dans ce fichier php, on se connecte à la base de données pour pouvoir récupérer les données avec une requête SQL et ensuite dès qu'on a récupéré les données qu'on voulait, on les affiche dans un tableau.
+La première ligne "<?php echo 'Bienvenue sur le site de Woodytoys !'; ?>" affiche le message de bienvenue sur la page d'accueil du site.
+
+Ensuite, le script PHP établit une connexion à la base de données MySQL en utilisant les informations d'identification de connexion.
+
+Après avoir établi la connexion, le script exécute une requête SQL pour récupérer toutes les données de la table "inventory". Ensuite, il parcourt les résultats de la requête et les affiche dans un tableau HTML en utilisant une boucle while. Chaque ligne du tableau correspond à une entrée dans la table "inventory", et chaque colonne représente un champ dans la table.
+
+Si la requête ne retourne aucun résultat, le script affiche un message indiquant qu'aucun résultat n'a été trouvé.
+
+Enfin, le script ferme la connexion à la base de données.
 
 ### Lancement du conteneur
 
