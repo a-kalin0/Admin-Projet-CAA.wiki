@@ -14,6 +14,8 @@ Ce Dockerfile crée une image Docker contenant une installation de PHP 8.0 avec 
 
 Explication :
 
+Notre fichier "apache2.conf" est utilisé pour configurer le serveur Apache en spécifiant le port d'écoute, le nom de domaine, les fichiers de configuration des modules, les emplacements des fichiers journaux d'erreur et d'accès, et le niveau de verbosité des messages dans le fichier journal d'erreur.
+
 ### Index.php
 
 ![image](https://user-images.githubusercontent.com/114412816/234321972-442888b9-8182-4b26-b10f-b629e4669bc8.png)
