@@ -6,6 +6,8 @@
 
 Explication :
 
+Ce Dockerfile crée une image Docker contenant une installation de PHP 8.0 avec Apache, qui sert une page web à partir du fichier "index.php". L'image expose le port 80 et est configurée pour exécuter Apache en mode "foreground" lorsqu'elle est utilisée pour lancer un conteneur Docker.
+
 ### Apache2
 
 ![image](https://user-images.githubusercontent.com/114412816/234322124-31264645-7ed3-4d93-a8ae-b236eb97b4d4.png)
