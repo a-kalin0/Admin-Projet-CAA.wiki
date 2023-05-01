@@ -36,15 +36,21 @@ Chaque zone est ensuite suivie de son propre fichier de données DNS, qui contie
 
 ### Dockerfile
 
-==> Image 
+![image](https://user-images.githubusercontent.com/114412816/235518097-7b7f6eb1-c010-41d3-9172-55a1e4016857.png)
 
-==> Explication
+Explication :
+
+Ce Dockerfile crée une image Docker à partir de l'image Ubuntu avec le serveur DNS Bind9 installé. Il installe également des outils de réseau, copie les fichiers de configuration pour Bind9 et expose les ports utilisés par le serveur. Enfin, la commande par défaut à exécuter lorsque le conteneur est démarré est le serveur Bind9 en mode daemon.
 
 ### Named.conf
 
 ![image](https://user-images.githubusercontent.com/114411228/234322876-de94c41d-583f-4581-bfa3-fb9f41e8b795.png)
 
-==> Explication
+Explication : 
+
+La section "options" définit les options de configuration générales du serveur, telles que le répertoire de cache, les autorisations de requête, les autorisations de récursion et les adresses IP à écouter.
+
+La section "zone" est utilisée pour définir les zones de recherche du serveur DNS. Ici, il y a une zone racine "." qui est utilisée pour la résolution de noms DNS, la zone "localhost" qui est utilisée pour la résolution des noms locaux, la zone "127.in-addr.arpa" qui est utilisée pour résoudre les adresses IP en noms de domaines, la zone "woodytoys.lab" qui est utilisée pour résoudre les noms de domaines de l'entreprise WoodyToys et enfin la zone "1.20.172.in-addr.arpa" qui est utilisée pour résoudre les adresses IP de l'entreprise WoodyToys en noms de domaines. Chaque zone spécifie également un fichier de zone correspondant pour stocker les enregistrements de ressources correspondants.
 
 ### Wooodytoys.lab
 
