@@ -1,4 +1,12 @@
-analyse sécu
+## Identification des biens à protéger 
+
+## Identification des risques 
+
+## Classification des menaces en fonction des risques
+
+## Contres mesures pour les risques identifiés
+
+## Choix des contre mesures et justification
 
 ![image](https://user-images.githubusercontent.com/114411228/236679783-92b25a10-65de-4363-91b8-2df2b7728fc5.png)
 ![image](https://user-images.githubusercontent.com/114411228/236679803-d502d533-ce05-4075-9556-066c4e5d429b.png)
