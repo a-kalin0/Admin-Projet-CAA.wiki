@@ -1,1 +1,7 @@
 analyse sécu
+
+![image](https://user-images.githubusercontent.com/114411228/236679783-92b25a10-65de-4363-91b8-2df2b7728fc5.png)
+![image](https://user-images.githubusercontent.com/114411228/236679803-d502d533-ce05-4075-9556-066c4e5d429b.png)
+![image](https://user-images.githubusercontent.com/114411228/236679772-04d3b8f1-75e0-4849-84cc-f24ccebf93fb.png)
+![image](https://user-images.githubusercontent.com/114411228/236679814-98d0a141-8cbe-4468-ad11-10efd8f1b99d.png)
+
