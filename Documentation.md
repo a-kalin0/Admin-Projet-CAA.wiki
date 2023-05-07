@@ -8,7 +8,7 @@
 
 ## Liens 
 
-- [Documentation DNS](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/DNS) : [Resolver](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/DNS/Resolver) et [Soa](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/DNS/Soa).
+- [Documentation DNS](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/DNS) : [Resolver](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/DNS#resolver) et [Soa](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/DNS#soa).
 - [Documentation WEB](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/WEB) : [Serveur Web](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/WEB/Web) et [DB](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/WEB/DB).
 - [Documentation MAIL]() : [Serveur Mail](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/MAIL).
 - [Documentation CLOUD]() : [Hébergement Cloud](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/CLOUD).
