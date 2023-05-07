@@ -10,13 +10,13 @@
 
 # Identification des risques
 
-* Le DDOS (attaque par déni de service distribué) : cela consiste à envoyer simultanément un grand nombre de demandes à un serveur, dans le but de le surcharger et de le rendre inaccessible aux utilisateur. Pour se protéger contres ces attaques, il est recommandé d'utiliser des pare-feux ou bien des filtres de trafic.
+* **Le DDOS** (attaque par déni de service distribué) : cela consiste à envoyer simultanément un grand nombre de demandes à un serveur, dans le but de le surcharger et de le rendre inaccessible aux utilisateur. Pour se protéger contres ces attaques, il est recommandé d'utiliser des pare-feux ou bien des filtres de trafic.
 
-* Le Phishing : Le phishing est une technique utilisée par les cybercriminels pour voler des informations personnelles et financières, telles que des mots de passe, des numéros de carte de crédit ou des informations d'identification, en se faisant passer pour une entreprise, une organisation ou une personne de votre entourage.
+* **Le Phishing** : Le phishing est une technique utilisée par les cybercriminels pour voler des informations personnelles et financières, telles que des mots de passe, des numéros de carte de crédit ou des informations d'identification, en se faisant passer pour une entreprise, une organisation ou une personne de votre entourage.
 
-* Le Spam : Le spam consiste à l'envoie massif et non sollicité de courriers électroniques non désirés, généralement à des destinataires qui n'ont pas donné leur accord pour les recevoir. Ces e-mails indésirables sont souvent de nature commerciale et peuvent contenir des publicités, des offres promotionnelles, des arnaques ou du contenu frauduleux.
+* **Le Spam** : Le spam consiste à l'envoie massif et non sollicité de courriers électroniques non désirés, généralement à des destinataires qui n'ont pas donné leur accord pour les recevoir. Ces e-mails indésirables sont souvent de nature commerciale et peuvent contenir des publicités, des offres promotionnelles, des arnaques ou du contenu frauduleux.
 
-* Les malwares : Les malwares sont des e-mails non sollicités qui contiennent des fichiers ou des liens infectés par des logiciels malveillants. Ces e-mails sont conçus pour infecter les ordinateurs des utilisateurs et compromettre leurs sécurité.
+* **Les malwares** : Les malwares sont des e-mails non sollicités qui contiennent des fichiers ou des liens infectés par des logiciels malveillants. Ces e-mails sont conçus pour infecter les ordinateurs des utilisateurs et compromettre leurs sécurité.
 
 
 # Classement des menaces en fonction du risque
@@ -30,30 +30,30 @@
 
 # Contre-mesures contrant les risques identifiés
 
-* Malware : Maintenir tous les logiciels et systèmes d'exploitation à jour avec les derniers correctifs de sécurité. De plus, éviter de télécharger des fichiers ou des logiciels à partir de sources non fiables.
+* **Malware **: Maintenir tous les logiciels et systèmes d'exploitation à jour avec les derniers correctifs de sécurité. De plus, éviter de télécharger des fichiers ou des logiciels à partir de sources non fiables.
 
-* DDoS : Mettre en place un système de détection et de prévention des attaques DDoS pour détecter et bloquer les flux de trafic malveillant.
+* **DDoS **: Mettre en place un système de détection et de prévention des attaques DDoS pour détecter et bloquer les flux de trafic malveillant.
 
-* Phishing : Utiliser des mécanismes d'authentification tels que DMARC, SPF et DKIM pour renforcer la sécurité des e-mails. Vérifier aussi l'authenticité des courriels en vérifiant les en-têtes, les adresses d'expéditeur et les liens avant de fournir des informations.
+* **Phishing **: Utiliser des mécanismes d'authentification tels que DMARC, SPF et DKIM pour renforcer la sécurité des e-mails. Vérifier aussi l'authenticité des courriels en vérifiant les en-têtes, les adresses d'expéditeur et les liens avant de fournir des informations.
 
-* Spam : Utiliser des filtres antispam et des logiciels de filtrage des courriers électroniques pour bloquer les e-mails indésirables.
+* **Spam **: Utiliser des filtres antispam et des logiciels de filtrage des courriers électroniques pour bloquer les e-mails indésirables.
 
 # Choix des contre-mesures et justification
 
 # Documentation des risques résiduels
 
-* Vulnérabilités logicielles : Les serveurs de messagerie peuvent être exposés à des vulnérabilités logicielles. Même avec des correctifs réguliers, il existe toujours une possibilité que de nouvelles vulnérabilités soient découvertes ou que des correctifs ne soient pas appliqués immédiatement, ce qui peut potentiellement être exploité par des attaquants.
+* **Vulnérabilités logicielles** : Les serveurs de messagerie peuvent être exposés à des vulnérabilités logicielles. Même avec des correctifs réguliers, il existe toujours une possibilité que de nouvelles vulnérabilités soient découvertes ou que des correctifs ne soient pas appliqués immédiatement, ce qui peut potentiellement être exploité par des attaquants.
 
-* Attaques de force brute : Les attaques de force brute consistent à tenter de deviner ou de craquer des mots de passe en essayant différentes combinaisons. Même avec des politiques de mot de passe solides et des mécanismes de protection, il existe une possibilité que les attaquants puissent réussir à compromettre les comptes utilisateurs.
+* **Attaques de force brute** : Les attaques de force brute consistent à tenter de deviner ou de craquer des mots de passe en essayant différentes combinaisons. Même avec des politiques de mot de passe solides et des mécanismes de protection, il existe une possibilité que les attaquants puissent réussir à compromettre les comptes utilisateurs.
 
-* Fuites d'informations sensibles : Les services de messagerie électronique peuvent contenir des informations sensibles (informations personnelles, données financière). Il existe un risque résiduel de fuite de ces informations sensibles en raison d'une mauvaise configuration des paramètres de confidentialité, d'une mauvaise manipulation des pièces jointes ou des erreurs humaines.
+* **Fuites d'informations sensibles** : Les services de messagerie électronique peuvent contenir des informations sensibles (informations personnelles, données financière). Il existe un risque résiduel de fuite de ces informations sensibles en raison d'une mauvaise configuration des paramètres de confidentialité, d'une mauvaise manipulation des pièces jointes ou des erreurs humaines.
 
-* Usurpation d'identité : Les attaquants peuvent utiliser des techniques dite de spoofing pour se faire passer pour d'autres utilisateurs légitimes et envoyer des e-mails frauduleux. Bien que les filtres antispam et les mécanismes d'authentification aident à atténuer ce risque, il peut avoir un risque résiduel de spoofing, en particulier si des protocoles d'authentification tels que SPF, DKIM et DMARC ne sont pas correctement configurés.
+* **Usurpation d'identité** : Les attaquants peuvent utiliser des techniques dite de spoofing pour se faire passer pour d'autres utilisateurs légitimes et envoyer des e-mails frauduleux. Bien que les filtres antispam et les mécanismes d'authentification aident à atténuer ce risque, il peut avoir un risque résiduel de spoofing, en particulier si des protocoles d'authentification tels que SPF, DKIM et DMARC ne sont pas correctement configurés.
 
 # La maintenance
 
-* Surveillance régulière : Cela peut être réalisé en utilisant des outils de surveillance tels que des logiciels de surveillance de sécurité, des journaux d'audit et des alertes de sécurité. Des rapports réguliers sur l'état du service doivent être générés pour permettre une analyse plus approfondie.
+* **Surveillance régulière** : Cela peut être réalisé en utilisant des outils de surveillance tels que des logiciels de surveillance de sécurité, des journaux d'audit et des alertes de sécurité. Des rapports réguliers sur l'état du service doivent être générés pour permettre une analyse plus approfondie.
 
-* Gestion des mises à jour : Les mises à jour régulières du système d'exploitation, des applications et des logiciels de sécurité sont essentielles pour maintenir la sécurité du service de messagerie électronique.
+* **Gestion des mises à jour** : Les mises à jour régulières du système d'exploitation, des applications et des logiciels de sécurité sont essentielles pour maintenir la sécurité du service de messagerie électronique.
 
-* Test de pénétration : Les tests de pénétration sont une méthode pour évaluer la résilience du service de messagerie électronique aux attaques. Ces tests doivent être réalisés régulièrement pour détecter les vulnérabilités et les failles de sécurité.
+* **Des test de pénétration** : Les tests de pénétration sont une méthode pour évaluer la résilience du service de messagerie électronique aux attaques. Ces tests doivent être réalisés régulièrement pour détecter les vulnérabilités et les failles de sécurité.
