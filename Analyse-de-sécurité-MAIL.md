@@ -52,3 +52,8 @@
 
 # La maintenance
 
+* Surveillance régulière : Cela peut être réalisé en utilisant des outils de surveillance tels que des logiciels de surveillance de sécurité, des journaux d'audit et des alertes de sécurité. Des rapports réguliers sur l'état du service doivent être générés pour permettre une analyse plus approfondie.
+
+* Gestion des mises à jour : Les mises à jour régulières du système d'exploitation, des applications et des logiciels de sécurité sont essentielles pour maintenir la sécurité du service de messagerie électronique.
+
+* Test de pénétration : Les tests de pénétration sont une méthode pour évaluer la résilience du service de messagerie électronique aux attaques. Ces tests doivent être réalisés régulièrement pour détecter les vulnérabilités et les failles de sécurité.
