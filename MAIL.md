@@ -68,3 +68,5 @@ Il définit les paramètres du serveur de messagerie tels que son identité, son
    - Tester le mail : mutt  
 
    ==> images
+
+### Maintenance
