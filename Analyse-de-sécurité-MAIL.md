@@ -1,5 +1,12 @@
 # Identification des biens à protéger
 
+* Les données sensibles : Les e-mails peuvent contenir des informations confidentielles, telles que des données financières, des informations sur les clients, des stratégies commerciales ou des secrets commerciaux. Il est crucial de protéger ces données contre les accès non autorisés, les fuites ou les compromissions.
+
+* Les comptes de messageries : 
+
+* La Communication : Les e-mails sont très souvent utilisés pour la communication interne et externe de l'entreprise. Il est important de garantir l'intégrité et la confidentialité des communications pour prévenir toute altération ou interception non autorisée. Cela peut être réalisé en utilisant des protocoles de chiffrement tels que TLS (Transport Layer Security) pour sécuriser les transferts de données.
+
+* La continuées des activités ??
 
 # Identification des risques
 
