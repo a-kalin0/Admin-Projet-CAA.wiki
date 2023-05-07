@@ -15,7 +15,12 @@
    - [MAIL](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/MAIL#mail)
    - [CLOUD](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/CLOUD#cloud)
 - [MAINTENANCE](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Maintenance)
-
+   - [RESOLVER](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/DNS#maintenance)
+   - [SOA](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/DNS#maintenance-1)
+   - [WEB](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/WEB#maintenance)
+   - [DB](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/WEB#maintenance-1)
+   - [MAIL](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/MAIL#maintenance)
+   - [CLOUD](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/CLOUD#maintenance)
 - [ANALYSES SÉCURITÉ](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Analyses-Services-et-Sécurité)
    - [SÉCURITÉ DNS](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Analyse-de-sécurité-DNS)
    - [SÉCURITÉ X](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Analyse-de-sécurité-X)
