@@ -1,8 +1,8 @@
 # Welcome to the Admin-Projet-CAA wiki!
 
 ## Membres du groupe du projet 
-Nom Prénom|Pseudo GitHub|Analyse Service|Analyse Sécu
-----------|-------------|---------------|------------
+Nom Prénom|Pseudo GitHub|Analyse Service|Analyse Sécurité
+----------|-------------|---------------|----------------
 DE DRYVER Cédric | DeDryverC | [WEB](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Analyse-du-choix-d'une-infrastructure-Web) |
 IV Anthony| Antho3004 | [MAIL](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Analyse-du-choix-d'une-infrastructure-Mail) | [x](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Analyse-de-sécurité-X)
 KALINOWSKA Arthur | a-kalin0 | [CLOUD](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Analyse-du-choix-d'une-infrastructure-Cloud) | [DNS](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Analyse-de-sécurité-DNS)
