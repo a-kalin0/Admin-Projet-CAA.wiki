@@ -42,6 +42,8 @@ Enfin, le script ferme la connexion à la base de données.
 
 ![image](https://user-images.githubusercontent.com/114412816/234323313-4afae500-c452-42b4-ba77-6cd0ce224016.png)
 
+### Maintenance 
+
 ## DB
 
 ### Dockerfile
@@ -81,3 +83,5 @@ Ce fichier .sql nous permet de tester le service web en créant une base de donn
 - SELECT * FROM <table>;
 
 ![image](https://user-images.githubusercontent.com/114412816/234326510-f4105072-6d8a-44ce-b736-5d2d06998497.png)
+
+### Maintenance
