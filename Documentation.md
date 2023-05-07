@@ -9,6 +9,6 @@
 ## Liens 
 
 - [Documentation DNS](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/DNS) : [Resolver](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/DNS#resolver) et [Soa](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/DNS#soa).
-- [Documentation WEB](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/WEB) : [Serveur Web](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/WEB#web) et [DB](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/WEB#dB).
-- [Documentation MAIL]() : [Serveur Mail](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/MAIL).
-- [Documentation CLOUD]() : [Hébergement Cloud](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/CLOUD).
+- [Documentation WEB](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/WEB) : [Serveur Web](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/WEB#web) et [DB](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/WEB#db).
+- [Documentation MAIL](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/MAIL) : [Serveur Mail](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/MAIL#mail).
+- [Documentation CLOUD](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/CLOUD) : [Hébergement Cloud](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/CLOUD#cloud).
