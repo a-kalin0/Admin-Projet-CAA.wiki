@@ -5,6 +5,7 @@
 - Les registres et registars 
 - Les fichiers de zone des domaines DNS
 - Les logs des différents services
+- La réputation de l'entreprise Woodytoys 
 
 ## Identification des vulnérabilités et des menaces qui en découlent
 
