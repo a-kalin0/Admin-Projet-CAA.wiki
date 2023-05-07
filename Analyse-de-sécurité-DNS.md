@@ -1,12 +1,18 @@
 ## Identification des biens à protéger 
 
-## Identification des risques 
+## Identification des vulnérabilités et des menaces qui en découlent
+
+## Identification des risques associés à chaque menace
 
 ## Classification des menaces en fonction des risques
 
 ## Contres mesures pour les risques identifiés
 
-## Choix des contre mesures et justification
+## Mise en place des contre mesures
+
+## Documentation des risques résiduels
+
+## Maintenance 
 
 ![image](https://user-images.githubusercontent.com/114411228/236679783-92b25a10-65de-4363-91b8-2df2b7728fc5.png)
 ![image](https://user-images.githubusercontent.com/114411228/236679803-d502d533-ce05-4075-9556-066c4e5d429b.png)
