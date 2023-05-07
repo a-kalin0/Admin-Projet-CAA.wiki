@@ -12,7 +12,7 @@
  
 3. SCHÉMAS 
 
-[SCHÉMAS RÉSEAUX](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Schémas-réseaux-du-projet)
+[WOODYTOYS](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Schémas-réseaux-du-projet#schéma-woodytoys)
  
 4. DOCUMENTATION / MAINTENANCE
 
