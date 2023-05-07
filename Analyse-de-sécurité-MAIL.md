@@ -6,7 +6,7 @@
 
 * La Communication : Les e-mails sont très souvent utilisés pour la communication interne et externe de l'entreprise. Il est important de garantir l'intégrité et la confidentialité des communications pour prévenir toute altération ou interception non autorisée. Cela peut être réalisé en utilisant des protocoles de chiffrement tels que TLS (Transport Layer Security) pour sécuriser les transferts de données.
 
-* La continuées des activités ??
+* La continuées de l'entreprise ??
 
 # Identification des risques
 
