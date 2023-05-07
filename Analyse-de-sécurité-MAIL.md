@@ -19,11 +19,24 @@
 * Les malwares : Les malwares sont des e-mails non sollicités qui contiennent des fichiers ou des liens infectés par des logiciels malveillants. Ces e-mails sont conçus pour infecter les ordinateurs des utilisateurs et compromettre leurs sécurité.
 
 
-# Tableau récapitulatif des menaces classer en fonction des risques
+# Classement des menaces en fonction du risque
 
+| Menace | Probabilité | Impact | Estimation du risque | Contre-mesure |
+| ------------- | ------------- | ------------- | ------------- |------------- |
+| Malware | Fort | Fort | Elevé | TBA | 
+| DDoS | Moyen  | Fort  | Elevé | TBA | 
+| Phishing | Moyen  | Fort | Elevé  | TBA | 
+| Spam | Faible  | Faible  | Faible  | TBA | 
 
 # Contre-mesures contrant les risques identifiés
 
+* Malware : Maintenir tous les logiciels et systèmes d'exploitation à jour avec les derniers correctifs de sécurité. De plus, éviter de télécharger des fichiers ou des logiciels à partir de sources non fiables.
+
+* DDoS : Mettre en place un système de détection et de prévention des attaques DDoS pour détecter et bloquer les flux de trafic malveillant.
+
+* Phishing : Utiliser des mécanismes d'authentification tels que DMARC, SPF et DKIM pour renforcer la sécurité des e-mails. Vérifier aussi l'authenticité des courriels en vérifiant les en-têtes, les adresses d'expéditeur et les liens avant de fournir des informations.
+
+* Spam : Utiliser des filtres antispam et des logiciels de filtrage des courriers électroniques pour bloquer les e-mails indésirables.
 
 # Choix des contre-mesures et justification
 
