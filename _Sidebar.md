@@ -23,4 +23,4 @@
    - [CLOUD](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/CLOUD#maintenance)
 - [ANALYSES SÉCURITÉ](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Analyses-Services-et-Sécurité)
    - [SÉCURITÉ DNS](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Analyse-de-sécurité-DNS)
-   - [SÉCURITÉ X](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Analyse-de-sécurité-X)
+   - [SÉCURITÉ MAIL](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Analyse-de-sécurité-MAIL)
