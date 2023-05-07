@@ -20,4 +20,5 @@
  
 5. ANALYSES SÉCURITÉ
 
-[SÉCURITÉ DNS](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Analyse-de-sécurité)
+[SÉCURITÉ DNS](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Analyse-de-sécurité-DNS)
+[SÉCURITÉ X](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Analyse-de-sécurité-X)
