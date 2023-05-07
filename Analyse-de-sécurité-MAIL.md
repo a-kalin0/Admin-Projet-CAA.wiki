@@ -40,7 +40,7 @@
 
 # Choix des contre-mesures et justification
 
-# Les risques résiduels
+# Documentation des risques résiduels
 
 * Vulnérabilités logicielles : Les serveurs de messagerie peuvent être exposés à des vulnérabilités logicielles. Même avec des correctifs réguliers, il existe toujours une possibilité que de nouvelles vulnérabilités soient découvertes ou que des correctifs ne soient pas appliqués immédiatement, ce qui peut potentiellement être exploité par des attaquants.
 
@@ -50,5 +50,5 @@
 
 * Usurpation d'identité : Les attaquants peuvent utiliser des techniques dite de spoofing pour se faire passer pour d'autres utilisateurs légitimes et envoyer des e-mails frauduleux. Bien que les filtres antispam et les mécanismes d'authentification aident à atténuer ce risque, il peut avoir un risque résiduel de spoofing, en particulier si des protocoles d'authentification tels que SPF, DKIM et DMARC ne sont pas correctement configurés.
 
-# Assurer la maintenance (plan de suivi, monitoring, stratégies de réaction/mitigation, …)
+# La maintenance
 
