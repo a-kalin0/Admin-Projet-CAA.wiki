@@ -1,4 +1,10 @@
 ## Identification des biens à protéger 
+- Les serveurs DNS : résolveur et soa
+- L'authenticité des employés qui accèdent au serveur DNS
+- Les noms de domaine DNS
+- Les registres et registars 
+- Les fichiers de zone des domaines DNS
+- Les logs des différents services
 
 ## Identification des vulnérabilités et des menaces qui en découlent
 
