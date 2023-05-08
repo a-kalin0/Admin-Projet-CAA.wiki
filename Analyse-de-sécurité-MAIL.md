@@ -4,8 +4,6 @@
 
 * La Communication : Les e-mails sont très souvent utilisés pour la communication interne et externe de l'entreprise. Il est important de garantir l'intégrité et la confidentialité des communications pour prévenir toute altération ou interception non autorisée. Cela peut être réalisé en utilisant des protocoles de chiffrement tels que TLS (Transport Layer Security) pour sécuriser les transferts de données.
 
-* La continuées de l'entreprise ??
-
 # Identification des risques
 
 * **Le DDOS** (attaque par déni de service distribué) : cela consiste à envoyer simultanément un grand nombre de demandes à un serveur, dans le but de le surcharger et de le rendre inaccessible aux utilisateur. Pour se protéger contres ces attaques, il est recommandé d'utiliser des pare-feux ou bien des filtres de trafic.
