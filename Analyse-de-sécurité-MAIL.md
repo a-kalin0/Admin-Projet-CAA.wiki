@@ -60,3 +60,15 @@
 * **Maintenir les enregistrements DNS à jour** : notamment ceux liés à SPF et DKIM. Les modifications de configuration ou de fournisseurs de messagerie peuvent nécessiter des ajustements dans vos enregistrements DNS.
 
 * **Surveillez et analysez les rapports DMARC** : DMARC fournit des rapports sur les tentatives d'usurpation d'identité et d'envoi d'e-mails non authentifiés au nom de votre domaine.
+
+# Bibliographie
+
+[1] V. VAN DEN SCHRIECK, [Synthèse et références pour la théorie : 6. Mail : Déploiement et sécurisation](https://moodle.ephec.be/mod/book/view.php?id=335557&chapterid=77107), Année académique 2022-2023 et consultée le 7 Mai 2023
+
+[2] CloudFlare, [Qu'est-ce qu'une attaque DDoS ?](https://www.cloudflare.com/fr-fr/learning/ddos/what-is-a-ddos-attack/
+
+[3] Justine Gretten, [Qu'est-ce qu'un malware ?](https://www.mailinblack.com/ressources/glossaire/quest-ce-quun-malware/), version du 25 octobre 2021, consultée le 7 Mai 2023
+
+[4] altospam, [Anti-spam, spam et ses formes dérivées](https://www.altospam.com/glossaire/spam.php), consultée le 7 Mai 2023
+
+[5] Malekal, [SPF, DKIM, DMARC c’est quoi ?](https://www.malekal.com/spf-dkim-dmarc-cest-quoi/), version du 28 juin 2021, consultée le 8 Mai 2023
