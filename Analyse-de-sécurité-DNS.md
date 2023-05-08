@@ -11,40 +11,65 @@
 
 De manière générale, le DNS fonctionne sans système d'authentification et de chiffrement. Il répond donc à toutes les requêtes, quel que soit le client. C'est pour cette raison qu'il y a beaucoup de moyens d'usurpation, de falsification et de manipulation pour tromper n'importe qui quant au système sur lequel la résolution DNS intervient réellement.
 
-Pour établir les vulnérabilités du DNS, on peut partir sur le triangle CIA (Confidentialité, Intégrité, Disponibilité) : 
+Les vulnérabilité du DNS peuvent se baser sur les normes de sécurité des systèmes d'information (C.A.I.D) : 
 
-- Confidentialité : lorem ipsum. Pour cette partie, voici les menaces principales existantes ; 
-   - 1
-   - 2 
-   - 3
-- Intégrité : lorem ipsum. Pour cette partie, voici les menaces principales existantes ; 
-   - 1
-   - 2 
-   - 3
-- Disponibilité : lorem ipsum. Pour cette partie, voici les menaces principales existantes ; 
-   - 1
-   - 2 
-   - 3
+- Confidentialité : 
 
-- Cache Poisoning : 
-- Mauvaise gestion des noms de domaine
-- Mauvaise gestion des certificats numériques
-- Piratage DNS
-- Shadowing DNS
-- ID Spoofing
-- Déni de service (DDoS)
-- Attaques zero-day
-- Malwares
-- Tunneling DNS
+- Authenticité : 
+
+- Intégrité : 
+
+- Disponibilité : 
+
+On pourrait classer les menaces selon plusieurs critères : 
+
+- Problèmes de gestion : 
+   - Mauvaise gestion des noms de domaine : Expiration de noms de domaine dues à une mauvaise gestion de ceux-ci.
+   - Mauvaise gestion des certificats numériques : 
+
+- Usurpation d'identité : 
+   - ID Spoofing : Technique consistant à injecter de fausses données dans une communication en se faisant passer pour l'émetteur.
+   - Cache Poisoning : Technique consistant à injecter de fausses informations dans un résolveur pour le corrompre.
+
+- Déni de service 
+   - Déni de service (DDoS) : 
+   
+- Tunneling DNS  
+   - Tunneling DNS :
+
+- Autres  
+   - Attaques zero-day : 
+   - Malwares : 
+   - Piratage DNS : Technique impliquant des modifications non autorisées d'un résolveur hébergeant un domaine.
+   - Shadowing DNS : Technique impliquant des modifications non autorisées au niveau des fichiers de zone d'un domaine.
+
 ## Identification des risques associés à chaque menace
+
+- ID Spoofing : 
+- Cache Poisoning :
+- Mauvaise gestion des noms de domaine : 
+- Mauvaise gestion des certificats numériques : 
+- Piratage DNS : 
+- Shadowing DNS : 
+- Déni de service (DDoS) : 
+- Attaques zero-day : 
+- Malwares : 
+- Tunneling DNS : 
 
 ## Classification des menaces en fonction des risques
 
 Menace | Probabilité | Impact | Estimation du risque | Contre-mesure
 -------|-------------|--------|----------------------|--------------
-||||
-||||
-
+ID SPOOFING||||
+CACHE POISONING||||
+MAUVAISE GESTION DES NOMS DE DOMAINES ||||
+MAUVAISE GESTION DES CERTIFICATS NUMÉRIQUES ||||
+PIRATAGE DNS ||||
+SHADOWING DNS ||||
+DÉNI DE SERVICE (DDOS) |||| 
+ATTAQUES ZERO-DAY ||||
+MALWARES ||||
+TUNNELING DNS |||| 
 
 ## Contres mesures pour les risques identifiés
 
@@ -83,7 +108,7 @@ Menace | Probabilité | Impact | Estimation du risque | Contre-mesure
 
 9. S.BORTZMEYER - AFNIC, "[Sécurité du DNS et DNSSEC](https://www.bortzmeyer.org/files/jres2009-dnssec-article.pdf)", 2009 et consultée le 8 Mai 2023
 
-10.
+10. WIKIPÉDIA, "[Sécurité du DNS](https://fr.wikipedia.org/wiki/Domain_Name_System#Sécurité_du_DNS)", 21 Avril 2023 et consultée le 8 Mai 2023
 
 ![image](https://user-images.githubusercontent.com/114411228/236679783-92b25a10-65de-4363-91b8-2df2b7728fc5.png)
 ![image](https://user-images.githubusercontent.com/114411228/236679803-d502d533-ce05-4075-9556-066c4e5d429b.png)
