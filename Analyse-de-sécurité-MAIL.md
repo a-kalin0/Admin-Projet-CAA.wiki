@@ -23,10 +23,10 @@
 
 | Menace | Probabilité | Impact | Estimation du risque | Contre-mesure |
 | ------------- | ------------- | ------------- | ------------- |------------- |
-| Malware | Fort | Fort | Elevé | TBA | 
-| DDoS | Moyen  | Fort  | Elevé | TBA | 
-| Phishing | Moyen  | Fort | Elevé  | TBA | 
-| Spam | Faible  | Faible  | Faible  | TBA | 
+| Malware | Fort | Fort | Elevé | Utilisation d'un logiciel antivirus | 
+| DDoS | Moyen  | Fort  | Elevé | Système qui contrôle le trafic | 
+| Phishing | Moyen  | Fort | Elevé  | l'utilisation des mécanismes SPF, DKIM et DMARC | 
+| Spam | Faible  | Faible  | Faible  | filtre anti-spam | 
 
 # Contre-mesures contrant les risques identifiés
 
