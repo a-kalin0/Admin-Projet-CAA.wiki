@@ -32,14 +32,14 @@ On pourrait classer les menaces selon plusieurs critères :
    - Cache Poisoning : Technique consistant à injecter de fausses informations dans un résolveur pour le corrompre.
 
 - Déni de service 
-   - Déni de service (DDoS) : 
+   - Déni de service (Dos ou DDoS) : Technique consistant à rendre un service indisponible en le bombardant de requêtes.
    
 - Tunneling DNS  
-   - Tunneling DNS :
+   - Tunneling DNS : Technique consistant à transformer le DNS ou système de noms de domaine en une arme de piratage.
 
 - Autres  
-   - Attaques zero-day : 
-   - Malwares : 
+   - Attaques zero-day : Logiciel malveillant exploitant les failles d'un logiciel pour lancer une cyberattaque.
+   - Malwares : Virus, vers, cheveaux de Troie, ransomwares, spywares... Tout type de logiciel malveillant 
    - Piratage DNS : Technique impliquant des modifications non autorisées d'un résolveur hébergeant un domaine.
    - Shadowing DNS : Technique impliquant des modifications non autorisées au niveau des fichiers de zone d'un domaine.
 
@@ -79,6 +79,7 @@ TUNNELING DNS ||||
 
 - Explication : 
 
+2.
 
 ## Mise en place des contre mesures
 
@@ -111,6 +112,8 @@ TUNNELING DNS ||||
 10. WIKIPÉDIA, "[Sécurité du DNS](https://fr.wikipedia.org/wiki/Domain_Name_System#Sécurité_du_DNS)", 21 Avril 2023 et consultée le 8 Mai 2023
 
 11. WIKIPÉDIA, "[Sécurité des systèmes d'information](https://fr.wikipedia.org/wiki/Sécurité_des_systèmes_d%27information)", 25 Mars 2023 et consultée le 8 Mai 2023
+
+12. INTEL, "[Qu'est-ce qu'une attaque Zero Day ?](https://www.intel.fr/content/www/fr/fr/business/enterprise-computers/resources/what-is-a-zero-day-exploit.html)", N.A. et consultée le 8 Mai 2023
 
 ![image](https://user-images.githubusercontent.com/114411228/236679783-92b25a10-65de-4363-91b8-2df2b7728fc5.png)
 ![image](https://user-images.githubusercontent.com/114411228/236679803-d502d533-ce05-4075-9556-066c4e5d429b.png)
