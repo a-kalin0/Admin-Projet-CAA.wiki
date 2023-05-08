@@ -22,7 +22,7 @@
 | Menace | Probabilité | Impact | Estimation du risque | Contre-mesure |
 | ------------- | ------------- | ------------- | ------------- |------------- |
 | Attaque de l'homme du milieu | Moyen | Fort | Moyen | mettre en place le cryptage TLS (Transport Layer Security) | 
-| DDoS | Moyen  | Fort  | Elevé | Système qui contrôle le trafic | 
+| DDoS | Moyen  | Fort  | Elevé | Reverse Proxy | 
 | Phishing | Moyen  | Fort | Elevé  | l'utilisation des mécanismes SPF, DKIM et DMARC | 
 | Spam | Faible  | Faible  | Faible  | filtre anti-spam | 
 
@@ -30,7 +30,7 @@
 
 * **Attaque de l'homme du milieu** : Afin de sécuriser le service contre l'attaque de l'homme du milieu , il faudrait mettre en place le cryptage TLS(Transport Layer Security) afin de rendre les communications impossible à écouter.
 
-* **DDoS** : Mettre en place un système de détection et de prévention des attaques DDoS pour détecter et bloquer les flux de trafic malveillant.
+* **DDoS** : l'utilisation d'un proxy inverse empêche les attaquants de directement cibler le serveur Web. Ils attaqueront directement le proxy qui est configuré pour gérer les attaques DDOS.
 
 * **Phishing** : Utiliser des mécanismes d'authentification tels que DMARC, SPF et DKIM pour renforcer la sécurité des e-mails. Vérifier aussi l'authenticité des courriels en vérifiant les en-têtes, les adresses d'expéditeur et les liens avant de fournir des informations.
 
