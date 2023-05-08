@@ -14,21 +14,21 @@
 
 * **Le Spam** : Le spam consiste à l'envoie massif et non sollicité de courriers électroniques non désirés, généralement à des destinataires qui n'ont pas donné leur accord pour les recevoir. Ces e-mails indésirables sont souvent de nature commerciale et peuvent contenir des publicités, des offres promotionnelles, des arnaques ou du contenu frauduleux.
 
-* **Les malwares** : Les malwares sont des e-mails non sollicités qui contiennent des fichiers ou des liens infectés par des logiciels malveillants. Ces e-mails sont conçus pour infecter les ordinateurs des utilisateurs et compromettre leurs sécurité.
+* **Attaque de l'homme du milieu** : C'est une technique d'attaque dans laquelle un attaquant s'insère entre deux parties communicantes, interceptant et éventuellement modifiant les communications entre elles sans que les parties ne le sachent.
 
 
 # Classement des menaces en fonction du risque
 
 | Menace | Probabilité | Impact | Estimation du risque | Contre-mesure |
 | ------------- | ------------- | ------------- | ------------- |------------- |
-| Malware | Fort | Fort | Elevé | Utilisation d'un logiciel antivirus | 
+| Attaque de l'homme du milieu | Moyen | Fort | Moyen | mettre en place le cryptage TLS (Transport Layer Security) | 
 | DDoS | Moyen  | Fort  | Elevé | Système qui contrôle le trafic | 
 | Phishing | Moyen  | Fort | Elevé  | l'utilisation des mécanismes SPF, DKIM et DMARC | 
 | Spam | Faible  | Faible  | Faible  | filtre anti-spam | 
 
 # Contre-mesures contrant les risques identifiés
 
-* **Malware** : Maintenir tous les logiciels et systèmes d'exploitation à jour avec les derniers correctifs de sécurité. De plus, éviter de télécharger des fichiers ou des logiciels à partir de sources non fiables. 
+* **Attaque de l'homme du milieu** : Afin de sécuriser le service contre l'attaque de l'homme du milieu , il faudrait mettre en place le cryptage TLS(Transport Layer Security) afin de rendre les communications impossible à écouter.
 
 * **DDoS** : Mettre en place un système de détection et de prévention des attaques DDoS pour détecter et bloquer les flux de trafic malveillant.
 
@@ -67,7 +67,7 @@
 
 [2] CloudFlare, [Qu'est-ce qu'une attaque DDoS ?](https://www.cloudflare.com/fr-fr/learning/ddos/what-is-a-ddos-attack/
 
-[3] Justine Gretten, [Qu'est-ce qu'un malware ?](https://www.mailinblack.com/ressources/glossaire/quest-ce-quun-malware/), version du 25 octobre 2021, consultée le 7 Mai 2023
+[3] Wikipedia, [Attaque de l'homme du milieu](https://fr.wikipedia.org/wiki/Attaque_de_l%27homme_du_milieu), consultée le 7 Mai 2023
 
 [4] Wikipedia, [Hameçonnage](https://fr.wikipedia.org/wiki/Hame%C3%A7onnage), version du 28 avril 2023, consultée le 7 Mai 2023
 
