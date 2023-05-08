@@ -8,7 +8,16 @@
 - La réputation de l'entreprise Woodytoys 
 
 ## Identification des vulnérabilités et des menaces qui en découlent
-
+- Cache Poisoning : 
+- Mauvaise gestion des noms de domaine
+- Mauvaise gestion des certificats numériques
+- Piratage DNS
+- Shadowing DNS
+- ID Spoofing
+- Déni de service (DDoS)
+- Attaques zero-day
+- Malwares
+- Tunneling DNS
 ## Identification des risques associés à chaque menace
 
 ## Classification des menaces en fonction des risques
@@ -20,6 +29,20 @@
 ## Documentation des risques résiduels
 
 ## Maintenance 
+
+## Bibliographie 
+
+1. V. VAN DEN SCHRIECK, "[Synthèse et références pour la théorie : 4. DNS : Déploiement et sécurisation](https://moodle.ephec.be/mod/book/view.php?id=335557&chapterid=76291)", Année académique 2022-2023 et consultée le 8 Mai 2023
+
+2. CSC, "[DNS : Une composante fondamentale trop souvent négligée, 1e partie – Qu’est-ce que le DNS et pourquoi est-il vulnérable ?](https://www.cscdbs.com/blog/dns-une-composante-fondamentale-trop-souvent-negligee-1e-partie/)", 8 Mai 2019 et consultée le 8 mai 2023
+
+3. CSC, "[DNS : Une composante fondamentale trop souvent négligée, 2e Partie – Les quatre vulnérabilités DNS que vous devez connaître](https://www.cscdbs.com/blog/dns-une-composante-fondamentale-trop-souvent-negligee-2e-partie/)", 16 Mai 2019 et consultée le 8 mai 2023
+
+4. CSC, "[DNS : Une composante fondamentale trop souvent négligée, 3e Partie – Six vulnérabilités DNS supplémentaires qui rendent la sécurité essentielle](https://www.cscdbs.com/blog/dns-une-composante-fondamentale-trop-souvent-negligee-3e-partie/)", 23 Mai 2019 et consultée le 8 mai 2023
+
+5. CSC, "[DNS : Une composante fondamentale trop souvent négligée, 4e Partie – La menace croissante des piratages DNS et du domain-shadowing](https://www.cscdbs.com/blog/dns-une-composante-fondamentale-trop-souvent-negligee-4e-partie/)", 31 Mai 2019 et consultée le 8 mai 2023
+
+6. CSC, "[DNS : Une composante fondamentale trop souvent négligée, 5e Partie – Atténuer les risques de 10 vulnérabilités DNS importantes](https://www.cscdbs.com/blog/dns-une-composante-fondamentale-trop-souvent-negligee-5e-partie/)", 6 Juin 2019 et consultée le 8 mai 2023
 
 ![image](https://user-images.githubusercontent.com/114411228/236679783-92b25a10-65de-4363-91b8-2df2b7728fc5.png)
 ![image](https://user-images.githubusercontent.com/114411228/236679803-d502d533-ce05-4075-9556-066c4e5d429b.png)
