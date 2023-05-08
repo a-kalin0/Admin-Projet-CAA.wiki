@@ -48,7 +48,16 @@ Menace | Probabilité | Impact | Estimation du risque | Contre-mesure
 
 ## Contres mesures pour les risques identifiés
 
+1. lorem 
+
+- Risques contrés : 
+
+- Explication : 
+
+
 ## Mise en place des contre mesures
+
+1.
 
 ## Documentation des risques résiduels
 
