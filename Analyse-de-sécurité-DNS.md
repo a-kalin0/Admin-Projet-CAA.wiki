@@ -22,6 +22,12 @@
 
 ## Classification des menaces en fonction des risques
 
+Menace | Probabilité | Impact | Estimation du risque | Contre-mesure
+-------|-------------|--------|----------------------|--------------
+||||
+||||
+
+
 ## Contres mesures pour les risques identifiés
 
 ## Mise en place des contre mesures
