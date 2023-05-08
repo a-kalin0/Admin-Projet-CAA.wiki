@@ -11,21 +11,21 @@
 
 De manière générale, le DNS fonctionne sans système d'authentification et de chiffrement. Il répond donc à toutes les requêtes, quel que soit le client. C'est pour cette raison qu'il y a beaucoup de moyens d'usurpation, de falsification et de manipulation pour tromper n'importe qui quant au système sur lequel la résolution DNS intervient réellement.
 
-Les vulnérabilité du DNS peuvent se baser sur les normes de sécurité des systèmes d'information (C.A.I.D) : 
+Les vulnérabilité du DNS peuvent se baser sur les normes de sécurité des systèmes d'information (C.A.I.D) : [11]
 
-- Confidentialité : 
+- Confidentialité : seules les personnes autorisées peuvent avoir accès aux informations qui leur sont destinées (notions de droits ou permissions). Tout accès indésirable doit être empêché.
 
-- Authenticité : 
+- Authenticité : les utilisateurs doivent prouver leur identité par l'usage de code d'accès.
 
-- Intégrité : 
+- Intégrité : les données doivent être celles que l'on attend, et ne doivent pas être altérées de façon fortuite, illicite ou malveillante. En clair, les éléments considérés doivent être exacts et complets.
 
-- Disponibilité : 
+- Disponibilité : l'accès aux ressources du système d'information doit être permanent et sans faille durant les plages d'utilisation prévues. Les services et ressources sont accessibles rapidement et régulièrement.
 
 On pourrait classer les menaces selon plusieurs critères : 
 
 - Problèmes de gestion : 
    - Mauvaise gestion des noms de domaine : Expiration de noms de domaine dues à une mauvaise gestion de ceux-ci.
-   - Mauvaise gestion des certificats numériques : 
+   - Mauvaise gestion des certificats numériques : Expiration de noms de domaine dues à une mauvaise gestion de ceux-ci.
 
 - Usurpation d'identité : 
    - ID Spoofing : Technique consistant à injecter de fausses données dans une communication en se faisant passer pour l'émetteur.
