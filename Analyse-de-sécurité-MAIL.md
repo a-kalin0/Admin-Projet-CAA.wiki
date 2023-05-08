@@ -65,7 +65,7 @@
 
 [1] V. VAN DEN SCHRIECK, [Synthèse et références pour la théorie : 6. Mail : Déploiement et sécurisation](https://moodle.ephec.be/mod/book/view.php?id=335557&chapterid=77107), Année académique 2022-2023 et consultée le 7 Mai 2023
 
-[2] CloudFlare, [Qu'est-ce qu'une attaque DDoS ?](https://www.cloudflare.com/fr-fr/learning/ddos/what-is-a-ddos-attack/
+[2] CloudFlare, [Qu'est-ce qu'une attaque DDoS ?](https://www.cloudflare.com/fr-fr/learning/ddos/what-is-a-ddos-attack/), consultée le 7 Mai 2023
 
 [3] Wikipedia, [Attaque de l'homme du milieu](https://fr.wikipedia.org/wiki/Attaque_de_l%27homme_du_milieu), consultée le 7 Mai 2023
 
