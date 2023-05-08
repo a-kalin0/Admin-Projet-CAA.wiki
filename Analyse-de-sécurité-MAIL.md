@@ -117,3 +117,5 @@ SpamAssassin peut également utiliser SPF pour l'authentification des e-mails. S
 [7] Wikipedia, [Lutte anti-spam](https://fr.wikipedia.org/wiki/Lutte_anti-spam), version du 21 janvier 2023, consultée le 8 Mai 2023
 
 [8] Wikipedia, [SpamAssassin](https://fr.wikipedia.org/wiki/SpamAssassin), version du 7 février 2022, consultée le 8 Mai 2023
+
+[9] Wikipedia, [MailScanner](https://en.wikipedia.org/wiki/MailScanner), version du 20 December 2022, consultée le 8 Mai 2023
