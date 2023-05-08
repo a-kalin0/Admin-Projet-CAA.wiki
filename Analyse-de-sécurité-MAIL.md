@@ -68,6 +68,16 @@ Ensuite, pour activer TLS, il faut :
 
 4. Redémarrez Postfix
 
+## Utilisation de MailScanner
+
+MailScanner est un logiciel de filtrage d'e-mails open source largement utilisé pour détecter et neutraliser les menaces potentielles dans les messages électroniques. Il est conçu pour fournir une protection contre les virus, les malwares, le phishing, le spam et d'autres types de contenus indésirables ou dangereux présents dans les e-mails.
+
+De plus, MailScanner utilise Spamassassin pour contrer le SPAM de boite mail. En effet, SpamAssassin utilise DKIM (DomainKeys Identified Mail) et SPF (Sender Policy Framework), deux protocoles largement connus dans la mise en œuvre des services de messagerie, pour lutter contre le spam dans les boîtes de réception.
+
+DKIM est utilisé par SpamAssassin pour établir une connexion d'authentification entre le nom de domaine de l'expéditeur et le message lui-même. Cela se fait en vérifiant une signature cryptographique présente dans l'en-tête du message. La signature permet de vérifier l'intégrité du message et d'authentifier le domaine de l'expéditeur.
+
+SpamAssassin peut également utiliser SPF pour l'authentification des e-mails. SPF empêche les personnes non authentifiées d'envoyer des e-mails en utilisant un nom de domaine spécifique. Il utilise un enregistrement de ressource SPF qui répertorie les adresses IP autorisées à envoyer des e-mails pour le domaine spécifié. 
+
 # Documentation des risques résiduels
 
 * **Vulnérabilités logicielles** : Les serveurs de messagerie peuvent être exposés à des vulnérabilités logicielles. Même avec des correctifs réguliers, il existe toujours une possibilité que de nouvelles vulnérabilités soient découvertes ou que des correctifs ne soient pas appliqués immédiatement, ce qui peut potentiellement être exploité par des attaquants.
