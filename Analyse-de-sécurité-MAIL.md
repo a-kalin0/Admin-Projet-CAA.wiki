@@ -69,6 +69,10 @@
 
 [3] Justine Gretten, [Qu'est-ce qu'un malware ?](https://www.mailinblack.com/ressources/glossaire/quest-ce-quun-malware/), version du 25 octobre 2021, consultée le 7 Mai 2023
 
-[4] altospam, [Anti-spam, spam et ses formes dérivées](https://www.altospam.com/glossaire/spam.php), consultée le 7 Mai 2023
+[4] Wikipedia, [Hameçonnage](https://fr.wikipedia.org/wiki/Hame%C3%A7onnage), version du 28 avril 2023, consultée le 7 Mai 2023
 
-[5] Malekal, [SPF, DKIM, DMARC c’est quoi ?](https://www.malekal.com/spf-dkim-dmarc-cest-quoi/), version du 28 juin 2021, consultée le 8 Mai 2023
+[5] altospam, [Anti-spam, spam et ses formes dérivées](https://www.altospam.com/glossaire/spam.php), consultée le 7 Mai 2023
+
+[6] Malekal, [SPF, DKIM, DMARC c’est quoi ?](https://www.malekal.com/spf-dkim-dmarc-cest-quoi/), version du 28 juin 2021, consultée le 8 Mai 2023
+
+[7] Wikipedia, [Lutte anti-spam](https://fr.wikipedia.org/wiki/Lutte_anti-spam), version du 21 janvier 2023, consultée le 8 Mai 2023
