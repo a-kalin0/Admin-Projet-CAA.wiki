@@ -38,6 +38,35 @@
 
 # Choix des contre-mesures et justification
 
+## Chiffrement des communications
+
+### L'installation du protocole TLS
+
+Pour la configuration de TLS, nous aurons besoin de :
+
+1. Un certificat CA (certificate authority)
+2. Une clé de certificat
+3. Le certificat ROOT de notre CA
+
+Ensuite, pour activer TLS, il faut :
+
+1. Créer un nouveau répertoire dans /opt/pmx6/posfix/etc/ nommé /certs
+2. Placez nos certificats dans ce répertoire
+3. Modifier le fichier main.cf de postfix en y ajoutant les lignes suivantes 
+```
+# ------ Enable TLS -------
+    smtpd_use_tls = yes
+    smtpd_tls_key_file = /opt/pmx6/postfix/etc/certs/MyCertKey.pem
+    smtpd_tls_cert_file = /opt/pmx6/postfix/etc/certs/MyCert.pem
+    smtpd_tls_CAfile = /opt/pmx6/postfix/etc/certs/CaCert.pem
+    smtpd_tls_loglevel =  3
+    smtpd_tls_received_header = yes
+    smtpd_tls_session_cache_timeout = 3600s
+    tls_random_source = dev:/dev/urandom
+# ------ END TLS ------- 
+```
+
+4. Redémarrez Postfix
 
 # Documentation des risques résiduels
 
