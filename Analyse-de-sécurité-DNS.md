@@ -9,6 +9,22 @@
 
 ## Identification des vulnérabilités et des menaces qui en découlent [1][7][8]
 
+De manière générale, le DNS fonctionne sans système d'authentification et de chiffrement. Il répond donc à toutes les requêtes, quel que soit le client. C'est pour cette raison qu'il y a beaucoup de moyens d'usurpation, de falsification et de manipulation pour tromper n'importe qui quant au système sur lequel la résolution DNS intervient réellement.
+
+Pour établir les vulnérabilités du DNS, on peut partir sur le triangle CIA (Confidentialité, Intégrité, Disponibilité) : 
+
+- Confidentialité : lorem ipsum. Pour cette partie, voici les menaces principales existantes ; 
+   - 1
+   - 2 
+   - 3
+- Intégrité : lorem ipsum. Pour cette partie, voici les menaces principales existantes ; 
+   - 1
+   - 2 
+   - 3
+- Disponibilité : lorem ipsum. Pour cette partie, voici les menaces principales existantes ; 
+   - 1
+   - 2 
+   - 3
 
 - Cache Poisoning : 
 - Mauvaise gestion des noms de domaine
