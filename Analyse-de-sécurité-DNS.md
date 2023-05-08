@@ -45,16 +45,51 @@ On pourrait classer les menaces selon plusieurs critères :
 
 ## Identification des risques associés à chaque menace
 
-- ID Spoofing : 
-- Cache Poisoning :
 - Mauvaise gestion des noms de domaine : 
+   - Vols de noms de domaine
+   - Redirections malveillantes vers des sites pas nets
+   - Diminution de confiance de la part des clients
+   - Perte de notoriété de l'entreprise
 - Mauvaise gestion des certificats numériques : 
-- Piratage DNS : 
-- Shadowing DNS : 
+   - Attaques de phishing 
+   - Interceptions de communications sensibles
+   - Compromissions de la confidentialité des données
+   - Usurpation d'identité
+- ID Spoofing : 
+   - Usurpation d'identité
+   - Vol de données sensibles (mots de passe, données bancaires, ...)
+   - Activités malveillantes sous une fausse identité
+- Cache Poisoning : 
+   - Falsification de données mise en cache sur le résolveur
+   - Diffusion de fausses informations
+   - Propagation de logiciels malveillants 
+   - Exploitation de vulnérabilités
 - Déni de service (DDoS) : 
-- Attaques zero-day : 
-- Malwares : 
+   - Interruptions de services
+   - Pertes de productivité et d'argents
+   - Atteinte à la réputation de l'entreprise
+   - Diversion pour d'autres attaques malveillantes
 - Tunneling DNS : 
+   - Contournement de Firewall ou autres mécanismes de sécurité
+- Attaques zero-day : 
+   - Compromission du système
+   - Accès non autorisé à des informations sensibles
+   - Propagation de logiciels malveillants
+- Malwares : 
+   - Pertes de données 
+   - Vol d'informations sensibles et/ou personnelles
+   - Espionnage 
+   - Contrôle distant de système compromis 
+   - Perturbation d'un réseau
+- Piratage DNS : 
+   - Redirection de trafic vers des sites web malveillants
+   - Falsification de données DNS
+   - Suppression de la résolution DNS pour des domaines ciblés
+- Shadowing DNS : 
+   - Falsification des record DNS
+   - Redirection du trafic vers des serveurs malveillants
+   - Attaques de phishing interceptions de données
+   - Manipulations de communications
 
 ## Classification des menaces en fonction des risques
 
