@@ -76,3 +76,5 @@
 [6] Malekal, [SPF, DKIM, DMARC c’est quoi ?](https://www.malekal.com/spf-dkim-dmarc-cest-quoi/), version du 28 juin 2021, consultée le 8 Mai 2023
 
 [7] Wikipedia, [Lutte anti-spam](https://fr.wikipedia.org/wiki/Lutte_anti-spam), version du 21 janvier 2023, consultée le 8 Mai 2023
+
+[8] Wikipedia, [SpamAssassin](https://fr.wikipedia.org/wiki/SpamAssassin), version du 7 février 2022, consultée le 8 Mai 2023
