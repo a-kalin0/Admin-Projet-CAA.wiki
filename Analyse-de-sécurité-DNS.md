@@ -1,4 +1,4 @@
-## Identification des biens à protéger 
+## Identification des biens à protéger [1][3]
 - Les serveurs DNS : résolveur et soa
 - L'authenticité des employés qui accèdent au serveur DNS
 - Les noms de domaine DNS
@@ -7,7 +7,9 @@
 - Les logs des différents services
 - La réputation de l'entreprise Woodytoys 
 
-## Identification des vulnérabilités et des menaces qui en découlent
+## Identification des vulnérabilités et des menaces qui en découlent [1][7][8]
+
+
 - Cache Poisoning : 
 - Mauvaise gestion des noms de domaine
 - Mauvaise gestion des certificats numériques
@@ -49,6 +51,14 @@ Menace | Probabilité | Impact | Estimation du risque | Contre-mesure
 5. CSC, "[DNS : Une composante fondamentale trop souvent négligée, 4e Partie – La menace croissante des piratages DNS et du domain-shadowing](https://www.cscdbs.com/blog/dns-une-composante-fondamentale-trop-souvent-negligee-4e-partie/)", 31 Mai 2019 et consultée le 8 mai 2023
 
 6. CSC, "[DNS : Une composante fondamentale trop souvent négligée, 5e Partie – Atténuer les risques de 10 vulnérabilités DNS importantes](https://www.cscdbs.com/blog/dns-une-composante-fondamentale-trop-souvent-negligee-5e-partie/)", 6 Juin 2019 et consultée le 8 mai 2023
+
+7. AFNIC, "[DNS : Types d'attaques et techniques de sécurisation](https://www.afnic.fr/wp-media/uploads/2021/01/DNS-types-dattaques-et-techniques-de-sécurisation.pdf)", Juin 2009 et consultée le 8 mai 2023
+
+8. M.BUCKBEE - VARONIS, "[Guide de sécurité DNS](https://www.varonis.com/fr/blog/guide-de-securite-dns)", 2 Avril 2021 et consultée le 8 Mai 2023
+
+9. S.BORTZMEYER - AFNIC, "[Sécurité du DNS et DNSSEC](https://www.bortzmeyer.org/files/jres2009-dnssec-article.pdf)", 2009 et consultée le 8 Mai 2023
+
+10.
 
 ![image](https://user-images.githubusercontent.com/114411228/236679783-92b25a10-65de-4363-91b8-2df2b7728fc5.png)
 ![image](https://user-images.githubusercontent.com/114411228/236679803-d502d533-ce05-4075-9556-066c4e5d429b.png)
