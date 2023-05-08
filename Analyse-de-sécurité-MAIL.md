@@ -57,4 +57,8 @@
 
 * **Gestion des mises à jour** : Les mises à jour régulières du système d'exploitation, des applications et des logiciels de sécurité sont essentielles pour maintenir la sécurité du service de messagerie électronique.
 
-* **Des test de pénétration** : Les tests de pénétration sont une méthode pour évaluer la résilience du service de messagerie électronique aux attaques. Ces tests doivent être réalisés régulièrement pour détecter les vulnérabilités et les failles de sécurité.
+* **Effectuez des tests et des vérifications réguliers** : Vérifiez régulièrement la configuration SPF et DKIM en effectuant des tests d'envoi d'e-mails depuis différents serveurs et en vérifiant leur authenticité à l'aide d'outils de test en ligne.
+
+* **Maintenir les enregistrements DNS à jour** : notamment ceux liés à SPF et DKIM. Les modifications de configuration ou de fournisseurs de messagerie peuvent nécessiter des ajustements dans vos enregistrements DNS.
+
+* **Surveillez et analysez les rapports DMARC** : DMARC fournit des rapports sur les tentatives d'usurpation d'identité et d'envoi d'e-mails non authentifiés au nom de votre domaine.
