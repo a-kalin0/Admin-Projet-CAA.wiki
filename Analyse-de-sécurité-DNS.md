@@ -58,18 +58,18 @@ On pourrait classer les menaces selon plusieurs critères :
 
 ## Classification des menaces en fonction des risques
 
-Menace | Probabilité | Impact | Estimation du risque | Contre-mesure
--------|-------------|--------|----------------------|--------------
-ID SPOOFING||||
-CACHE POISONING||||
-MAUVAISE GESTION DES NOMS DE DOMAINES ||||
-MAUVAISE GESTION DES CERTIFICATS NUMÉRIQUES ||||
-PIRATAGE DNS ||||
-SHADOWING DNS ||||
-DÉNI DE SERVICE (DDOS) |||| 
-ATTAQUES ZERO-DAY ||||
-MALWARES ||||
-TUNNELING DNS |||| 
+| Menace | Probabilité | Impact | Estimation du risque | Contre-mesure |
+|--------|-------------|--------|----------------------|---------------|
+| ID SPOOFING | Moyenne | Moyen | Modéré | Utiliser l'authentification à plusieurs facteurs (MFA) et des mécanismes de validation d'identité solides.|
+| CACHE POISONING | Faible | Élevé | Modéré | Mettre en place des contrôles de sécurité pour surveiller et prévenir les attaques de pollution de cache.|
+| MAUVAISE GESTION DES NOMS DE DOMAINES | Faible | Moyen | Bas | Suivre les bonnes pratiques de gestion des noms de domaine et effectuer des audits réguliers. |
+| MAUVAISE GESTION DES CERTIFICATS NUMÉRIQUES | Faible | Moyen | Bas | Mettre en place un processus de gestion des certificats et des mécanismes de surveillance pour éviter les certificats non valides ou expirés. |
+| PIRATAGE DNS | Moyenne | Élevé | Élevé | Utiliser le protocole DNSSEC pour garantir l'authenticité et l'intégrité des enregistrements DNS.                                                                  |
+| SHADOWING DNS | Faible | Moyen | Bas | Effectuer des analyses régulières pour détecter les activités suspectes et mettre en place des mécanismes de détection des attaques de shadowing DNS. |
+| DÉNI DE SERVICE (DDOS) | Élevée | Élevé  | Très élevé | Utiliser des solutions de mitigation des attaques DDoS, telles que des pare-feu, des filtres de trafic et des services de CDN. |
+| ATTAQUES ZERO-DAY | Faible | Élevé  | Modéré | Mettre à jour régulièrement les logiciels et les systèmes d'exploitation pour appliquer les correctifs de sécurité et utiliser des solutions de détection d'intrusion. |
+| MALWARES | Moyenne | Élevé | Élevé | Utiliser des logiciels antivirus et anti-malwares à jour, ainsi que des politiques de sécurité strictes pour limiter l'exposition aux malwares.|
+| TUNNELING DNS | Faible | Moyen | Bas | Mettre en place des mécanismes de détection et de blocage des tunnels DNS non autorisés. |
 
 ## Contres mesures pour les risques identifiés
 
