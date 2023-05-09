@@ -1,4 +1,4 @@
-## Identification des biens à protéger [1][3]
+## Identification des biens à protéger [1][2][3][4][5][6]
 - Les serveurs DNS : résolveur et soa
 - L'authenticité des employés qui accèdent au serveur DNS
 - Les noms de domaine DNS
@@ -43,7 +43,7 @@ On pourrait classer les menaces selon plusieurs critères :
    - Piratage DNS : Technique impliquant des modifications non autorisées d'un résolveur hébergeant un domaine.
    - Shadowing DNS : Technique impliquant des modifications non autorisées au niveau des fichiers de zone d'un domaine.
 
-## Identification des risques associés à chaque menace
+## Identification des risques associés à chaque menace [1][2][3][4][5][6]
 
 - Mauvaise gestion des noms de domaine : 
    - Vols de noms de domaine
@@ -91,7 +91,7 @@ On pourrait classer les menaces selon plusieurs critères :
    - Attaques de phishing interceptions de données
    - Manipulations de communications
 
-## Classification des menaces en fonction des risques
+## Classification des menaces en fonction des risques [2][3][4][5][6]
 
 | Menace | Probabilité | Impact | Estimation du risque | Contre-mesure |
 |--------|-------------|--------|----------------------|---------------|
@@ -134,7 +134,7 @@ On pourrait classer les menaces selon plusieurs critères :
 
    - Explication : Une bonne gestion de vos certificats numériques garantit que votre réseau et vos sites web sont sécurisées et respectent les pratiques en matière de sécurité. Il est donc important de mettre en place des mécanismes détectant les possibles expirations de certificats. 
 
-5. Utilisation du DNSSEC pour garantir l'authenticité et l'intégrité des records DNS [1][3][17]
+5. Utilisation du DNSSEC pour garantir l'authenticité et l'intégrité des records DNS [1][3][9][17]
 
    - Risques contrés : PIRATAGE DNS
 
@@ -146,13 +146,13 @@ On pourrait classer les menaces selon plusieurs critères :
 
    - Explication : Les analyses régulières permettent une meilleure surveillance du réseau. Les mécanismes de détection d'attaques augmenteront de manière significative la sécurité et la surveillance du réseau.
 
-7. Utilisation de solutions de mitigation des attaques DDoS, telles que des pare-feu, des filtres de trafic et des services de CDN [19][20]
+7. Utilisation de solutions de mitigation des attaques DDoS, telles que des pare-feu, des filtres de trafic et des services de CDN [1][19][20]
 
    - Risques contrés : DÉNI DE SERVICE (DDOS)
 
    - Explication : Les bonnes pratiques de limitations d'attaques DDoS peuvent permettre de minimiser le nombre d'attaques et leurs impacts sur nos différents services. Il existe aussi des logiciels permettant de contrer les attaques DDoS, les caractéristiques d'un de ces bons logiciels reposent sur : la détection, la dérivation, le filtrage et l'analyse.
 
-8. Mise à jour régulière des logiciels et des systèmes d'exploitation pour appliquer les correctifs de sécurité et utilisation des solutions de détection d'intrusion
+8. Mise à jour régulière des logiciels et des systèmes d'exploitation pour appliquer les correctifs de sécurité et utilisation des solutions de détection d'intrusion []
 
    - Risques contrés : ATTAQUES ZERO-DAY
 
@@ -164,7 +164,7 @@ On pourrait classer les menaces selon plusieurs critères :
 
    - Explication : L'utilisation d'un logiciel pouvant contrer les virus et les malwares peut s'avérer très importante de nos jours.
 
-10. Mise en place de mécanismes de détection et de blocage des tunnels DNS non autorisés
+10. Mise en place de mécanismes de détection et de blocage des tunnels DNS non autorisés [2][3][4][5][6]
 
     - Risques contrés : TUNNELING DNS
 
