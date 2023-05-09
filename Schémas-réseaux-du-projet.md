@@ -21,6 +21,8 @@ Pour le schéma réseau de Woodytoys, nous sommes partis sur les choix suivants 
 
 ![image](https://user-images.githubusercontent.com/114411228/226182483-c9a53daf-ec3a-4788-8486-c378831ae338.png)
 
+- Auteurs des deux schémas : Arthur Kalinowska et Anthony Iv.
+
 ### Explication et justification 
 
 Nous avons réparti les différents services en fonction de leur emplacement dans la zone. Par conséquent, les services situés dans l'intranet partageront le même réseau et les services situés dans la DMZ en feront de même. Cependant, malgré cette disposition logique, nous avons décidé d'isoler la base de données dans une DMZ distincte pour plus de sécurité.
@@ -29,4 +31,3 @@ Un volume a été place dans la même zone que la base de données. Ce volume es
 
 Enfin, les applications qui s'exécutent dans les conteneurs doit être accessibles depuis l'extérieur afin de leur permettre de communiquer avec d'autres applications et services, il est donc nécessaire d'exposer les ports de ces conteneurs. Toutefois, cette démarche doit être sécurisée, en limitant l'accès aux ports exposés uniquement aux utilisateurs autorisés.
 
-- Auteurs des deux schémas : Arthur Kalinowska et Anthony Iv.
