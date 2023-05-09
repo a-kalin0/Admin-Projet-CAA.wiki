@@ -106,71 +106,111 @@ On pourrait classer les menaces selon plusieurs critères :
 | MALWARES | Moyenne | Élevé | Élevé | Utiliser des logiciels antivirus et anti-malwares à jour, ainsi que des politiques de sécurité strictes pour limiter l'exposition aux malwares.|
 | TUNNELING DNS | Faible | Moyen | Bas | Mettre en place des mécanismes de détection et de blocage des tunnels DNS non autorisés. |
 
+==> Remarques : L'évaluation des probabilités, impact et du risques des menaces se base sur un point de vue subjectif et sur une brève analyse des sources de la Bibliographie. Elles peuvent être incorrectes.
+
 ## Contres mesures pour les risques identifiés
 
-1. Authentification à plusieurs facteurs (MFA) 
+1. Authentification à plusieurs facteurs (MFA) [13]
 
-- Risques contrés : 
+   - Risques contrés : ID SPOOFING 
 
-- Explication : 
+   - Explication : L’authentification à multiples facteurs (MFA) est une méthode de sécurité qui se base sur la gestion des identités et qui impose plusieurs formes d’identification pour avoir accès aux ressources et données. Elle permet aux entreprises de surveiller et protéger leurs informations et réseaux les plus vulnérables. Elle présente de nombreux avantages au niveau tels que la simplicité d'utilisation, la sécurité renforcée ou la diversité des méthodes d'authentification (SMS, Appel, ...).
 
-2. Mise en place de contrôles de sécurité pour surveiller et prévenir les attaques de cache poisoning
+2. Mise en place de contrôles de sécurité pour surveiller et prévenir les attaques de cache poisoning [3][14]
 
-- Risques contrés : 
+   - Risques contrés : CACHE POISONING
 
-- Explication : 
+   - Explication : Il existe deux types de surveillances possibles pour prévenir les attaques de cache poisoning. La première dite passive qui consiste à surveiller le traffic ARP afin de détecter toute incohérence possible. La seconde, active consiste à envoyer nous-mêmes des paquets falsifiés afin de détecter nos propres failles réseau et ainsi les corriger. On pourrait aussi utiliser le chiffrement pour crypter nos données er ainsi empêcher une quelconque fuite en cas d'intrusion.
 
-3. Suivi des bonnes pratiques de gestion des noms de domaine et audits réguliers
+3. Suivi des bonnes pratiques de gestion des noms de domaine et audits réguliers [3][15]
 
-- Risques contrés : 
+   - Risques contrés : MAUVAISE GESTION DES NOMS DE DOMAINES
 
-- Explication : 
+   - Explication : Les bonnes pratiques de gestion de nom de domaine garantiront une intégrité et une disponibilité des services réseaux. Ne pas suivre ces pratiques peut être très dangereux pour votre entreprise.
 
-4. Mise en place de processus de gestion des certificats et de mécanismes de surveillance pour éviter les certificats non valides ou expirés
+4. Mise en place de processus de gestion des certificats et de mécanismes de surveillance pour éviter les certificats non valides ou expirés [3][16]
 
-- Risques contrés : 
+   - Risques contrés : MAUVAISE GESTION DES CERTIFICATS NUMÉRIQUES
 
-- Explication : 
+   - Explication : Une bonne gestion de vos certificats numériques garantit que votre réseau et vos sites web sont sécurisées et respectent les pratiques en matière de sécurité. Il est donc important de mettre en place des mécanismes détectant les possibles expirations de certificats. 
 
-5. Utilisation du DNSSEC pour garantir l'authenticité et l'intégrité des records DNS
+5. Utilisation du DNSSEC pour garantir l'authenticité et l'intégrité des records DNS [1][3][17]
 
-- Risques contrés : 
+   - Risques contrés : PIRATAGE DNS
 
-- Explication : 
+   - Explication : 
 
 6. Analyses régulières pour détecter les activités suspectes et mise en place des mécanismes de détection des attaques de shadowing DNS
 
-- Risques contrés : 
+   - Risques contrés : SHADOWING DNS
 
-- Explication : 
+   - Explication : 
 
 7. Utilisation de solutions de mitigation des attaques DDoS, telles que des pare-feu, des filtres de trafic et des services de CDN
 
-- Risques contrés : 
+   - Risques contrés : DÉNI DE SERVICE (DDOS)
 
-- Explication : 
+   - Explication : 
 
 8. Mise à jour régulière des logiciels et des systèmes d'exploitation pour appliquer les correctifs de sécurité et utilisation des solutions de détection d'intrusion
 
-- Risques contrés : 
+   - Risques contrés : ATTAQUES ZERO-DAY
 
-- Explication : 
+   - Explication : 
 
 9. Utilisation de logiciels antivirus et anti-malwares à jour, ainsi que des politiques de sécurité strictes pour limiter l'exposition aux malwares
 
-- Risques contrés : 
+   - Risques contrés : MALWARES
 
-- Explication : 
+   - Explication : 
 
 10. Mise en place de mécanismes de détection et de blocage des tunnels DNS non autorisés
 
-- Risques contrés : 
+    - Risques contrés : TUNNELING DNS
 
-- Explication : 
+    - Explication : 
 
 ## Mise en place des contre mesures
 
-1.
+1. Authentification à plusieurs facteurs (MFA) 
+
+==>
+
+2. Mise en place de contrôles de sécurité pour surveiller et prévenir les attaques de cache poisoning
+
+==>
+
+3. Suivi des bonnes pratiques de gestion des noms de domaine et audits réguliers
+
+==>
+
+4. Mise en place de processus de gestion des certificats et de mécanismes de surveillance pour éviter les certificats non valides ou expirés
+ 
+==>
+
+5. Utilisation du DNSSEC pour garantir l'authenticité et l'intégrité des records DNS
+
+==> 
+
+6. Analyses régulières pour détecter les activités suspectes et mise en place des mécanismes de détection des attaques de shadowing DNS
+
+==>
+
+7. Utilisation de solutions de mitigation des attaques DDoS, telles que des pare-feu, des filtres de trafic et des services de CDN
+
+==>
+
+8. Mise à jour régulière des logiciels et des systèmes d'exploitation pour appliquer les correctifs de sécurité et utilisation des solutions de détection d'intrusion
+
+==> 
+
+9. Utilisation de logiciels antivirus et anti-malwares à jour, ainsi que des politiques de sécurité strictes pour limiter l'exposition aux malwares
+
+==> 
+
+10. Mise en place de mécanismes de détection et de blocage des tunnels DNS non autorisés
+ 
+==>
 
 ## Documentation des risques résiduels
 
@@ -202,9 +242,12 @@ On pourrait classer les menaces selon plusieurs critères :
 
 12. INTEL, "[Qu'est-ce qu'une attaque Zero Day ?](https://www.intel.fr/content/www/fr/fr/business/enterprise-computers/resources/what-is-a-zero-day-exploit.html)", N.A. et consultée le 8 Mai 2023
 
-![image](https://user-images.githubusercontent.com/114411228/236679783-92b25a10-65de-4363-91b8-2df2b7728fc5.png)
-![image](https://user-images.githubusercontent.com/114411228/236679803-d502d533-ce05-4075-9556-066c4e5d429b.png)
-![image](https://user-images.githubusercontent.com/114411228/236679772-04d3b8f1-75e0-4849-84cc-f24ccebf93fb.png)
-![image](https://user-images.githubusercontent.com/114411228/236679814-98d0a141-8cbe-4468-ad11-10efd8f1b99d.png)
-![image](https://user-images.githubusercontent.com/114411228/236679933-0a6811d8-6081-46c6-a872-86b3839eaa60.png)
+13. MICROSOFT, "[Qu’est-ce que l’authentification à 2 facteurs ?](https://www.microsoft.com/fr-ca/security/business/security-101/what-is-two-factor-authentication-2fa#:~:text=Forum%20aux%20questions-,Définition,et%20réseaux%20les%20plus%20vulnérables.)", N.A. et consultée le 9 Mai 2023
 
+14. OKTA, "[ARP poisoning ou empoisonnement ARP : définition, techniques, défense et prévention](https://www.okta.com/fr/identity-101/arp-poisoning/)", 14 Février 2023 et consultée le 9 Mai 2023
+
+15. TONIA - EURODNS, "[Guide ultime des bonnes pratiques de gestion des domaines](https://www.eurodns.com/fr/blog/meilleures-pratiques-gestion-noms-domaines)", 12 Juillet 2021 et consultée le 9 Mai 2023
+
+16. SERVICENOW , "[Qu’est-ce que la gestion des certificats ?](https://www.servicenow.com/fr/products/it-operations-management/what-is-certificate-management.html)", N.A. et consultée le 9 Mai 2023
+
+17. NAMESHIELD, 
