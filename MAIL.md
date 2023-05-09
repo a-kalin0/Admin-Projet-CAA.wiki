@@ -69,4 +69,4 @@ Il définit les paramètres du serveur de messagerie tels que son identité, son
 
    ==> images
 
-### Maintenance
+## Maintenance MAIL
