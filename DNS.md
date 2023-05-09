@@ -32,8 +32,6 @@ Chaque zone est ensuite suivie de son propre fichier de données DNS, qui contie
 
 - dig 
 
-### Maintenance
-
 ## Soa
 
 ### Dockerfile
@@ -80,4 +78,4 @@ La section "zone" est utilisée pour définir les zones de recherche du serveur 
 
 - dig -x 
 
-### Maintenance
+## Maintenance DNS
