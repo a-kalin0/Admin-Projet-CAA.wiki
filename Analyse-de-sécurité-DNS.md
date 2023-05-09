@@ -150,7 +150,7 @@ On pourrait classer les menaces selon plusieurs critères :
 
    - Risques contrés : DÉNI DE SERVICE (DDOS)
 
-   - Explication : 
+   - Explication : Les bonnes pratiques de limitations d'attaques DDoS peuvent permettre de minimiser le nombre d'attaques et leurs impacts sur nos différents services. Il existe aussi des logiciels permettant de contrer les attaques DDoS, les caractéristiques d'un de ces bons logiciels reposent sur : la détection, la dérivation, le filtrage et l'analyse.
 
 8. Mise à jour régulière des logiciels et des systèmes d'exploitation pour appliquer les correctifs de sécurité et utilisation des solutions de détection d'intrusion
 
@@ -158,17 +158,17 @@ On pourrait classer les menaces selon plusieurs critères :
 
    - Explication : Mettre à jour dès que possible les logiciels et systèmes d'exploitations permet un patch d'éventuels bugs ou failles de sécurité exploitables. Les solutions de détection d'intrusion quant à elles permettent de prévenir d'éventuels attaques qui pourraient passer inaperçues.
 
-9. Utilisation de logiciels antivirus et anti-malwares à jour, ainsi que des politiques de sécurité strictes pour limiter l'exposition aux malwares
+9. Utilisation de logiciels antivirus et anti-malwares à jour, ainsi que des politiques de sécurité strictes pour limiter l'exposition aux malwares [3][21]
 
    - Risques contrés : MALWARES
 
-   - Explication : 
+   - Explication : L'utilisation d'un logiciel pouvant contrer les virus et les malwares peut s'avérer très importante de nos jours.
 
 10. Mise en place de mécanismes de détection et de blocage des tunnels DNS non autorisés
 
     - Risques contrés : TUNNELING DNS
 
-    - Explication : 
+    - Explication : Comme dit précedemment, les mécanismes de détection contribuent grandement à la sécurité de votre réseau.
 
 ## Mise en place des contre mesures
 
@@ -258,4 +258,6 @@ On pourrait classer les menaces selon plusieurs critères :
 mitiger les attaques DDoS
 ](https://www.cloudflare.com/resources/assets/slt3lc6tev37/bNnFz1PMZtHvYsCWrl3n1/c07b58844229c70c852fd2032c882032/Whitepaper_Five-Best-Practices-for-Mitigating-DDoS-Attacks_FR_2020-06-17.pdf)", 17 Juin 2020 et consultée le 9 Mai 2023
 
-20. GEEKFLARE, "[Top 12 des protections DDoS basées sur le cloud pour les sites Web de petites et petites entreprises](https://geekflare.com/fr/ddos-protection-service/)", 15 Décembre 2022
+20. GEEKFLARE, "[Top 12 des protections DDoS basées sur le cloud pour les sites Web de petites et petites entreprises](https://geekflare.com/fr/ddos-protection-service/)", 15 Décembre 2022 et consultée le 9 Mai 2023
+
+21. MALWAREBYTES "[Antivirus](https://fr.malwarebytes.com/antivirus/)", N.A. et consultée le 9 Mai 2023
