@@ -138,15 +138,15 @@ On pourrait classer les menaces selon plusieurs critères :
 
    - Risques contrés : PIRATAGE DNS
 
-   - Explication : 
+   - Explication : Le Domain Name System Security Extensions est un protocole de communication standardisé permettant de résoudre des problèmes de sécurité liés au DNS. Se basant sur la cryptographie asymétrique, il permet de garantir une authenticité des données.
 
-6. Analyses régulières pour détecter les activités suspectes et mise en place des mécanismes de détection des attaques de shadowing DNS
+6. Analyses régulières pour détecter les activités suspectes et mise en place des mécanismes de détection des attaques de shadowing DNS [18]
 
    - Risques contrés : SHADOWING DNS
 
-   - Explication : 
+   - Explication : Les analyses régulières permettent une meilleure surveillance du réseau. Les mécanismes de détection d'attaques augmenteront de manière significative la sécurité et la surveillance du réseau.
 
-7. Utilisation de solutions de mitigation des attaques DDoS, telles que des pare-feu, des filtres de trafic et des services de CDN
+7. Utilisation de solutions de mitigation des attaques DDoS, telles que des pare-feu, des filtres de trafic et des services de CDN [19][20]
 
    - Risques contrés : DÉNI DE SERVICE (DDOS)
 
@@ -156,7 +156,7 @@ On pourrait classer les menaces selon plusieurs critères :
 
    - Risques contrés : ATTAQUES ZERO-DAY
 
-   - Explication : 
+   - Explication : Mettre à jour dès que possible les logiciels et systèmes d'exploitations permet un patch d'éventuels bugs ou failles de sécurité exploitables. Les solutions de détection d'intrusion quant à elles permettent de prévenir d'éventuels attaques qui pourraient passer inaperçues.
 
 9. Utilisation de logiciels antivirus et anti-malwares à jour, ainsi que des politiques de sécurité strictes pour limiter l'exposition aux malwares
 
@@ -250,4 +250,12 @@ On pourrait classer les menaces selon plusieurs critères :
 
 16. SERVICENOW , "[Qu’est-ce que la gestion des certificats ?](https://www.servicenow.com/fr/products/it-operations-management/what-is-certificate-management.html)", N.A. et consultée le 9 Mai 2023
 
-17. NAMESHIELD, 
+17. NAMESHIELD, "[DNSSEC](https://www.nameshield.com/ressources/lexique/dnssec/)", N.A. et consultée le 9 Mai 2023
+
+18. MICROSOFT, "[Alertes de sécurité - guide de référence](https://learn.microsoft.com/fr-fr/azure/defender-for-cloud/alerts-reference)", N.A. et consultée le 9 Mai 2023
+
+19. CLOUDFARE, "[Cinq bonnes pratiques pour
+mitiger les attaques DDoS
+](https://www.cloudflare.com/resources/assets/slt3lc6tev37/bNnFz1PMZtHvYsCWrl3n1/c07b58844229c70c852fd2032c882032/Whitepaper_Five-Best-Practices-for-Mitigating-DDoS-Attacks_FR_2020-06-17.pdf)", 17 Juin 2020 et consultée le 9 Mai 2023
+
+20. GEEKFLARE, "[Top 12 des protections DDoS basées sur le cloud pour les sites Web de petites et petites entreprises](https://geekflare.com/fr/ddos-protection-service/)", 15 Décembre 2022
