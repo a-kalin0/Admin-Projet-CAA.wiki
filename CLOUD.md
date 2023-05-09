@@ -1,6 +1,6 @@
 ## Cloud
 
-Pour le cloud, nous somme parti sur une machine virtuelle de Microsoft Azur.
+Pour le cloud, nous somme partis sur une machine virtuelle de Microsoft Azur.
 
 ![image](https://github.com/a-kalin0/Admin-Projet-CAA/assets/114412816/410bc3ff-e22e-4efd-b4fb-e5059a0c9476)
 
