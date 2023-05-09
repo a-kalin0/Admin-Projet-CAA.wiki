@@ -51,19 +51,24 @@ Il définit les paramètres du serveur de messagerie tels que son identité, son
 
    - Ajouter les users : adduser <user> + mot de passe <user> 
 
+![image](https://github.com/a-kalin0/Admin-Projet-CAA/assets/114412816/7d7a2e2e-e4e6-4f9b-86a6-c792cd28de3a)
+
+
 - Dans les 2 conteneurs employé :
 
    - Ajouter le user dédié : adduser <user> + mot de passe <user>
 
-   ==> image
+![image](https://github.com/a-kalin0/Admin-Projet-CAA/assets/114412816/6b2a69a4-23e1-46bc-a95b-d652d947ad2c)
+![image](https://github.com/a-kalin0/Admin-Projet-CAA/assets/114412816/28214d7a-f402-41f3-9c65-6db99758c868)
 
    - Ajouter les fichiers .muttrc : nano .muttrc 
 
-   ==> image
+![image](https://github.com/a-kalin0/Admin-Projet-CAA/assets/114412816/4e0a82fc-32de-430c-a167-6bffbec54a2f)
+![image](https://github.com/a-kalin0/Admin-Projet-CAA/assets/114412816/3588bfe7-b4f4-4151-9a2a-b946d9562bfe)
 
    - Passer en mode super utilisateur : su <user>
 
-   ==> image
+![image](https://github.com/a-kalin0/Admin-Projet-CAA/assets/114412816/f825de67-1bb8-4586-8219-f70f676249de)
 
    - Tester le mail : mutt  
 
