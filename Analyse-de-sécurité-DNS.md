@@ -96,10 +96,10 @@ On pourrait classer les menaces selon plusieurs critères :
 | Menace | Probabilité | Impact | Estimation du risque | Contre-mesure |
 |--------|-------------|--------|----------------------|---------------|
 | ID SPOOFING | Moyenne | Moyen | Modéré | Utiliser l'authentification à plusieurs facteurs (MFA) et des mécanismes de validation d'identité solides.|
-| CACHE POISONING | Faible | Élevé | Modéré | Mettre en place des contrôles de sécurité pour surveiller et prévenir les attaques de pollution de cache.|
+| CACHE POISONING | Faible | Élevé | Modéré | Mettre en place des contrôles de sécurité pour surveiller et prévenir les attaques de cache poisoning.|
 | MAUVAISE GESTION DES NOMS DE DOMAINES | Faible | Moyen | Bas | Suivre les bonnes pratiques de gestion des noms de domaine et effectuer des audits réguliers. |
 | MAUVAISE GESTION DES CERTIFICATS NUMÉRIQUES | Faible | Moyen | Bas | Mettre en place un processus de gestion des certificats et des mécanismes de surveillance pour éviter les certificats non valides ou expirés. |
-| PIRATAGE DNS | Moyenne | Élevé | Élevé | Utiliser le protocole DNSSEC pour garantir l'authenticité et l'intégrité des enregistrements DNS.                                                                  |
+| PIRATAGE DNS | Moyenne | Élevé | Élevé | Utiliser le protocole DNSSEC pour garantir l'authenticité et l'intégrité des records DNS.                                                                  |
 | SHADOWING DNS | Faible | Moyen | Bas | Effectuer des analyses régulières pour détecter les activités suspectes et mettre en place des mécanismes de détection des attaques de shadowing DNS. |
 | DÉNI DE SERVICE (DDOS) | Élevée | Élevé  | Très élevé | Utiliser des solutions de mitigation des attaques DDoS, telles que des pare-feu, des filtres de trafic et des services de CDN. |
 | ATTAQUES ZERO-DAY | Faible | Élevé  | Modéré | Mettre à jour régulièrement les logiciels et les systèmes d'exploitation pour appliquer les correctifs de sécurité et utiliser des solutions de détection d'intrusion. |
@@ -108,13 +108,65 @@ On pourrait classer les menaces selon plusieurs critères :
 
 ## Contres mesures pour les risques identifiés
 
-1. lorem 
+1. Authentification à plusieurs facteurs (MFA) 
 
 - Risques contrés : 
 
 - Explication : 
 
-2.
+2. Mise en place de contrôles de sécurité pour surveiller et prévenir les attaques de cache poisoning
+
+- Risques contrés : 
+
+- Explication : 
+
+3. Suivi des bonnes pratiques de gestion des noms de domaine et audits réguliers
+
+- Risques contrés : 
+
+- Explication : 
+
+4. Mise en place de processus de gestion des certificats et de mécanismes de surveillance pour éviter les certificats non valides ou expirés
+
+- Risques contrés : 
+
+- Explication : 
+
+5. Utilisation du DNSSEC pour garantir l'authenticité et l'intégrité des records DNS
+
+- Risques contrés : 
+
+- Explication : 
+
+6. Analyses régulières pour détecter les activités suspectes et mise en place des mécanismes de détection des attaques de shadowing DNS
+
+- Risques contrés : 
+
+- Explication : 
+
+7. Utilisation de solutions de mitigation des attaques DDoS, telles que des pare-feu, des filtres de trafic et des services de CDN
+
+- Risques contrés : 
+
+- Explication : 
+
+8. Mise à jour régulière des logiciels et des systèmes d'exploitation pour appliquer les correctifs de sécurité et utilisation des solutions de détection d'intrusion
+
+- Risques contrés : 
+
+- Explication : 
+
+9. Utilisation de logiciels antivirus et anti-malwares à jour, ainsi que des politiques de sécurité strictes pour limiter l'exposition aux malwares
+
+- Risques contrés : 
+
+- Explication : 
+
+10. Mise en place de mécanismes de détection et de blocage des tunnels DNS non autorisés
+
+- Risques contrés : 
+
+- Explication : 
 
 ## Mise en place des contre mesures
 
