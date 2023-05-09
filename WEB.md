@@ -83,3 +83,28 @@ Ce fichier .sql nous permet de tester le service web en créant une base de donn
 ![image](https://user-images.githubusercontent.com/114412816/234326510-f4105072-6d8a-44ce-b736-5d2d06998497.png)
 
 ## Maintenance WEB
+
+- Ajout / Modification / Suppression d'un site web
+
+   - Créer un fichier HTML ou PHP, modifier ou supprimer le fichier actuellement utilisé 
+   - Modifier le Dockerfile en fonction des modifications, notamment les liens vers les fichiers 
+
+- Troubleshooting
+
+Les logs de apache se trouvent généralement dans /var/log/apache2/access.log.
+Utilisez des commandes comme grep, tail, ou less pour consulter et rechercher des erreurs spécifiques dans les logs.
+Si vous êtes sur docker desktop, les logs se trouvent dans un onglet dédié, vous pouvez voir les logs et les éventuelles erreurs pour chaque conteneurs
+
+- Mises à jour
+
+   - Connectez-vous au serveur via SSH.
+   - Mettez à jour la liste des paquets disponibles : sudo apt-get update.
+   - Mettez à jour Apache2 spécifiquement : sudo apt-get install --only-upgrade apache2.
+   - Redémarrez le service Apache pour appliquer les changements : sudo systemctl restart apache2.service ou sudo service apache2 restart
+
+- Erreurs fréquentes et solutions
+
+1. Problèmes d'affichage du site ou de la DB
+
+- Analyser l'erreur et aller vérifier dans les logs 
+- Vérifier les liens de fichiers, les noms de fichiers, l'adressage IP et si les fichiers sont correctement écrits
