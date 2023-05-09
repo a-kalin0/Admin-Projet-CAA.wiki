@@ -70,3 +70,27 @@ Il définit les paramètres du serveur de messagerie tels que son identité, son
    ==> images
 
 ## Maintenance MAIL
+
+- Ajout / Modification / Suppression d'un utilisateur mail 
+
+   - Dans le conteneur de l'utilisateur ==> adduser "nom" et suivre les étapes + ajouter le fichier .muttrc (le créer de préférence avant pour gagner du temps)
+   - Dans le conteneur mail ==> ajouter les users avec les mêmes paramètres et ceux des conteneurs users
+
+- Troubleshooting
+
+Si vous êtes sur docker desktop, les logs se trouvent dans un onglet dédié, vous pouvez voir les logs et les éventuelles erreurs pour chaque conteneurs
+
+- Mises à jour
+
+   - Connectez-vous au serveur via SSH.
+   - Mettez à jour la liste des paquets disponibles : sudo apt-get update.
+   - Mettez à jour les services qui peuvent être mis à jour : sudo apt list --upgradable.
+   - Mettez à jour un service spécifiquement : sudo apt-get install --only-upgrade "service". Ici postfix ou dovecot.
+
+- Erreurs fréquentes et solutions
+
+1. Problèmes d'envoi de mail ou de connexion à la boite mail 
+
+- Bien vérifier si les users sont ajoutés et si les fichiers .muttrc sont bien configurés
+- Analyser les logs du conteneurs mail 
+- Vérifier les liens de fichiers, les noms de fichiers, l'adressage IP et si les fichiers sont correctement écrits
