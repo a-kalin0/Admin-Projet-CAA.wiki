@@ -36,11 +36,11 @@ User 1 et User 2 sont nos deux conteneurs employés qui vont nous permettre de t
 
 3. Vérification : Docker Desktop
 
-
-==> Commandes + images
+![image](https://github.com/a-kalin0/Admin-Projet-CAA/assets/114411228/e090718e-9629-44ef-b1e1-98c25a6c412f)
 
 ### Test de fonctionnement
 
-==> Commandes + images
-
 - Via la commande "ifconfig" : 
+
+![image](https://github.com/a-kalin0/Admin-Projet-CAA/assets/114411228/b3b10153-3434-4da8-8c81-d06248e863d8)
+
