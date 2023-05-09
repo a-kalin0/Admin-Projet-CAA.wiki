@@ -26,11 +26,13 @@ Chaque zone est ensuite suivie de son propre fichier de données DNS, qui contie
 
 ### Test de fonctionnement
 
-==> Commandes + images
-
 - ping 
 
+![image](https://github.com/a-kalin0/Admin-Projet-CAA/assets/114411228/052bac5c-5cc3-4391-8d47-67933a4e9ba1)
+
 - dig 
+
+![image](https://github.com/a-kalin0/Admin-Projet-CAA/assets/114411228/84257ea1-5f84-47a5-a624-4496db1a60d6)
 
 ## Soa
 
@@ -56,13 +58,9 @@ La section "zone" est utilisée pour définir les zones de recherche du serveur 
 
 ![image](https://user-images.githubusercontent.com/114411228/234323097-7e11b53f-9cff-444b-a9e6-368a7a8662cd.png)
 
-==> Explication
-
 ### Reverse.lab
 
 ![image](https://user-images.githubusercontent.com/114411228/234322994-8d06e34b-9e0f-45ce-a56a-b114e816bc9e.png) 
-
-==> Explication
 
 ### Lancement du conteneur
 
@@ -70,13 +68,17 @@ La section "zone" est utilisée pour définir les zones de recherche du serveur 
 
 ### Test de fonctionnement
 
-==> Commandes + images
-
 - ping 
+
+![image](https://github.com/a-kalin0/Admin-Projet-CAA/assets/114411228/139e440f-d244-4974-98f2-38917e7f4a29)
 
 - dig 
 
+![image](https://github.com/a-kalin0/Admin-Projet-CAA/assets/114411228/fc5297f6-a803-4654-b146-7ccf3a68468d)
+
 - dig -x 
+
+![image](https://github.com/a-kalin0/Admin-Projet-CAA/assets/114411228/2901dca0-6dd7-420b-8a48-f80d0f4a9553)
 
 ## Maintenance DNS
 
