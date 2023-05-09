@@ -66,21 +66,21 @@ Ce fichier .sql nous permet de tester le service web en créant une base de donn
 
 ### Test de fonctionnement
 
-- Mysql -uroot -p / Mysql -u <user>
+Mysql -uroot -p / Mysql -u <user>
 
 ![image](https://user-images.githubusercontent.com/114412816/234325904-675d66ad-2457-40dc-897a-43e0b6db0805.png)
 
-- Show databases; 
+Show databases; 
 
 ![image](https://user-images.githubusercontent.com/114412816/234325984-215bb335-0cb8-4d31-9ec5-1a154d93400e.png)
 
-- Use <database>;
+Use <database>;
 
 ![image](https://user-images.githubusercontent.com/114412816/234326434-92231557-d5ec-4bcd-9eaf-0ee4bb5e63cf.png)
 
-- SELECT * FROM <table>;
+SELECT * FROM <table>;  
 
-![image](https://user-images.githubusercontent.com/114412816/234326510-f4105072-6d8a-44ce-b736-5d2d06998497.png)
+![image](https://user-images.githubusercontent.com/114412816/234326510-f4105072-6d8a-44ce-b736-5d2d06998497.png)  
 
 ## Maintenance WEB
 
