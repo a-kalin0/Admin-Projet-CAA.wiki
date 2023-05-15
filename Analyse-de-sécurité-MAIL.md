@@ -84,7 +84,7 @@ SpamAssassin peut également utiliser SPF pour l'authentification des e-mails. S
 ## Validation des contre-mesures : 
 
 **Configuration TLS** : 
-* Vérifiea que le répertoire /opt/pmx6/postfix/etc/certs a été créé.
+* Vérifiez que le répertoire /opt/pmx6/postfix/etc/certs a été créé.
 * Assurez que les certificats CA, la clé de certificat et le certificat ROOT de votre CA ont été correctement générés et placés dans le répertoire /opt/pmx6/postfix/etc/certs.
 * Ouvrez le fichier main.cf de Postfix situé dans /opt/pmx6/postfix/etc/ et vérifiez que les lignes (voir plus haut) ont bien été ajoutées
 * Si c'est pas le cas, redémarrez le service Postfix pour appliquer les changements.
