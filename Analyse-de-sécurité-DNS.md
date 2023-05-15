@@ -45,7 +45,7 @@ On pourrait classer les menaces selon plusieurs critères :
    - Fuite de fichiers de zones 
    - Etc.
 
-## Identification des risques associés à chaque menace [1][2][3][4][5][6]
+## Identification des risques associés à chaque menace [1][2][3][4][5][6][7][8][9][10][11][12][13][14][15][16][17][18][19][20]
 
 Nous allons nous concentrer sur les menaces spécifiques vues en cours : 
 
@@ -66,7 +66,7 @@ Nous allons nous concentrer sur les menaces spécifiques vues en cours :
 - Tunneling DNS : 
    - Contournement de Firewall ou autres mécanismes de sécurité
 
-## Classification des menaces en fonction des risques [2][3][4][5][6]
+## Classification des menaces en fonction des risques [2][3][4][5][6][7][8][9][10][11][12][13][14][15][16][17][18][19][20]
 
 | Menace | Probabilité | Impact | Estimation du risque | Contre-mesure |
 |--------|-------------|--------|----------------------|---------------|
@@ -117,7 +117,7 @@ Nous allons nous concentrer sur les menaces spécifiques vues en cours :
 
    - Explication : Grâce aux mécanismes de détection d'attaques, aux filtres de trafic et aux pare-feu, la sécurité et la surveillance de votre réseau seront considérablement renforcées, garantissant ainsi qu'aucun individu malveillant ne puisse accéder à vos systèmes. Ces dispositifs permettent une détection précoce des menaces potentielles, bloquent les flux de trafic malveillants et établissent une barrière de protection robuste autour de votre infrastructure réseau. Ainsi, on pourra éviter que notre SOA public soit utilisé comme résolveur par des personnes mal intentionnées.
 
-## Mise en place des contre mesures
+## Mise en place des contre mesures [22]
 
 1. DNSSEC 
 
