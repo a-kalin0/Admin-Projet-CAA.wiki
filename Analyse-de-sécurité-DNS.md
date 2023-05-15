@@ -121,52 +121,9 @@ Nous allons nous concentrer sur les menaces spécifiques vues en cours :
 
 1. DNSSEC 
 
-dans le Dockerfile il faut commencer par télécharger les bind9-utils en plus
-```
-RUN apt install bind9-utils
-```
-ensuite les 2 lignes suivantes pour afin de créer une double paire de clés
-```
-#RUN dnssec-keygen -a RSASHA256 -b 4096 -n ZONE l1-1.ephec-ti.be
-#RUN dnssec-keygen -f KSK -a RSASHA256 -b 4096 -n ZONE l1-1.ephec-ti.be
-```
-ensuite supprimer l'image existante, le container également et les recréer via
-```
-docker rm soa
-docker rmi soa 
-docker build -t soa .
-docker run -d -p 172.20.2.4:53:53/tcp -p 172.20.2.4:53:53/udp --name soa soa
-```
-rentrer dans le container car nous devons exécuter un script (bash.sh) qui ne fonctionne pas dans le dockerfile.
-```
-for key in `ls Kl1-1.ephec-ti.be*.key`
-do
-echo "\$INCLUDE /etc/bind/$key">> woodytoys.be
-done
-```
-avec
-```
-bash bash.sh
-```
-ensuite signer avec
-```
-dnssec-signzone -A -3 $(head -c 1000 /dev/random | sha1sum | cut -b 1-16) -N INCREMENT -o l1-1.ephec-ti.be
-```
-il faut également modifier le named.conf pour qu'il reconnaisse la sécurité en ajoutant
-```
-options {
-    dnssec-enable yes;
-    dnssec-validation yes;
-    dnssec-lookaside auto;
-};
+   - Voici un lien vers une page de mode d'emploi pour implémenter le DNSSEC : [Lien URL](https://www.skyminds.net/serveur-dedie-mettre-en-place-dnssec/)
 
-zone "l1-1.ephec-ti.be" {
- type master;
- file "/etc/bind/woodytoys.be.signed";
- notify yes;
-};
-```
-pour finir il faut enregistrer dans le registrar (auprès du professeur) afin qu'il reconnaisse le DNSSec.
+   - Une validation du prof est nécessaire avant de synthétiser le mode d'emploi sur le wiki.
 
 2. DNS over TLS (DoT) 
 
@@ -184,17 +141,18 @@ Pour les deux protocoles : on pourrait partir sur la documentation de ce [site](
 
 4. DNS Crypt 
 
-   - [Lien GitHub](https://github.com/ameshkov/dnscrypt)
+   - Voici un lien vers un repo GitHub, avec une documentation, implémentant le protocole DNSCrypt : [Lien GitHub](https://github.com/ameshkov/dnscrypt) et [Autre lien GitHub](https://github.com/DNSCrypt/dnscrypt-server-docker)
 
-5. Mécanismes de détection et de blocage des tunnels DNS non autorisés
+   - Une validation du prof serait nécessaire avant de synthétiser la mise en place de la contre-mesure.
 
-6. Utilisation de pare-feu, de filtres de trafic et de services de CDN
+5. Mécanismes de détection et de blocage des tunnels DNS non autorisés et Utilisation de pare-feu, de filtres de trafic et de services de CDN
 
+   - On pourrait utiliser Azure Firewall via Azure Portal (Mode d'emploi : [ICI](https://learn.microsoft.com/en-us/azure/firewall/tutorial-firewall-deploy-portal)), cela pourrait nous permettre de mettre en place une contre mesure sympathique. Cepednant, cela reste à valider par la prof.
 
 ## Documentation des risques résiduels
 
-
    - Concernant la VM Azure : [Documentation](https://learn.microsoft.com/fr-fr/azure/virtual-machines/)
+   - Concernant les contres-mesures : Les repositories GitHub disposent d'une documentation suffisante dans le cadre du projet. Cela reste cependant à faire valider par la prof.
 
 ## Maintenance 
 
