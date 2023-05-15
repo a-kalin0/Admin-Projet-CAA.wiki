@@ -80,39 +80,39 @@ Nous allons nous concentrer sur les menaces spécifiques vues en cours :
 
 1. Le DNSSEC 
 
-==> Risques contrés : ID SPOOFING ET CACHE POISONING.
+   - Risques contrés : ID SPOOFING ET CACHE POISONING.
 
-==> Explications : Le DNSSEC (Domain Name System Security Extensions) est, comme son nom l'indique, une extension de sécurité qui permet à un client de valider la réponse DNS sur les domaines et TLD pris en charge. Il repose sur la signature numérique le chiffrement asymétrique avec donc deux clés : privée et publique.
+   - Explications : Le DNSSEC (Domain Name System Security Extensions) est, comme son nom l'indique, une extension de sécurité qui permet à un client de valider la réponse DNS sur les domaines et TLD pris en charge. Il repose sur la signature numérique le chiffrement asymétrique avec donc deux clés : privée et publique.
 
 2. DNS over TLS (DoT)
 
-==> Risques contrés  : ID SPOOFING ET CACHE POISONING.
+   - Risques contrés  : ID SPOOFING ET CACHE POISONING.
 
-==> Explication : Le DoT établit un tunnel sécurisé entre le client et le résolveur. Il garantit une meilleure confidentialité que le DNSSEC ainsi que la réception d'informations venant d'adresses IP précises par un client. Sa principale différence avec le DoH est que le DoT s'appuie sur le protocole TLS et fonctionne sur le port 853.
+   - Explication : Le DoT établit un tunnel sécurisé entre le client et le résolveur. Il garantit une meilleure confidentialité que le DNSSEC ainsi que la réception d'informations venant d'adresses IP précises par un client. Sa principale différence avec le DoH est que le DoT s'appuie sur le protocole TLS et fonctionne sur le port 853.
 
 3. DNS over HTTPS (DoH) 
 
-==> Risques contrés : ID SPOOFING ET CACHE POISONING.
+   - Risques contrés : ID SPOOFING ET CACHE POISONING.
 
-==> Explication :  Le DoH établit un tunnel sécurisé entre le client et le résolveur. Il garantit une meilleure confidentialité que le DNSSEC ainsi que la réception d'informations venant d'adresses IP précises par un client. Sa principale différence avec le DoT est que le DoH s'appuie sur le protocole HTTPS et fonctionne sur le port 443.
+   - Explication :  Le DoH établit un tunnel sécurisé entre le client et le résolveur. Il garantit une meilleure confidentialité que le DNSSEC ainsi que la réception d'informations venant d'adresses IP précises par un client. Sa principale différence avec le DoT est que le DoH s'appuie sur le protocole HTTPS et fonctionne sur le port 443.
 
 4. DNSCrypt 
 
-==> Risques contrés : ID SPOOFING ET CACHE POISONING.
+   - Risques contrés : ID SPOOFING ET CACHE POISONING.
 
-==> Explication : Le DNSCrypt est une méthode d'authentification des communications entre un résolveur et un client. Il chiffre entièrement la communication DNS ainsi que la question et la réponse DNS. De plus, il peut fonctionner sur le même port, et ce de manière simultanée, que le DoH.  
+   - Explication : Le DNSCrypt est une méthode d'authentification des communications entre un résolveur et un client. Il chiffre entièrement la communication DNS ainsi que la question et la réponse DNS. De plus, il peut fonctionner sur le même port, et ce de manière simultanée, que le DoH.  
 
 5. Mécanismes de détection et de blocage des tunnels DNS non autorisés.
 
-==> Risques contrés : TUNNELING DNS.
+   - Risques contrés : TUNNELING DNS.
 
-==> Explication : Mettre en place des mécanismes d'analyses de charge utile et de charge rapide peut permettre de repérer des attaques par tunneling DNS.
+   - Explication : Mettre en place des mécanismes d'analyses de charge utile et de charge rapide peut permettre de repérer des attaques par tunneling DNS. L'analyse de charge utile se concentre sur des données inhabituelles envoyées dans les deux sens d'une communication DNS. Dans une analyse de traffic, on se concentre plus sur le nombre de requêtes envoyées vers un domaine DNS spécifique et on le compare à l'envoi moyen de requêtes.
 
-6. Utilisation de pare-feu, de filtres de trafic et de services de CDN.
+6. Utilisation de pare-feu et de filtres de trafic.
 
-==> Risques contrés : DÉNI DE SERVICE (DDoS)
+   - Risques contrés : DÉNI DE SERVICE (DDoS)
 
-==> Explication : L'utilisation d'un logiciel pouvant contrer les virus et les malwares peut s'avérer très importante de nos jours.
+   - Explication : Grâce aux mécanismes de détection d'attaques, aux filtres de trafic et aux pare-feu, la sécurité et la surveillance de votre réseau seront considérablement renforcées, garantissant ainsi qu'aucun individu malveillant ne puisse accéder à vos systèmes. Ces dispositifs permettent une détection précoce des menaces potentielles, bloquent les flux de trafic malveillants et établissent une barrière de protection robuste autour de votre infrastructure réseau. 
 
 ## Mise en place des contre mesures
 
