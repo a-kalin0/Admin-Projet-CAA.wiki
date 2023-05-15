@@ -82,25 +82,25 @@ Nous allons nous concentrer sur les menaces spécifiques vues en cours :
 
 ==> Risques contrés : ID SPOOFING ET CACHE POISONING.
 
-==> Explications : 
+==> Explications : Le DNSSEC (Domain Name System Security Extensions) est, comme son nom l'indique, une extension de sécurité qui permet à un client de valider la réponse DNS sur les domaines et TLD pris en charge. Il repose sur la signature numérique le chiffrement asymétrique avec donc deux clés : privée et publique.
 
 2. DNS over TLS (DoT)
 
 ==> Risques contrés  : ID SPOOFING ET CACHE POISONING.
 
-==> Explication : 
+==> Explication : Le DoT établit un tunnel sécurisé entre le client et le résolveur. Il garantit une meilleure confidentialité que le DNSSEC ainsi que la réception d'informations venant d'adresses IP précises par un client. Sa principale différence avec le DoH est que le DoT s'appuie sur le protocole TLS et fonctionne sur le port 853.
 
 3. DNS over HTTPS (DoH) 
 
 ==> Risques contrés : ID SPOOFING ET CACHE POISONING.
 
-==> Explication :
+==> Explication :  Le DoH établit un tunnel sécurisé entre le client et le résolveur. Il garantit une meilleure confidentialité que le DNSSEC ainsi que la réception d'informations venant d'adresses IP précises par un client. Sa principale différence avec le DoT est que le DoH s'appuie sur le protocole HTTPS et fonctionne sur le port 443.
 
-4. DNS Crypt 
+4. DNSCrypt 
 
 ==> Risques contrés : ID SPOOFING ET CACHE POISONING.
 
-==> Explication : 
+==> Explication : Le DNSCrypt est une méthode d'authentification des communications entre un résolveur et un client. Il chiffre entièrement la communication DNS ainsi que la question et la réponse DNS. De plus, il peut fonctionner sur le même port, et ce de manière simultanée, que le DoH.  
 
 5. Mécanismes de détection et de blocage des tunnels DNS non autorisés.
 
