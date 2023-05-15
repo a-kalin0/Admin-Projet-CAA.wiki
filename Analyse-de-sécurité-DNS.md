@@ -152,9 +152,12 @@ Pour les deux protocoles : on pourrait partir sur la documentation de ce [site](
 ## Documentation des risques résiduels
 
    - Concernant la VM Azure : [Documentation](https://learn.microsoft.com/fr-fr/azure/virtual-machines/)
+   - Concernant le Firewall Azure : [Documentation](https://learn.microsoft.com/fr-fr/azure/web-application-firewall/)
    - Concernant les contres-mesures : Les repositories GitHub disposent d'une documentation suffisante dans le cadre du projet. Cela reste cependant à faire valider par la prof.
 
 ## Maintenance 
+
+- Concernant le troubleshooting et la maintenance, il sera primordial de regarder les logs et les journaux... Dans un premier temps ceux de Docker Desktop et dans un second temps ceux de la VM Azure.
 
 ## Bibliographie 
 
@@ -201,3 +204,8 @@ mitiger les attaques DDoS
 20. GEEKFLARE, "[Top 12 des protections DDoS basées sur le cloud pour les sites Web de petites et petites entreprises](https://geekflare.com/fr/ddos-protection-service/)", 15 Décembre 2022 et consultée le 9 Mai 2023
 
 21. MALWAREBYTES "[Antivirus](https://fr.malwarebytes.com/antivirus/)", N.A. et consultée le 9 Mai 2023
+
+22. MALEKALCOM, "[DNSSEC, DNS Over TLS ou HTTPS (DoT et DoH) et DNSCrypt : les différences](https://www.malekal.com/dnssec-dns-over-tls-ou-https-dot-et-doh-et-dnscrypt-les-differences/#Securiser_le_protocole_DNS)", 1 Septembre 2020 et consultée le 15 Mai 2023
+
+
+
