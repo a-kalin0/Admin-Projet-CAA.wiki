@@ -86,37 +86,51 @@ Nous allons nous concentrer sur les menaces spécifiques vues en cours :
 
 2. DNS over TLS (DoT)
 
-==> Risques contrés  : 
+==> Risques contrés  : ID SPOOFING ET CACHE POISONING.
 
 ==> Explication : 
 
 3. DNS over HTTPS (DoH) 
 
-==> Risques contrés : 
+==> Risques contrés : ID SPOOFING ET CACHE POISONING.
 
 ==> Explication :
 
 4. DNS Crypt 
 
-==> Risques contrés : 
+==> Risques contrés : ID SPOOFING ET CACHE POISONING.
 
 ==> Explication : 
 
 5. Mécanismes de détection et de blocage des tunnels DNS non autorisés.
 
-==> Risques contrés : 
+==> Risques contrés : TUNNELING DNS.
 
 ==> Explication : 
 
-6. Utilisation de pare-feu, de filtres de trafic et de services de CDN
+6. Utilisation de pare-feu, de filtres de trafic et de services de CDN.
 
-==> Risques contrés : 
+==> Risques contrés : DÉNI DE SERVICE (DDoS)
 
 ==> Explication : 
 
 ## Mise en place des contre mesures
 
+1. DNSSEC 
 
+2. DNS over TLS (DoT) 
+
+==> [Lien GitHub](https://github.com/qdm12/dns)
+
+3. DNS over HTTPS (DoH)
+
+==> [Lien GitHub](https://github.com/hamannju/docker-dns-server)
+
+4. DNS Crypt 
+
+5. Mécanismes de détection et de blocage des tunnels DNS non autorisés
+
+6. Utilisation de pare-feu, de filtres de trafic et de services de CDN
 
 
 ## Documentation des risques résiduels
