@@ -67,8 +67,8 @@ Nous allons nous concentrer sur les menaces spécifiques vues en cours :
 
 | Menace | Probabilité | Impact | Estimation du risque | Contre-mesure |
 |--------|-------------|--------|----------------------|---------------|
-| ID SPOOFING | Moyenne | Moyen : compromet la sécurité des utilisateurs de l'entreprise | Moyen | |
-| CACHE POISONING | Moyenne | Élevé : sature le cache du serveur et compromet la sécurité des utilisateurs de l'entreprise | Élevé | Mettre en place des contrôles de sécurité pour surveiller et prévenir les attaques de cache poisoning.|                                                   
+| ID SPOOFING | Moyenne | Moyen : compromet la sécurité des utilisateurs de l'entreprise | Moyen | Implémenter le DNSSEC |
+| CACHE POISONING | Moyenne | Élevé : sature le cache du serveur et compromet la sécurité des utilisateurs de l'entreprise | Élevé | Implémenter le DNSSEC.|                                                   
 | DÉNI DE SERVICE (DDOS) | Faible | Élevé : rend nos services potentiellement indisponibles  | Moyen | Utiliser des solutions de mitigation des attaques DDoS, telles que des pare-feu, des filtres de trafic et des services de CDN. |
 | TUNNELING DNS | Moyenne | Fort : Preuve de faille dans la sécurité du système | Fort | Mettre en place des mécanismes de détection et de blocage des tunnels DNS non autorisés. |
 
@@ -76,9 +76,47 @@ Nous allons nous concentrer sur les menaces spécifiques vues en cours :
 
 ## Contres mesures pour les risques identifiés
 
-1. 
+0. De manière globale, il est important de mettre à jour les différents composants du système pour garantir au mieux la sécurité de base.
+
+1. Le DNSSEC 
+
+==> Risques contrés : ID SPOOFING ET CACHE POISONING.
+
+==> Explications : 
+
+2. DNS over TLS (DoT)
+
+==> Risques contrés  : 
+
+==> Explication : 
+
+3. DNS over HTTPS (DoH) 
+
+==> Risques contrés : 
+
+==> Explication :
+
+4. DNS Crypt 
+
+==> Risques contrés : 
+
+==> Explication : 
+
+5. Mécanismes de détection et de blocage des tunnels DNS non autorisés.
+
+==> Risques contrés : 
+
+==> Explication : 
+
+6. Utilisation de pare-feu, de filtres de trafic et de services de CDN
+
+==> Risques contrés : 
+
+==> Explication : 
 
 ## Mise en place des contre mesures
+
+
 
 
 ## Documentation des risques résiduels
