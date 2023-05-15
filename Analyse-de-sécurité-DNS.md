@@ -41,6 +41,9 @@ On pourrait classer les menaces selon plusieurs critères :
    - Malwares : Virus, vers, cheveaux de Troie, ransomwares, spywares... Tout type de logiciel malveillant 
    - Piratage DNS : Technique impliquant des modifications non autorisées d'un résolveur hébergeant un domaine.
    - Shadowing DNS : Technique impliquant des modifications non autorisées au niveau des fichiers de zone d'un domaine.
+   - Utilisation du SOA public comme résolveur
+   - Fuite de fichiers de zones 
+   - Etc.
 
 ## Identification des risques associés à chaque menace [1][2][3][4][5][6]
 
@@ -112,7 +115,7 @@ Nous allons nous concentrer sur les menaces spécifiques vues en cours :
 
    - Risques contrés : DÉNI DE SERVICE (DDoS)
 
-   - Explication : Grâce aux mécanismes de détection d'attaques, aux filtres de trafic et aux pare-feu, la sécurité et la surveillance de votre réseau seront considérablement renforcées, garantissant ainsi qu'aucun individu malveillant ne puisse accéder à vos systèmes. Ces dispositifs permettent une détection précoce des menaces potentielles, bloquent les flux de trafic malveillants et établissent une barrière de protection robuste autour de votre infrastructure réseau. 
+   - Explication : Grâce aux mécanismes de détection d'attaques, aux filtres de trafic et aux pare-feu, la sécurité et la surveillance de votre réseau seront considérablement renforcées, garantissant ainsi qu'aucun individu malveillant ne puisse accéder à vos systèmes. Ces dispositifs permettent une détection précoce des menaces potentielles, bloquent les flux de trafic malveillants et établissent une barrière de protection robuste autour de votre infrastructure réseau. Ainsi, on pourra éviter que notre SOA public soit utilisé comme résolveur par des personnes mal intentionnées.
 
 ## Mise en place des contre mesures
 
