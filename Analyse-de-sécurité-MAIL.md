@@ -79,7 +79,23 @@ De plus, MailScanner utilise Spamassassin pour contrer le SPAM de boite mail. En
 
 DKIM est utilisé par SpamAssassin pour établir une connexion d'authentification entre le nom de domaine de l'expéditeur et le message lui-même. Cela se fait en vérifiant une signature cryptographique présente dans l'en-tête du message. La signature permet de vérifier l'intégrité du message et d'authentifier le domaine de l'expéditeur.
 
-SpamAssassin peut également utiliser SPF pour l'authentification des e-mails. SPF empêche les personnes non authentifiées d'envoyer des e-mails en utilisant un nom de domaine spécifique. Il utilise un enregistrement de ressource SPF qui répertorie les adresses IP autorisées à envoyer des e-mails pour le domaine spécifié. 
+SpamAssassin peut également utiliser SPF pour l'authentification des e-mails. SPF empêche les personnes non authentifiées d'envoyer des e-mails en utilisant un nom de domaine spécifique. Il utilise un enregistrement de ressource SPF qui répertorie les adresses IP autorisées à envoyer des e-mails pour le domaine spécifié.
+
+## Validation des contre-mesures : 
+
+**Configuration TLS** : 
+* Vérifiea que le répertoire /opt/pmx6/postfix/etc/certs a été créé.
+* Assurez que les certificats CA, la clé de certificat et le certificat ROOT de votre CA ont été correctement générés et placés dans le répertoire /opt/pmx6/postfix/etc/certs.
+* Ouvrez le fichier main.cf de Postfix situé dans /opt/pmx6/postfix/etc/ et vérifiez que les lignes (voir plus haut) ont bien été ajoutées
+* Si c'est pas le cas, redémarrez le service Postfix pour appliquer les changements.
+
+**MailScanner** : 
+* Envoyez un e-mail à partir d'une adresse externe vers notre serveur de messagerie sécurisé.
+* Vérifiez si l'e-mail est correctement reçu et filtré par MailScanner.
+* Consultez les journaux de MailScanner pour vérifier s'il a détecté et neutralisé les menaces potentielles.
+* Vérifiez si le SPAM est correctement marqué ou filtré par SpamAssassin.
+* Vérifiez si les signatures DKIM sont présentes dans les en-têtes des messages sortants.
+* Vérifiez si les enregistrements SPF sont correctement configurés pour votre domaine à l'aide d'un outil de validation SPF en ligne.
 
 # Documentation des risques résiduels
 
