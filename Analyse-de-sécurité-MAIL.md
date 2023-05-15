@@ -4,6 +4,11 @@
 
 * La Communication : Les e-mails sont très souvent utilisés pour la communication interne et externe de l'entreprise. Il est important de garantir l'intégrité et la confidentialité des communications pour prévenir toute altération ou interception non autorisée. Cela peut être réalisé en utilisant des protocoles de chiffrement tels que TLS (Transport Layer Security) pour sécuriser les transferts de données.
 
+
+* La Disponibilité : Il est essentiel de garantir la disponibilité des services de messagerie électronique de l'entreprise. Si l'entreprise perd l'accès à ses e-mails, cela peut entraîner une perte de revenu significative et nuire à sa réputation. Comme dit précédemment les e-mails sont souvent le moyen de communication privilégié avec les clients, les partenaires commerciaux et les employés, et toute interruption prolongée de ce service peut causer des perturbations majeures dans les opérations quotidiennes de l'entreprise.
+
+* La Protection contre l'utilisation abusive : Un autre aspect critique de la protection des biens de l'entreprise est de s'assurer que ses machines ne sont pas exploitées à des fins malveillantes, telles que l'envoi de spam. Lorsqu'un pirate informatique compromet les systèmes de l'entreprise et les utilise pour envoyer du spam, cela peut entraîner des conséquences graves. Cela peut endommager la réputation de l'entreprise en la faisant apparaître comme un émetteur de spam.
+
 # Identification des risques
 
 * **Le DDOS** (attaque par déni de service distribué) : cela consiste à envoyer simultanément un grand nombre de demandes à un serveur, dans le but de le surcharger et de le rendre inaccessible aux utilisateur. Pour se protéger contres ces attaques, il est recommandé d'utiliser des pare-feux ou bien des filtres de trafic.
