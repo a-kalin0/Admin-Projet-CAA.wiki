@@ -2,7 +2,6 @@
 - Les serveurs DNS : résolveur et soa
 - L'authenticité des employés qui accèdent au serveur DNS
 - Les noms de domaine DNS
-- Les registres et registars 
 - Les fichiers de zone des domaines DNS
 - Les logs des différents services
 - La réputation de l'entreprise Woodytoys 
@@ -45,16 +44,8 @@ On pourrait classer les menaces selon plusieurs critères :
 
 ## Identification des risques associés à chaque menace [1][2][3][4][5][6]
 
-- Mauvaise gestion des noms de domaine : 
-   - Vols de noms de domaine
-   - Redirections malveillantes vers des sites pas nets
-   - Diminution de confiance de la part des clients
-   - Perte de notoriété de l'entreprise
-- Mauvaise gestion des certificats numériques : 
-   - Attaques de phishing 
-   - Interceptions de communications sensibles
-   - Compromissions de la confidentialité des données
-   - Usurpation d'identité
+Nous allons nous concentrer sur les menaces spécifiques vues en cours : 
+
 - ID Spoofing : 
    - Usurpation d'identité
    - Vol de données sensibles (mots de passe, données bancaires, ...)
@@ -71,146 +62,24 @@ On pourrait classer les menaces selon plusieurs critères :
    - Diversion pour d'autres attaques malveillantes
 - Tunneling DNS : 
    - Contournement de Firewall ou autres mécanismes de sécurité
-- Attaques zero-day : 
-   - Compromission du système
-   - Accès non autorisé à des informations sensibles
-   - Propagation de logiciels malveillants
-- Malwares : 
-   - Pertes de données 
-   - Vol d'informations sensibles et/ou personnelles
-   - Espionnage 
-   - Contrôle distant de système compromis 
-   - Perturbation d'un réseau
-- Piratage DNS : 
-   - Redirection de trafic vers des sites web malveillants
-   - Falsification de données DNS
-   - Suppression de la résolution DNS pour des domaines ciblés
-- Shadowing DNS : 
-   - Falsification des record DNS
-   - Redirection du trafic vers des serveurs malveillants
-   - Attaques de phishing interceptions de données
-   - Manipulations de communications
 
 ## Classification des menaces en fonction des risques [2][3][4][5][6]
 
 | Menace | Probabilité | Impact | Estimation du risque | Contre-mesure |
 |--------|-------------|--------|----------------------|---------------|
-| ID SPOOFING | Moyenne | Moyen | Modéré | Utiliser l'authentification à plusieurs facteurs (MFA) et des mécanismes de validation d'identité solides.|
-| CACHE POISONING | Faible | Élevé | Modéré | Mettre en place des contrôles de sécurité pour surveiller et prévenir les attaques de cache poisoning.|
-| MAUVAISE GESTION DES NOMS DE DOMAINES | Faible | Moyen | Bas | Suivre les bonnes pratiques de gestion des noms de domaine et effectuer des audits réguliers. |
-| MAUVAISE GESTION DES CERTIFICATS NUMÉRIQUES | Faible | Moyen | Bas | Mettre en place un processus de gestion des certificats et des mécanismes de surveillance pour éviter les certificats non valides ou expirés. |
-| PIRATAGE DNS | Moyenne | Élevé | Élevé | Utiliser le protocole DNSSEC pour garantir l'authenticité et l'intégrité des records DNS.                                                                  |
-| SHADOWING DNS | Faible | Moyen | Bas | Effectuer des analyses régulières pour détecter les activités suspectes et mettre en place des mécanismes de détection des attaques de shadowing DNS. |
-| DÉNI DE SERVICE (DDOS) | Élevée | Élevé  | Très élevé | Utiliser des solutions de mitigation des attaques DDoS, telles que des pare-feu, des filtres de trafic et des services de CDN. |
-| ATTAQUES ZERO-DAY | Faible | Élevé  | Modéré | Mettre à jour régulièrement les logiciels et les systèmes d'exploitation pour appliquer les correctifs de sécurité et utiliser des solutions de détection d'intrusion. |
-| MALWARES | Moyenne | Élevé | Élevé | Utiliser des logiciels antivirus et anti-malwares à jour, ainsi que des politiques de sécurité strictes pour limiter l'exposition aux malwares.|
-| TUNNELING DNS | Faible | Moyen | Bas | Mettre en place des mécanismes de détection et de blocage des tunnels DNS non autorisés. |
+| ID SPOOFING | Moyenne | Moyen : compromet la sécurité des utilisateurs de l'entreprise | Moyen | |
+| CACHE POISONING | Moyenne | Élevé : sature le cache du serveur et compromet la sécurité des utilisateurs de l'entreprise | Élevé | Mettre en place des contrôles de sécurité pour surveiller et prévenir les attaques de cache poisoning.|                                                   
+| DÉNI DE SERVICE (DDOS) | Faible | Élevé : rend nos services potentiellement indisponibles  | Moyen | Utiliser des solutions de mitigation des attaques DDoS, telles que des pare-feu, des filtres de trafic et des services de CDN. |
+| TUNNELING DNS | Moyenne | Fort : Preuve de faille dans la sécurité du système | Fort | Mettre en place des mécanismes de détection et de blocage des tunnels DNS non autorisés. |
 
 ==> Remarques : L'évaluation des probabilités, impact et du risques des menaces se base sur un point de vue subjectif et sur une brève analyse des sources de la Bibliographie. Elles peuvent être incorrectes.
 
 ## Contres mesures pour les risques identifiés
 
-1. Authentification à plusieurs facteurs (MFA) [13]
-
-   - Risques contrés : ID SPOOFING 
-
-   - Explication : L’authentification à multiples facteurs (MFA) est une méthode de sécurité qui se base sur la gestion des identités et qui impose plusieurs formes d’identification pour avoir accès aux ressources et données. Elle permet aux entreprises de surveiller et protéger leurs informations et réseaux les plus vulnérables. Elle présente de nombreux avantages au niveau tels que la simplicité d'utilisation, la sécurité renforcée ou la diversité des méthodes d'authentification (SMS, Appel, ...).
-
-2. Mise en place de contrôles de sécurité pour surveiller et prévenir les attaques de cache poisoning [3][14]
-
-   - Risques contrés : CACHE POISONING
-
-   - Explication : Il existe deux types de surveillances possibles pour prévenir les attaques de cache poisoning. La première dite passive qui consiste à surveiller le traffic ARP afin de détecter toute incohérence possible. La seconde, active consiste à envoyer nous-mêmes des paquets falsifiés afin de détecter nos propres failles réseau et ainsi les corriger. On pourrait aussi utiliser le chiffrement pour crypter nos données er ainsi empêcher une quelconque fuite en cas d'intrusion.
-
-3. Suivi des bonnes pratiques de gestion des noms de domaine et audits réguliers [3][15]
-
-   - Risques contrés : MAUVAISE GESTION DES NOMS DE DOMAINES
-
-   - Explication : Les bonnes pratiques de gestion de nom de domaine garantiront une intégrité et une disponibilité des services réseaux. Ne pas suivre ces pratiques peut être très dangereux pour votre entreprise.
-
-4. Mise en place de processus de gestion des certificats et de mécanismes de surveillance pour éviter les certificats non valides ou expirés [3][16]
-
-   - Risques contrés : MAUVAISE GESTION DES CERTIFICATS NUMÉRIQUES
-
-   - Explication : Une bonne gestion de vos certificats numériques garantit que votre réseau et vos sites web sont sécurisées et respectent les pratiques en matière de sécurité. Il est donc important de mettre en place des mécanismes détectant les possibles expirations de certificats. 
-
-5. Utilisation du DNSSEC pour garantir l'authenticité et l'intégrité des records DNS [1][3][9][17]
-
-   - Risques contrés : PIRATAGE DNS
-
-   - Explication : Le Domain Name System Security Extensions est un protocole de communication standardisé permettant de résoudre des problèmes de sécurité liés au DNS. Se basant sur la cryptographie asymétrique, il permet de garantir une authenticité des données.
-
-6. Analyses régulières pour détecter les activités suspectes et mise en place des mécanismes de détection des attaques de shadowing DNS [18]
-
-   - Risques contrés : SHADOWING DNS
-
-   - Explication : Les analyses régulières permettent une meilleure surveillance du réseau. Les mécanismes de détection d'attaques augmenteront de manière significative la sécurité et la surveillance du réseau.
-
-7. Utilisation de solutions de mitigation des attaques DDoS, telles que des pare-feu, des filtres de trafic et des services de CDN [1][19][20]
-
-   - Risques contrés : DÉNI DE SERVICE (DDOS)
-
-   - Explication : Les bonnes pratiques de limitations d'attaques DDoS peuvent permettre de minimiser le nombre d'attaques et leurs impacts sur nos différents services. Il existe aussi des logiciels permettant de contrer les attaques DDoS, les caractéristiques d'un de ces bons logiciels reposent sur : la détection, la dérivation, le filtrage et l'analyse.
-
-8. Mise à jour régulière des logiciels et des systèmes d'exploitation pour appliquer les correctifs de sécurité et utilisation des solutions de détection d'intrusion []
-
-   - Risques contrés : ATTAQUES ZERO-DAY
-
-   - Explication : Mettre à jour dès que possible les logiciels et systèmes d'exploitations permet un patch d'éventuels bugs ou failles de sécurité exploitables. Les solutions de détection d'intrusion quant à elles permettent de prévenir d'éventuels attaques qui pourraient passer inaperçues.
-
-9. Utilisation de logiciels antivirus et anti-malwares à jour, ainsi que des politiques de sécurité strictes pour limiter l'exposition aux malwares [3][21]
-
-   - Risques contrés : MALWARES
-
-   - Explication : L'utilisation d'un logiciel pouvant contrer les virus et les malwares peut s'avérer très importante de nos jours.
-
-10. Mise en place de mécanismes de détection et de blocage des tunnels DNS non autorisés [2][3][4][5][6]
-
-    - Risques contrés : TUNNELING DNS
-
-    - Explication : Comme dit précedemment, les mécanismes de détection contribuent grandement à la sécurité de votre réseau.
+1. 
 
 ## Mise en place des contre mesures
 
-1. Authentification à plusieurs facteurs (MFA) 
-
-==>
-
-2. Mise en place de contrôles de sécurité pour surveiller et prévenir les attaques de cache poisoning
-
-==>
-
-3. Suivi des bonnes pratiques de gestion des noms de domaine et audits réguliers
-
-==>
-
-4. Mise en place de processus de gestion des certificats et de mécanismes de surveillance pour éviter les certificats non valides ou expirés
- 
-==>
-
-5. Utilisation du DNSSEC pour garantir l'authenticité et l'intégrité des records DNS
-
-==> 
-
-6. Analyses régulières pour détecter les activités suspectes et mise en place des mécanismes de détection des attaques de shadowing DNS
-
-==>
-
-7. Utilisation de solutions de mitigation des attaques DDoS, telles que des pare-feu, des filtres de trafic et des services de CDN
-
-==>
-
-8. Mise à jour régulière des logiciels et des systèmes d'exploitation pour appliquer les correctifs de sécurité et utilisation des solutions de détection d'intrusion
-
-==> 
-
-9. Utilisation de logiciels antivirus et anti-malwares à jour, ainsi que des politiques de sécurité strictes pour limiter l'exposition aux malwares
-
-==> 
-
-10. Mise en place de mécanismes de détection et de blocage des tunnels DNS non autorisés
- 
-==>
 
 ## Documentation des risques résiduels
 
