@@ -83,8 +83,6 @@ SpamAssassin peut également utiliser SPF pour l'authentification des e-mails. S
 
 # Documentation des risques résiduels
 
-* **Vulnérabilités logicielles** : Les serveurs de messagerie peuvent être exposés à des vulnérabilités logicielles. Même avec des correctifs réguliers, il existe toujours une possibilité que de nouvelles vulnérabilités soient découvertes ou que des correctifs ne soient pas appliqués immédiatement, ce qui peut potentiellement être exploité par des attaquants.
-
 * **Attaques de force brute** : Les attaques de force brute consistent à tenter de deviner ou de craquer des mots de passe en essayant différentes combinaisons. Même avec des politiques de mot de passe solides et des mécanismes de protection, il existe une possibilité que les attaquants puissent réussir à compromettre les comptes utilisateurs.
 
 * **Fuites d'informations sensibles** : Les services de messagerie électronique peuvent contenir des informations sensibles (informations personnelles, données financière). Il existe un risque résiduel de fuite de ces informations sensibles en raison d'une mauvaise configuration des paramètres de confidentialité, d'une mauvaise manipulation des pièces jointes ou des erreurs humaines.
