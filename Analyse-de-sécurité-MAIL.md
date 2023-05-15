@@ -11,7 +11,7 @@
 
 # Identification des risques
 
-* **Le DDOS** (attaque par déni de service distribué) : cela consiste à envoyer simultanément un grand nombre de demandes à un serveur, dans le but de le surcharger et de le rendre inaccessible aux utilisateur. Pour se protéger contres ces attaques, il est recommandé d'utiliser des pare-feux ou bien des filtres de trafic.
+* **Attaques par déni de service (DoS)** : Les attaques par déni de service visent à rendre un service indisponible en surchargeant les ressources du système cible. Bien que de telles attaques puissent provenir de l'intérieur de l'infrastructure de l'entreprise, elles sont souvent lancées depuis l'Internet et ciblent spécifiquement l'agent MTA (Mail Transfer Agent) accessible publiquement.
 
 * **Le Phishing** : Le phishing est une technique utilisée par les cybercriminels pour voler des informations personnelles et financières, telles que des mots de passe, des numéros de carte de crédit ou des informations d'identification, en se faisant passer pour une entreprise, une organisation ou une personne de votre entourage.
 
@@ -24,16 +24,16 @@
 
 | Menace | Probabilité | Impact | Estimation du risque | Contre-mesure |
 | ------------- | ------------- | ------------- | ------------- |------------- |
-| Attaque de l'homme du milieu | Moyen | Fort | Moyen | mettre en place le cryptage TLS (Transport Layer Security) | 
-| DDoS | Moyen  | Fort  | Elevé | Reverse Proxy | 
-| Phishing | Moyen  | Fort | Elevé  | l'utilisation des mécanismes SPF, DKIM et DMARC | 
-| Spam | Faible  | Faible  | Faible  | filtre anti-spam | 
+| Attaque de l'homme du milieu | Moyen | Fort | Moyen | Mettre en place le cryptage TLS (Transport Layer Security) | 
+| DoS | Moyen  | Fort  | Elevé | Un pare-feu robuste | 
+| Phishing | Moyen  | Fort | Elevé  | L'utilisation des mécanismes SPF, DKIM et DMARC | 
+| Spam | Faible  | Faible  | Faible  | Filtre anti-spam | 
 
 # Contre-mesures contrant les risques identifiés
 
 * **Attaque de l'homme du milieu** : Afin de sécuriser le service contre l'attaque de l'homme du milieu , il faudrait mettre en place le cryptage TLS(Transport Layer Security) afin de rendre les communications impossible à écouter.
 
-* **DDoS** : l'utilisation d'un proxy inverse empêche les attaquants de directement cibler le serveur Web. Ils attaqueront directement le proxy qui est configuré pour gérer les attaques DDOS.
+* **DoS** : Avoir un pare-feu bien configuré peut aider à filtrer le trafic entrant et sortant, identifiant et bloquant les paquets malveillants associés à une attaque DoS. Il peut également fournir des fonctionnalités de limitation de bande passante pour limiter l'impact d'une attaque.
 
 * **Phishing** : Utiliser des mécanismes d'authentification tels que DMARC, SPF et DKIM pour renforcer la sécurité des e-mails. Vérifier aussi l'authenticité des courriels en vérifiant les en-têtes, les adresses d'expéditeur et les liens avant de fournir des informations.
 
