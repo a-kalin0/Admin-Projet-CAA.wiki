@@ -106,13 +106,13 @@ Nous allons nous concentrer sur les menaces spécifiques vues en cours :
 
 ==> Risques contrés : TUNNELING DNS.
 
-==> Explication : 
+==> Explication : Mettre en place des mécanismes d'analyses de charge utile et de charge rapide peut permettre de repérer des attaques par tunneling DNS.
 
 6. Utilisation de pare-feu, de filtres de trafic et de services de CDN.
 
 ==> Risques contrés : DÉNI DE SERVICE (DDoS)
 
-==> Explication : 
+==> Explication : L'utilisation d'un logiciel pouvant contrer les virus et les malwares peut s'avérer très importante de nos jours.
 
 ## Mise en place des contre mesures
 
