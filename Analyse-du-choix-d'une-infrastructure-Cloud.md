@@ -55,21 +55,30 @@ Pour la traduction en schéma réseau : [Cliquez ici](https://github.com/a-kalin
 - Les serveurs privés virtuels (VPS) : 
 
    - OVH 
+     
+     ==> OVH tatata     
 
    - IONOS
 
+   ==> IONOS tatata 
+
    - HOSTINGER
+
+   ==> Hostinger tatata 
 
 - Les autres solutions : 
 
    - Microsoft Azure
 
+   ==> Azure tatata
 
    - Amazon AWS
 
+   ==> Amazon tatata
 
    - Digital Ocean
 
+   ==> Digital Ocean tatata
 
 
 ### Classification des solutions identifiées en regard des critères, sur base d'éléments factuels référencés
