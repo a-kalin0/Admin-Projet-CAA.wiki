@@ -47,31 +47,35 @@ Pour la traduction en schéma réseau : [Cliquez ici](https://github.com/a-kalin
 
 - De plus, il nous faut une documentation complète et facile d'accès pour cette solution. En effet, on n'a pas envie de perdre énormément de temps à essayer de solutionner un problème lors de la mise en hébergement des nos services. Cela impacterait non seulement le groupe d'étudiants mais aussi l'entreprise Woodytoys. 
 
+- Enfin, si possible, j'aimerai héberger mes services sur une infrastructure qui tient ses engagements vis-à-vis du développement durable. C'est un point qui est très important pour moi et je suis conscient que le monde n'est pas parfait et qu'il n'existe pas d'infrastructures non polluante actuellement... Mais au moins avoir un hébergement sur une infrastructure un minimum responsable.
+
 
 ### Identification des solutions possibles 
    
 - Les serveurs privés virtuels (VPS) : 
 
+   - OVH 
+
+   - IONOS
+
+   - HOSTINGER
+
 - Les autres solutions : 
 
-** Microsoft Azure**
+   - Microsoft Azure
 
 
-** Amazon AWS**
+   - Amazon AWS
 
 
-**3. Digital Ocean** 
-
-**4. Planet Hoster**
-
-
-**5. Hostinger**
+   - Digital Ocean
 
 
 
 ### Classification des solutions identifiées en regard des critères, sur base d'éléments factuels référencés
 
-
+Services|Type de Service|Documentation|Prix|Services hébergeables|Respect du développement durable
+--------|---------------|-------------|----|---------------------|--------------------------------
  
 ### Présentation du choix et justification de la solution sélectionnée  
 
@@ -79,7 +83,11 @@ Pour la traduction en schéma réseau : [Cliquez ici](https://github.com/a-kalin
 
 ## Synthèse de la solution finale et de son architecture : Description de l'ensemble et identification des éléments importants de l'infrastructure.
 
+- Architecture :     . Lien : []()
 
+- Solution finale : . Lien : []()
+
+- Éléments importants de l'infrastructure : 
 
 ## Bibliographie 
 
