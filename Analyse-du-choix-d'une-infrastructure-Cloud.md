@@ -36,7 +36,7 @@
     
 ### Traduction du choix d'architecture en schéma réseau  
      
-[Cliquez ici](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Schémas-réseaux-du-projet#schéma-infrastructure-cloud-et-conteneurisation)
+Pour la traduction en schéma réseau : [Cliquez ici](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Schémas-réseaux-du-projet#schéma-infrastructure-cloud-et-conteneurisation)
 
 ## Choix des solutions d'hébergement
 ### Détermination des critères de choix en regard des besoins [1][2][3][4]
@@ -48,14 +48,16 @@
 - De plus, il nous faut une documentation complète et facile d'accès pour cette solution. En effet, on n'a pas envie de perdre énormément de temps à essayer de solutionner un problème lors de la mise en hébergement des nos services. Cela impacterait non seulement le groupe d'étudiants mais aussi l'entreprise Woodytoys. 
 
 
-### Identification des solutions possibles [5][6][7][12][13][16][17][18][19][20]
+### Identification des solutions possibles 
    
-**1. Microsoft Azure**
+- Les serveurs privés virtuels (VPS) : 
+
+- Les autres solutions : 
+
+** Microsoft Azure**
 
 
-
-
-**2. Amazon AWS**
+** Amazon AWS**
 
 
 **3. Digital Ocean** 
@@ -69,11 +71,7 @@
 
 ### Classification des solutions identifiées en regard des critères, sur base d'éléments factuels référencés
 
-1. Microsoft Azure
-2. Planet Hoster
-3. Hostinger
-4. AWS
-5. Digital Ocean
+
  
 ### Présentation du choix et justification de la solution sélectionnée  
 
