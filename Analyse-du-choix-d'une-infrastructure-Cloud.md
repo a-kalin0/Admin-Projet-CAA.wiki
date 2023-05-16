@@ -18,23 +18,26 @@
 4. Division de l'infrastructure en deux parties : public et privé. Cela peut se faire via l'utilisation d'un cloud hybride, qui se trouve entre le cloud privé et le cloud public.
 
 
-## Identification des choix architecturaux à poser : [1][2][3][4][8][9][10][11][14]
+## Identification des choix architecturaux à poser : 
+
+- Il existe 4 types d'architectures cloud possibles : IaaS, PaaS, CaaS et SaaS.
+
 ### Discussion des alternatives possibles  
 
-**1. VPS**
+- IaaS - Infrastrucuture as a Service : 
 
+- PaaS - Platform as a Service : 
 
-**2. CaaS**
+- CaaS - Container as a Service : 
 
-
-**Avantages**
-
-
+- SaaS - Software as a Service : 
 
 
 ### Justification du choix posé  
 
-
+- Dans le cadre du projet, deux possibilitées s'offrent à nous : 
+   - 
+   - 
     
 ### Traduction du choix d'architecture en schéma réseau  
      
