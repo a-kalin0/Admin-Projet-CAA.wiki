@@ -20,24 +20,19 @@
 
 ## Identification des choix architecturaux à poser : 
 
-- Il existe 4 types d'architectures cloud possibles : IaaS, PaaS, CaaS et SaaS.
+- Il existe 2 types d'architectures cloud possibles dans le cadre de notre projet : IaaS, CaaS et PaaS.
 
 ### Discussion des alternatives possibles  
 
-- IaaS - Infrastrucuture as a Service : 
+- IaaS - Infrastrucuture as a Service : L'IaaS nous permet d'héberger nos service dans une infrastructure en ligne comme une machine virtuelle. Si nous partons sur cette solution, nous n'aurions qu'à héberger une VM sur l'infrastructure cloud en s'assurant que les services soit opérationnels et compatibles avec celle-ci. On pourrait aussi partir sur un VPS pour héberger nos différents conteneurs.
 
-- PaaS - Platform as a Service : 
+- CaaS - Container as a Service : Le CaaS est une sous catégorie de l'IaaS. Il se place entre lui et le PaaS. Il permet d'héberger des services conteneurisés. Si nous partons sur cette solution, nous n'aurions qu'à héberger nos différents conteneurs sur l'infrastructure cloud en s'assurant qu'ils soient correctement configurés et compatibles avec celle-ci.
 
-- CaaS - Container as a Service : 
-
-- SaaS - Software as a Service : 
-
+- PaaS - Platform as a Service : Le PaaS est une plateforme qu'un fournisseur propose à ses clients via Internet. Elle permet l'hébergement d'applications web. Dans notre cas, c'est surement la solution la moins adaptée pour le projet comparée aux CaaS et IaaS.
 
 ### Justification du choix posé  
 
-- Dans le cadre du projet, deux possibilitées s'offrent à nous : 
-   - 
-   - 
+ 
     
 ### Traduction du choix d'architecture en schéma réseau  
      
