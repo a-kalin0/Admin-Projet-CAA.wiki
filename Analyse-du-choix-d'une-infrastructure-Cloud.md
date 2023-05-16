@@ -72,7 +72,7 @@ Pour la traduction en schéma réseau : [Cliquez ici](https://github.com/a-kalin
 
    ==> Respect de l'environnement durable : Sur le [SITE OFFICIEL](https://www.ionos.fr/environnement) d'IONOS, on retrouve différentes informations concernant le développement durable. On constate que l'entreprise est active dans le respect de ses engagements et que ceux-ci sont vérifiés par des experts. "Notre gestion énergétique est régulièrement contrôlée par des experts et elle est certifiée ISO 50001."
 
-   ==> Avis extérieurs :    
+   ==> Avis extérieurs : [Lien AVIS](https://www.logiciels.pro/logiciel-saas/ionos/)
 
    - HOSTINGER
 
@@ -82,7 +82,7 @@ Pour la traduction en schéma réseau : [Cliquez ici](https://github.com/a-kalin
 
    ==> Respect de l'environnement durable : Contrairement aux deux premières solutions, le [SITE OFFICIEL](https://www.hostinger.fr) d'HOSTINGER ne dispose pas d'informatiosn claires sur d'éventuels engagements pris pour le développement durable.
 
-   ==> Avis extérieurs :    
+   ==> Avis extérieurs : [Lien AVIS](https://www.logiciels.pro/logiciel-saas/hostinger/)   
 
 - Les autres solutions : 
 
