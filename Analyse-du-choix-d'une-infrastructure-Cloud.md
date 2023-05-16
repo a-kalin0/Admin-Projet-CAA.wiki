@@ -43,6 +43,11 @@
 ## Choix des solutions d'hébergement
 ### Détermination des critères de choix en regard des besoins [1][2][3][4]
 
+- Dans le cadre de notre projet, il nous faudrait une solutuion capable d'héberger tous nos services (résolveur, soa, serveur web, mail, DB, etc.) de manière à garantir leur mise en place facilement et efficacement. Cette solution ne doit pas être trop compliquée à mettre en place sinon cela pourrait nous prendre beaucoup de temps et ce n'est pas le but du projet.
+
+- Ensuite, nous devons faire attention au prix de la solution. Une solution gratuite serait le mieux mais si il faut vraiment payer, ce serait bien de ne pas dépasser une certaine somme décidée par les membres du groupe d'étudiants. En revanche, pour une entreprise, le coût peut être plus conséquent si la qualité de la solution est au rendez-vous. 
+
+- De plus, il nous faut une documentation complète et facile d'accès pour cette solution. En effet, on n'a pas envie de perdre énormément de temps à essayer de solutionner un problème lors de la mise en hébergement des nos services. Cela impacterait non seulement le groupe d'étudiants mais aussi l'entreprise Woodytoys. 
 
 
 ### Identification des solutions possibles [5][6][7][12][13][16][17][18][19][20]
