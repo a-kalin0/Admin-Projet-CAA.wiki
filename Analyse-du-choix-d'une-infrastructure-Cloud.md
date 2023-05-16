@@ -62,7 +62,7 @@ Pour la traduction en schéma réseau : [Cliquez ici](https://github.com/a-kalin
 
    ==> Respect de l'environnement durable : Sur le [SITE OFFICIEL](https://corporate.ovhcloud.com/fr/sustainability/) d'OVH, on peut avoir un aperçu des différents engagements pris par la société pour le développement durable. "Dès notre création, nous nous sommes engagé·es en faveur du développement durable. Cela passe par la réduction des déchets de composants, l’optimisation de la consommation énergétique des datacenters, ainsi que l’innovation en faveur de systèmes de refroidissement plus efficaces." [21]
 
-   ==> Avis extérieurs :    
+   ==> Avis extérieurs : [Lien AVIS](https://www.logiciels.pro/logiciel-saas/ovh/)
 
    - IONOS
 
