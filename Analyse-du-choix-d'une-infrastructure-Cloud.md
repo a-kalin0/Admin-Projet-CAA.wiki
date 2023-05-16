@@ -121,10 +121,13 @@ Pour la traduction en schéma réseau : [Cliquez ici](https://github.com/a-kalin
 
 Services|Type de Service|Documentation|Prix|Services hébergeables|Respect du développement durable
 --------|---------------|-------------|----|---------------------|--------------------------------
- OVH |||||
-OVH |||||
-OVH |||||
-OVH |||||
+ OVH ||||Oui|
+ IONOS ||||Oui|
+ HOSTINGER ||||Non|
+ AZURE ||||Oui|
+ AWS ||||Oui|
+ DIGITAL OCEAN ||||Non|
+
 ### Présentation du choix et justification de la solution sélectionnée  
 
    
