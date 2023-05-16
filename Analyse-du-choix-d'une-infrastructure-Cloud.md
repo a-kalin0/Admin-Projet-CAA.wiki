@@ -128,9 +128,9 @@ Services|Type de Service|Documentation|Prix|Services hébergeables|Respect du d�
 
 ## Synthèse de la solution finale et de son architecture : Description de l'ensemble et identification des éléments importants de l'infrastructure.
 
-- Architecture :     . Lien : []()
+- Architecture :     . [Lien](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Analyse-du-choix-d'une-infrastructure-Cloud#justification-du-choix-posé)
 
-- Solution finale : . Lien : []()
+- Solution finale : . [Lien](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Analyse-du-choix-d%27une-infrastructure-Cloud/_edit#présentation-du-choix-et-justification-de-la-solution-sélectionnée)
 
 - Éléments importants de l'infrastructure : 
 
