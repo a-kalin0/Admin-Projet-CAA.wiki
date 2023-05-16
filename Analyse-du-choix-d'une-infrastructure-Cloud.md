@@ -94,7 +94,7 @@ Pour la traduction en schéma réseau : [Cliquez ici](https://github.com/a-kalin
 
    ==> Respect de l'environnement durable : Sur le [SITE OFFICIEL](https://learn.microsoft.com/fr-fr/azure/cloud-adoption-framework/strategy/business-outcomes/sustainability) de MICROSOFT, nous pouvons avoir un aperçu des différents engagements pris par l'entreprise vis-à-vis du développement durable.
 
-   ==> Avis extérieurs :    
+   ==> Avis extérieurs :  [Lien AVIS](https://www.logiciels.pro/logiciel-saas/microsoft-azure/)  
 
    - Amazon AWS
 
@@ -104,7 +104,7 @@ Pour la traduction en schéma réseau : [Cliquez ici](https://github.com/a-kalin
 
    ==> Respect de l'environnement durable : Sur le [SITE OFFICIEL](https://aws.amazon.com/fr/sustainability/) d'AMAZON, nous pouvons avoir un aperçu des différents engagements pris par l'entreprise concernant le développement durable. Plus spécifiquement, nous pouvons voir les différents sections dans lesquelles ces engagements sont pris, notamment le [cloud](https://sustainability.aboutamazon.com/environment/the-cloud?energyType=true).
 
-   ==> Avis extérieurs :    
+   ==> Avis extérieurs :  [Lien AVIS](https://www.logiciels.pro/logiciel-saas/aws-amazon-web-services/) 
 
    - Digital Ocean
 
@@ -114,7 +114,7 @@ Pour la traduction en schéma réseau : [Cliquez ici](https://github.com/a-kalin
 
    ==> Respect de l'environnement durable : Contrairement aux deux précédentes solutions présentées, Digital Ocean ne présente pas d'éventuels engagements pris pour le développement durable sur son site officiel.
 
-   ==> Avis extérieurs :    
+   ==> Avis extérieurs : [Lien AVIS](https://www.logiciels.pro/logiciel-saas/digitalocean/)
 
 
 ### Classification des solutions identifiées en regard des critères, sur base d'éléments factuels référencés
