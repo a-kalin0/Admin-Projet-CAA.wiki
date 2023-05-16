@@ -24,11 +24,11 @@
 
 ### Discussion des alternatives possibles  
 
-- IaaS - Infrastrucuture as a Service : L'IaaS nous permet d'héberger nos service dans une infrastructure en ligne comme une machine virtuelle. Si nous partons sur cette solution, nous n'aurions qu'à héberger une VM sur l'infrastructure cloud en s'assurant que les services soit opérationnels et compatibles avec celle-ci. On pourrait aussi partir sur un VPS pour héberger nos différents conteneurs. []
+- IaaS - Infrastrucuture as a Service : L'IaaS nous permet d'héberger nos service dans une infrastructure en ligne comme une machine virtuelle. Si nous partons sur cette solution, nous n'aurions qu'à héberger une VM sur l'infrastructure cloud en s'assurant que les services soit opérationnels et compatibles avec celle-ci. On pourrait aussi partir sur un VPS pour héberger nos différents conteneurs. [9]
 
 - CaaS - Container as a Service : Le CaaS est une sous catégorie de l'IaaS. Il se place entre lui et le PaaS. Il permet d'héberger des services conteneurisés. Si nous partons sur cette solution, nous n'aurions qu'à héberger nos différents conteneurs sur l'infrastructure cloud en s'assurant qu'ils soient correctement configurés et compatibles avec celle-ci. [11]
 
-- PaaS - Platform as a Service : Le PaaS est une plateforme qu'un fournisseur propose à ses clients via Internet. Elle permet l'hébergement d'applications web. Dans notre cas, c'est surement la solution la moins adaptée pour le projet comparée aux CaaS et IaaS. []
+- PaaS - Platform as a Service : Le PaaS est une plateforme qu'un fournisseur propose à ses clients via Internet. Elle permet l'hébergement d'applications web. Dans notre cas, c'est surement la solution la moins adaptée pour le projet comparée aux CaaS et IaaS. [10]
 
 ### Justification du choix posé  
 
@@ -60,7 +60,7 @@ Pour la traduction en schéma réseau : [Cliquez ici](https://github.com/a-kalin
 
    ==> Prix 
 
-   ==> Respect de l'environnement durable 
+   ==> Respect de l'environnement durable : Sur le [SITE OFFICIEL](https://corporate.ovhcloud.com/fr/sustainability/) d'OVH, on peut avoir un aperçu des différents engagements pris par la société pour le développement durable. "Dès notre création, nous nous sommes engagé·es en faveur du développement durable. Cela passe par la réduction des déchets de composants, l’optimisation de la consommation énergétique des datacenters, ainsi que l’innovation en faveur de systèmes de refroidissement plus efficaces." [21]
 
    ==> Avis extérieurs :    
 
@@ -70,7 +70,7 @@ Pour la traduction en schéma réseau : [Cliquez ici](https://github.com/a-kalin
 
    ==> Prix 
 
-   ==> Respect de l'environnement durable 
+   ==> Respect de l'environnement durable : Sur le [SITE OFFICIEL](https://www.ionos.fr/environnement) d'IONOS, on retrouve différentes informations concernant le développement durable. On constate que l'entreprise est active dans le respect de ses engagements et que ceux-ci sont vérifiés par des experts. "Notre gestion énergétique est régulièrement contrôlée par des experts et elle est certifiée ISO 50001."
 
    ==> Avis extérieurs :    
 
@@ -80,7 +80,7 @@ Pour la traduction en schéma réseau : [Cliquez ici](https://github.com/a-kalin
 
    ==> Prix 
 
-   ==> Respect de l'environnement durable 
+   ==> Respect de l'environnement durable : Contrairement aux deux premières solutions, le [SITE OFFICIEL](https://www.hostinger.fr) d'HOSTINGER ne dispose pas d'informatiosn claires sur d'éventuels engagements pris pour le développement durable.
 
    ==> Avis extérieurs :    
 
@@ -92,7 +92,7 @@ Pour la traduction en schéma réseau : [Cliquez ici](https://github.com/a-kalin
 
    ==> Prix 
 
-   ==> Respect de l'environnement durable 
+   ==> Respect de l'environnement durable : Sur le [SITE OFFICIEL](https://learn.microsoft.com/fr-fr/azure/cloud-adoption-framework/strategy/business-outcomes/sustainability) de MICROSOFT, nous pouvons avoir un aperçu des différents engagements pris par l'entreprise vis-à-vis du développement durable.
 
    ==> Avis extérieurs :    
 
@@ -102,7 +102,7 @@ Pour la traduction en schéma réseau : [Cliquez ici](https://github.com/a-kalin
 
    ==> Prix 
 
-   ==> Respect de l'environnement durable 
+   ==> Respect de l'environnement durable : Sur le [SITE OFFICIEL](https://aws.amazon.com/fr/sustainability/) d'AMAZON, nous pouvons avoir un aperçu des différents engagements pris par l'entreprise concernant le développement durable. Plus spécifiquement, nous pouvons voir les différents sections dans lesquelles ces engagements sont pris, notamment le [cloud](https://sustainability.aboutamazon.com/environment/the-cloud?energyType=true).
 
    ==> Avis extérieurs :    
 
@@ -112,7 +112,7 @@ Pour la traduction en schéma réseau : [Cliquez ici](https://github.com/a-kalin
 
    ==> Prix 
 
-   ==> Respect de l'environnement durable 
+   ==> Respect de l'environnement durable : Contrairement aux deux précédentes solutions présentées, Digital Ocean ne présente pas d'éventuels engagements pris pour le développement durable sur son site officiel.
 
    ==> Avis extérieurs :    
 
@@ -121,7 +121,10 @@ Pour la traduction en schéma réseau : [Cliquez ici](https://github.com/a-kalin
 
 Services|Type de Service|Documentation|Prix|Services hébergeables|Respect du développement durable
 --------|---------------|-------------|----|---------------------|--------------------------------
- 
+ OVH |||||
+OVH |||||
+OVH |||||
+OVH |||||
 ### Présentation du choix et justification de la solution sélectionnée  
 
    
@@ -147,8 +150,7 @@ Services|Type de Service|Documentation|Prix|Services hébergeables|Respect du d�
 * [8] EDWARD JONES, "AWS vs Azure : Comparaison des géants du cloud computing", 11/01/2023, [lien url](https://kinsta.com/fr/blog/aws-vs-azure/#pourquoi-aws-vs-azure), 17/03/2023
 * [9] RED HAT, "Le PaaS, qu'est-ce que c'est ?", 26/08/2022, [lien url](https://www.redhat.com/fr/topics/cloud-computing/what-is-paas), 17/03/2023
 * [10] RED HAT, "L'Iaas, qu'est-ce que c'est ?", 22/06/2022, [lien url](https://www.redhat.com/fr/topics/cloud-computing/what-is-iaas), 17/03/2023
-* [11] RED HAT, "Le SaaS, qu'est-ce que c'est ?", 25/03/2022, [lien url](https://www.redhat.com/fr/topics/cloud-computing/what-is-saas), 17/03/2023
-* [12] RED HAT, "Le CaaS, qu'est-ce que c'est ?", 22/01/2020, [lien url](https://www.redhat.com/fr/topics/cloud-computing/what-is-caas), 17/03/2023
+* [11] RED HAT, "Le CaaS, qu'est-ce que c'est ?", 22/01/2020, [lien url](https://www.redhat.com/fr/topics/cloud-computing/what-is-caas), 17/03/2023
 * [13] PRESSECITRON, "Meilleur hébergement Cloud : lequel choisir en 2023 ?", 2023, [lien url](https://www.presse-citron.net/hebergeur/cloud/), 17/03/2023
 * [14] HEBERGEURCLOUD LES HÉBERGEURS CLOUD, "IaaS vs CaaS vs PaaS vs FaaS vs SaaS – Quelle différence entre les services de cloud computing ?", 17/12/2022, [lien url](https://www.hebergeurcloud.com/difference-iaas-caas-paas-faas-saas/), 17/03/2023
 * [15] RED HAT, "Types de cloud computing", 15/03/2018, [lien url](https://www.redhat.com/fr/topics/cloud-computing/public-cloud-vs-private-cloud-and-hybrid-cloud), 17/03/2023 
