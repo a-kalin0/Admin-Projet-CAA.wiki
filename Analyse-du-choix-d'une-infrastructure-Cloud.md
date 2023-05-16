@@ -56,15 +56,33 @@ Pour la traduction en schéma réseau : [Cliquez ici](https://github.com/a-kalin
 
    - OVH 
      
-     ==> OVH tatata     
+   ==> OVH tatata  
+
+   ==> Prix 
+
+   ==> Respect de l'environnement durable 
+
+   ==> Avis extérieurs :    
 
    - IONOS
 
    ==> IONOS tatata 
 
+   ==> Prix 
+
+   ==> Respect de l'environnement durable 
+
+   ==> Avis extérieurs :    
+
    - HOSTINGER
 
    ==> Hostinger tatata 
+
+   ==> Prix 
+
+   ==> Respect de l'environnement durable 
+
+   ==> Avis extérieurs :    
 
 - Les autres solutions : 
 
@@ -72,13 +90,31 @@ Pour la traduction en schéma réseau : [Cliquez ici](https://github.com/a-kalin
 
    ==> Azure tatata
 
+   ==> Prix 
+
+   ==> Respect de l'environnement durable 
+
+   ==> Avis extérieurs :    
+
    - Amazon AWS
 
    ==> Amazon tatata
 
+   ==> Prix 
+
+   ==> Respect de l'environnement durable 
+
+   ==> Avis extérieurs :    
+
    - Digital Ocean
 
    ==> Digital Ocean tatata
+
+   ==> Prix 
+
+   ==> Respect de l'environnement durable 
+
+   ==> Avis extérieurs :    
 
 
 ### Classification des solutions identifiées en regard des critères, sur base d'éléments factuels référencés
