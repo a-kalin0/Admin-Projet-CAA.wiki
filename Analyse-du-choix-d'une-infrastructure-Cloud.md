@@ -129,13 +129,13 @@ Pour la traduction en schéma réseau : [Cliquez ici](https://github.com/a-kalin
 
 Services|Type de Service|Documentation|Prix|Services hébergeables|Respect du développement durable
 --------|---------------|-------------|----|---------------------|--------------------------------
- OVH |VPS|[LIEN URL](https://help.ovhcloud.com/csm/fr-documentation?id=kb_home)|||Oui
- IONOS |VPS|[LIEN URL](https://www.ionos.fr/documentation)|||Oui
- HOSTINGER |VPS|[LIEN URL](https://www.hostinger.fr/tutoriels/)|||Non
- AZURE |CaaS, IaaS|[LIEN URL](https://learn.microsoft.com/fr-fr/azure/virtual-machines/)|||Oui
- AWS |CaaS, IaaS|[LIEN URL](https://docs.aws.amazon.com)|||Oui
+ OVH |VPS|[LIEN URL](https://help.ovhcloud.com/csm/fr-documentation?id=kb_home)|$|Oui|Oui
+ AZURE |CaaS, IaaS|[LIEN URL](https://learn.microsoft.com/fr-fr/azure/virtual-machines/)|-|Oui|Oui
+ AWS |CaaS, IaaS|[LIEN URL](https://docs.aws.amazon.com)|-|Oui|Oui
+ IONOS |VPS|[LIEN URL](https://www.ionos.fr/documentation)|$$$|Oui|Oui
+ HOSTINGER |VPS|[LIEN URL](https://www.hostinger.fr/tutoriels/)|$$|Oui|Non
 
-==> Remarque : Dans la colonne "Services hébergéables", je parle ici de nos services pour notre projet à savoir : résolveur, serveur web, soa, db, etc.
+==> Remarque : Dans la colonne "Services hébergéables", je parle ici de nos services pour notre projet à savoir : résolveur, serveur web, soa, db, etc. Il est donc normal que les 5 hébergeurs cochent cette case sinon il serait juste inutile de les mentionner.
 
 ### Présentation du choix et justification de la solution sélectionnée  
 
