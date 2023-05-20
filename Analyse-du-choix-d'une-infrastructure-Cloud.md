@@ -54,82 +54,82 @@ Pour la traduction en schéma réseau : [Cliquez ici](https://github.com/a-kalin
    
 - Les serveurs privés virtuels (VPS) : 
 
-   - OVH CLOUD
+- OVH CLOUD
      
-   ==> Anciennement OVH, OVH CLOUD est une entreprise française qui s'est développé dans le cloud computing vers la fin des années 2010. La société dispose d'une large gamme de solutions d'hébergements cloud dont le prix peut varier selon les besoins du client.
+   Anciennement OVH, OVH CLOUD est une entreprise française qui s'est développé dans le cloud computing vers la fin des années 2010. La société dispose d'une large gamme de solutions d'hébergements cloud dont le prix peut varier selon les besoins du client.
 
-   ==> Prix : Comme dit plus haut, le prix à payer varie selon les besoins du clients. Cela nous permettrait de payer pour une solution adaptée à nos besoins en termes de ressources dans le cadre du projet.
+   Prix : Comme dit plus haut, le prix à payer varie selon les besoins du clients. Cela nous permettrait de payer pour une solution adaptée à nos besoins en termes de ressources dans le cadre du projet.
 
-![image](https://github.com/a-kalin0/Admin-Projet-CAA/assets/114411228/6b8e6cf5-dcb7-4201-9fc1-3f8222f1ffd5)
+   ![image](https://github.com/a-kalin0/Admin-Projet-CAA/assets/114411228/6b8e6cf5-dcb7-4201-9fc1-3f8222f1ffd5)
 
-   ==> Respect de l'environnement durable : Sur le [SITE OFFICIEL](https://corporate.ovhcloud.com/fr/sustainability/) d'OVH, on peut avoir un aperçu des différents engagements pris par la société pour le développement durable. "Dès notre création, nous nous sommes engagé·es en faveur du développement durable. Cela passe par la réduction des déchets de composants, l’optimisation de la consommation énergétique des datacenters, ainsi que l’innovation en faveur de systèmes de refroidissement plus efficaces." [21]
+   Respect de l'environnement durable : Sur le [SITE OFFICIEL](https://corporate.ovhcloud.com/fr/sustainability/) d'OVH, on peut avoir un aperçu des différents engagements pris par la société pour le développement durable. "Dès notre création, nous nous sommes engagé·es en faveur du développement durable. Cela passe par la réduction des déchets de composants, l’optimisation de la consommation énergétique des datacenters, ainsi que l’innovation en faveur de systèmes de refroidissement plus efficaces." [21]
 
-   ==> Avis extérieurs : Étant donné que nous sommes novices en matière d'hébergement cloud, nous devons nous baser sur différents avis pour mesurer les avantages et les inconvénients d'un vps OVH. Voici un [avis](https://www.logiciels.pro/logiciel-saas/ovh/) provenant de **[www.logiciel.pro](https://www.logiciels.pro)**.
+   Avis extérieurs : Étant donné que nous sommes novices en matière d'hébergement cloud, nous devons nous baser sur différents avis pour mesurer les avantages et les inconvénients d'un vps OVH. Voici un [avis](https://www.logiciels.pro/logiciel-saas/ovh/) provenant de **[www.logiciel.pro](https://www.logiciels.pro)**.  
 
-   - IONOS
+- IONOS
 
-   ==> Leader de l'hébergement en Europe, IONOS propose des solutions cloud entièrement modulables avec une asssitance 24h/24 et 7j/7. 
+   Leader de l'hébergement en Europe, IONOS propose des solutions cloud entièrement modulables avec une asssitance 24h/24 et 7j/7. 
 
-   ==> Prix : Comme on peut le voir sur l'image ci-dessus, IONOS propose une large gamme de solutions VPS dont le prix varie en fonction des ressources dont le client aurait besoin pour son projet.
+   Prix : Comme on peut le voir sur l'image ci-dessus, IONOS propose une large gamme de solutions VPS dont le prix varie en fonction des ressources dont le client aurait besoin pour son projet.
 
-![image](https://github.com/a-kalin0/Admin-Projet-CAA/assets/114411228/f3392ce9-ffaa-43ab-9ae4-ee05e28ef8d6)
+   ![image](https://github.com/a-kalin0/Admin-Projet-CAA/assets/114411228/f3392ce9-ffaa-43ab-9ae4-ee05e28ef8d6)
 
-   ==> Respect de l'environnement durable : Sur le [SITE OFFICIEL](https://www.ionos.fr/environnement) d'IONOS, on retrouve différentes informations concernant le développement durable. On constate que l'entreprise est active dans le respect de ses engagements et que ceux-ci sont vérifiés par des experts. "Notre gestion énergétique est régulièrement contrôlée par des experts et elle est certifiée ISO 50001."
+   Respect de l'environnement durable : Sur le [SITE OFFICIEL](https://www.ionos.fr/environnement) d'IONOS, on retrouve différentes informations concernant le développement durable. On constate que l'entreprise est active dans le respect de ses engagements et que ceux-ci sont vérifiés par des experts. "Notre gestion énergétique est régulièrement contrôlée par des experts et elle est certifiée ISO 50001."
 
-   ==> Avis extérieurs : Voici un [avis](https://www.logiciels.pro/logiciel-saas/ionos/) provenant de **[www.logiciel.pro](https://www.logiciels.pro)**.
+   Avis extérieurs : Voici un [avis](https://www.logiciels.pro/logiciel-saas/ionos/) provenant de **[www.logiciel.pro](https://www.logiciels.pro)**.
 
-   - HOSTINGER
+- HOSTINGER
 
-   ==> Hostinger est une entreprise originaire de Lituanie. Elle propose plusieurs solutions d'hébergements cloud de type VPS.
+   Hostinger est une entreprise originaire de Lituanie. Elle propose plusieurs solutions d'hébergements cloud de type VPS.
 
-   ==> Prix : Hostinger propose aussi une large gamme de solutions VPS qui varient selon les besoins du client.
+   Prix : Hostinger propose aussi une large gamme de solutions VPS qui varient selon les besoins du client.
 
-![image](https://github.com/a-kalin0/Admin-Projet-CAA/assets/114411228/71715ed5-be04-4f58-93a6-16dc2eea3967)
+   ![image](https://github.com/a-kalin0/Admin-Projet-CAA/assets/114411228/71715ed5-be04-4f58-93a6-16dc2eea3967)
 
-   ==> Respect de l'environnement durable : Contrairement aux deux premières solutions, le [SITE OFFICIEL](https://www.hostinger.fr) d'HOSTINGER ne dispose pas d'informatiosn claires sur d'éventuels engagements pris pour le développement durable.
+   Respect de l'environnement durable : Contrairement aux deux premières solutions, le [SITE OFFICIEL](https://www.hostinger.fr) d'HOSTINGER ne dispose pas d'informatiosn claires sur d'éventuels engagements pris pour le développement durable.
 
-   ==> Avis extérieurs : Voici un [avis](https://www.logiciels.pro/logiciel-saas/hostinger/)   
+   Avis extérieurs : Voici un [avis](https://www.logiciels.pro/logiciel-saas/hostinger/)   
 
 - Les autres solutions : 
 
-   - Microsoft Azure
+- Microsoft Azure
  
-   ==> Microsoft Azure est l'un des services cloud les plus populaires du marché mondial. Azure propose plusieurs solutions d'hébergement cloud. Cela peut aller de l'hébergement de machine virtuelles à de la création de conteneurs. Dans le cadre de notre projet, 4 solutions peuvent être intéressantes :  
+   Microsoft Azure est l'un des services cloud les plus populaires du marché mondial. Azure propose plusieurs solutions d'hébergement cloud. Cela peut aller de l'hébergement de machine virtuelles à de la création de conteneurs. Dans le cadre de notre projet, 4 solutions peuvent être intéressantes :  
 
    - Virtual Machine : Une machine virtuelle Linux nous est proposée. Il ne nous restera plus qu'a installer docker et faire la mise en place de nos services.
    - Azure Kubernetes Services : Nous pouvons également utiliser Azure Kubernetes Services, la meilleure solution pour les besoins actuels du projet, mais également la plus difficile à mettre en place.
    - Azure Containers Instance : Azure Container Instance, avec leurs outils VNet, permettent de séparer les réseaux entre eux. On peut également utiliser le déploiement d'une machine virtuelle pour ensuite héberger nos conteneurs dessus ; ce serait la solution la plus simple à réaliser.
    - Cluster Service Fabric : Ce dernier est à l'image de Kubernetes Services. Il est très complexe mais répond à tous nos besoins.
 
-   ==> Prix : Sur Azure, on dispose de 100h d'utilisation gratuite avant de devoir payer (ou de créer un autre compte).
+   Prix : Sur Azure, on dispose de 100h d'utilisation gratuite avant de devoir payer (ou de créer un autre compte).
 
-   ==> Respect de l'environnement durable : Sur le [SITE OFFICIEL](https://learn.microsoft.com/fr-fr/azure/cloud-adoption-framework/strategy/business-outcomes/sustainability) de MICROSOFT, nous pouvons avoir un aperçu des différents engagements pris par l'entreprise vis-à-vis du développement durable.
+   Respect de l'environnement durable : Sur le [SITE OFFICIEL](https://learn.microsoft.com/fr-fr/azure/cloud-adoption-framework/strategy/business-outcomes/sustainability) de MICROSOFT, nous pouvons avoir un aperçu des différents engagements pris par l'entreprise vis-à-vis du développement durable.
 
-   ==> Avis extérieurs :  [Lien AVIS](https://www.logiciels.pro/logiciel-saas/microsoft-azure/)  
+   Avis extérieurs :  [Lien AVIS](https://www.logiciels.pro/logiciel-saas/microsoft-azure/)  
 
-   ==> Problèmes découverts : Le port 25 d'une VM Azure est automatiquement bloqué et il est donc très compliqué de déployer le service de mail publique.  
+   Problèmes découverts : Le port 25 d'une VM Azure est automatiquement bloqué et il est donc très compliqué de déployer le service de mail publique.  
 
-   - Amazon AWS
+- Amazon AWS
 
-   ==> Amazon tatata
+   Amazon Web Service 
 
-   ==> Prix : Comme pour Azure, AWS vous offre 100h d'utilisation gratuite de votre VM avant de payer (ou de créer un autre compte).
+   Prix : Comme pour Azure, AWS vous offre 100h d'utilisation gratuite de votre VM avant de payer (ou de créer un autre compte).
 
-   ==> Respect de l'environnement durable : Sur le [SITE OFFICIEL](https://aws.amazon.com/fr/sustainability/) d'AMAZON, nous pouvons avoir un aperçu des différents engagements pris par l'entreprise concernant le développement durable. Plus spécifiquement, nous pouvons voir les différents sections dans lesquelles ces engagements sont pris, notamment le [cloud](https://sustainability.aboutamazon.com/environment/the-cloud?energyType=true).
+   Respect de l'environnement durable : Sur le [SITE OFFICIEL](https://aws.amazon.com/fr/sustainability/) d'AMAZON, nous pouvons avoir un aperçu des différents engagements pris par l'entreprise concernant le développement durable. Plus spécifiquement, nous pouvons voir les différents sections dans lesquelles ces engagements sont pris, notamment le [cloud](https://sustainability.aboutamazon.com/environment/the-cloud?energyType=true).
 
-   ==> Avis extérieurs :  [Lien AVIS](https://www.logiciels.pro/logiciel-saas/aws-amazon-web-services/) 
+   Avis extérieurs :  [Lien AVIS](https://www.logiciels.pro/logiciel-saas/aws-amazon-web-services/) 
 
-   ==> Problèmes découverts : Le port 25 d'une VM AWS est automatiquement bloqué et il est donc très compliqué de déployer le service de mail publique.
+   Problèmes découverts : Le port 25 d'une VM AWS est automatiquement bloqué et il est donc très compliqué de déployer le service de mail publique.
 
-   - Digital Ocean
+- Digital Ocean
 
-   ==> Digital Ocean tatata
+   Digital Ocean tatata
 
-   ==> Prix 
+   Prix 
 
-   ==> Respect de l'environnement durable : Contrairement aux deux précédentes solutions présentées, Digital Ocean ne présente pas d'éventuels engagements pris pour le développement durable sur son site officiel.
+   Respect de l'environnement durable : Contrairement aux deux précédentes solutions présentées, Digital Ocean ne présente pas d'éventuels engagements pris pour le développement durable sur son site officiel.
 
-   ==> Avis extérieurs : [Lien AVIS](https://www.logiciels.pro/logiciel-saas/digitalocean/)
+   Avis extérieurs : [Lien AVIS](https://www.logiciels.pro/logiciel-saas/digitalocean/)
 
 
 ### Classification des solutions identifiées en regard des critères, sur base d'éléments factuels référencés
