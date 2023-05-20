@@ -26,3 +26,5 @@ Un dig avec dig @172.20.1.2 www.woodytoys.lab
 
 
 ### Maintenance
+
+Pour la maintenance et le troubleshooting, il faut regarder les journaux et logs de la VM AZURE.
