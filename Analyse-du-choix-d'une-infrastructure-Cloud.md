@@ -139,7 +139,9 @@ Services|Type de Service|Documentation|Prix|Services hébergeables|Respect du d�
 
 ### Présentation du choix et justification de la solution sélectionnée  
 
-Blabla. Azure. Connaissances problèmes.    
+Dans le cadre du projet et en tant qu'étudiants, nous avons opté pour partir sur une VM Azure. L'argument qui a pesé dans la balance étant le prix (gratuit pour un certain nombre d'heures). Nous sommes conscients que cette solution n'est pas la meilleure (notamment à cause du port 25 bloqué (merci Microsoft)) mais comme nous étions déjà à fond dessus jusqu'à maintenant, nous allons continuer à bosser dessus malgré ce souci. On aurait pu prendre OVH Cloud mais comme il ne propose pas de solution gratuite, on avait aucune envie d'investir de l'argent dedans. De plus, Azure répond à tous nos critères quoi qu'il arrive donc c'est une solution de départ abordable.
+
+Pour une entreprise comme Woodytoys qui a les moyens financiers pour s'offrir la crème de la crème, une solution VPS OVH CLoud serait la plus adaptée. Ce n'est pas le numéro 1 de notre classement pour rien :).    
 
 ## Synthèse de la solution finale et de son architecture : Description de l'ensemble et identification des éléments importants de l'infrastructure.
 
@@ -148,10 +150,16 @@ Blabla. Azure. Connaissances problèmes.
 - Solution finale : Vous retrouvez la solution finale choisie en cliquant sur ce [lien](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Analyse-du-choix-d%27une-infrastructure-Cloud/_edit#présentation-du-choix-et-justification-de-la-solution-sélectionnée).
 
 - Éléments importants de l'infrastructure : 
+   - L'adresse ip publique de la VM Azure 
+   - La configuration des réseaux dans la VM (Intranet et partie publique)
+   - Les logs et journaux de la VM (troubleshooting et maintenance)
+   - La documentation (voir Partie Documentation)
+
+- Mise en place de l'infrastructure : voir la partie [documentation cloud](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/CLOUD#cloud).
 
 ## Bibliographie 
 
-* [0] V.VAN DEN SCHRIECK, "", 
+* [0] V. VAN DEN SCHRIECK, "[Synthèse et références pour la théorie : 4. DNS : Déploiement et sécurisation](https://moodle.ephec.be/mod/book/view.php?id=335557&chapterid=76291)", Année académique 2022-2023 et consultée le 8 Mai 2023 
 * [1] ALFA-SAFETY EXPERTS CLOUD ET DEVOPS, "Notre expertise Cloud", 2023, [lien url](https://www.alfa-safety.fr/hebergement-cloud/), 17/03/2023
 * [2] BLOGUE EN RÉFÉRENCEMENT WEB (SEO) MÉDIAs SOCIAUX ET MARKETING INTERNET, "Les 6 principes à suivre pour une efficacité du Cloud Computing", 2023, [lien url](https://www.dannykronstrom.com/blog-marketing-web/6-principes-cloud-computing/), 17/03/2023
 * [3] CENTRE D'ARCHITECTURE CLOUD, "Bonnes pratiques et architecture de référence pour la conception de VPC", 2023, [lien url](https://cloud.google.com/architecture/best-practices-vpc-design?hl=fr), 17/03/2023
