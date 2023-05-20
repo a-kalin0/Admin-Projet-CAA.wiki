@@ -54,15 +54,17 @@ Pour la traduction en schéma réseau : [Cliquez ici](https://github.com/a-kalin
    
 - Les serveurs privés virtuels (VPS) : 
 
-   - OVH 
+   - OVH CLOUD
      
-   ==> OVH tatata  
+   ==> Anciennement OVH, OVH CLOUD est une entreprise française qui s'est développé dans le cloud computing vers la fin des années 2010. La société dispose d'une large gamme de solutions d'hébergements cloud dont le prix peut varier selon les besoins du client.
 
-   ==> Prix 
+   ==> Prix : Comme dit plus haut, le prix à payer varie selon les besoins du clients. Cela nous permettrait de payer pour une solution adaptée à nos besoins en termes de ressources dans le cadre du projet.
+
+![image](https://github.com/a-kalin0/Admin-Projet-CAA/assets/114411228/6b8e6cf5-dcb7-4201-9fc1-3f8222f1ffd5)
 
    ==> Respect de l'environnement durable : Sur le [SITE OFFICIEL](https://corporate.ovhcloud.com/fr/sustainability/) d'OVH, on peut avoir un aperçu des différents engagements pris par la société pour le développement durable. "Dès notre création, nous nous sommes engagé·es en faveur du développement durable. Cela passe par la réduction des déchets de composants, l’optimisation de la consommation énergétique des datacenters, ainsi que l’innovation en faveur de systèmes de refroidissement plus efficaces." [21]
 
-   ==> Avis extérieurs : [Lien AVIS](https://www.logiciels.pro/logiciel-saas/ovh/)
+   ==> Avis extérieurs : Étant donné que nous sommes novices en matière d'hébergement cloud, nous devons nous baser sur différents avis pour mesurer les avantages et les inconvénients d'un vps OVH. Voici un [avis](https://www.logiciels.pro/logiciel-saas/ovh/) provenant de **[www.logiciel.pro](https://www.logiciels.pro)**.
 
    - IONOS
 
