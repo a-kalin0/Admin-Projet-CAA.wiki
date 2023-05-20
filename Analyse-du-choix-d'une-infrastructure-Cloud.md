@@ -68,9 +68,11 @@ Pour la traduction en schéma réseau : [Cliquez ici](https://github.com/a-kalin
 
    - IONOS
 
-   ==> IONOS tatata 
+   ==> Leader de l'hébergement en Europe, IONOS propose des solutions cloud entièrement modulables avec une asssitance 24h/24 et 7j/7. 
 
    ==> Prix 
+
+![image](https://github.com/a-kalin0/Admin-Projet-CAA/assets/114411228/f3392ce9-ffaa-43ab-9ae4-ee05e28ef8d6)
 
    ==> Respect de l'environnement durable : Sur le [SITE OFFICIEL](https://www.ionos.fr/environnement) d'IONOS, on retrouve différentes informations concernant le développement durable. On constate que l'entreprise est active dans le respect de ses engagements et que ceux-ci sont vérifiés par des experts. "Notre gestion énergétique est régulièrement contrôlée par des experts et elle est certifiée ISO 50001."
 
