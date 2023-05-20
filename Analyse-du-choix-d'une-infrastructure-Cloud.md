@@ -88,7 +88,7 @@ Pour la traduction en schéma réseau : [Cliquez ici](https://github.com/a-kalin
 
    Respect de l'environnement durable : Contrairement aux deux premières solutions, le [SITE OFFICIEL](https://www.hostinger.fr) d'HOSTINGER ne dispose pas d'informatiosn claires sur d'éventuels engagements pris pour le développement durable.
 
-   Avis extérieurs : Voici un [avis](https://www.logiciels.pro/logiciel-saas/hostinger/)   
+   Avis extérieurs : Voici un [avis](https://www.logiciels.pro/logiciel-saas/hostinger/) provenant de **[www.logiciel.pro](https://www.logiciels.pro)**.  
 
 - Les autres solutions : 
 
@@ -105,53 +105,46 @@ Pour la traduction en schéma réseau : [Cliquez ici](https://github.com/a-kalin
 
    Respect de l'environnement durable : Sur le [SITE OFFICIEL](https://learn.microsoft.com/fr-fr/azure/cloud-adoption-framework/strategy/business-outcomes/sustainability) de MICROSOFT, nous pouvons avoir un aperçu des différents engagements pris par l'entreprise vis-à-vis du développement durable.
 
-   Avis extérieurs :  [Lien AVIS](https://www.logiciels.pro/logiciel-saas/microsoft-azure/)  
+   Avis extérieurs : Voici un [avis](https://www.logiciels.pro/logiciel-saas/microsoft-azure/) provenant de **[www.logiciel.pro](https://www.logiciels.pro)**.  
 
    Problèmes découverts : Le port 25 d'une VM Azure est automatiquement bloqué et il est donc très compliqué de déployer le service de mail publique.  
 
 - Amazon AWS
 
-   Amazon Web Service 
+   Amazon Web Service est réputé pour être le plus gros hébergeur cloud du marché. Comme Azure, il propose plein de services cloud différents en fonction des besoins. Dans le cadre du projet, 2 solutions sont intéressantes : 
+
+- Amazon lightsail : comme AzureVM.
+- Amazon EC2 : comme AzureACI.
 
    Prix : Comme pour Azure, AWS vous offre 100h d'utilisation gratuite de votre VM avant de payer (ou de créer un autre compte).
 
    Respect de l'environnement durable : Sur le [SITE OFFICIEL](https://aws.amazon.com/fr/sustainability/) d'AMAZON, nous pouvons avoir un aperçu des différents engagements pris par l'entreprise concernant le développement durable. Plus spécifiquement, nous pouvons voir les différents sections dans lesquelles ces engagements sont pris, notamment le [cloud](https://sustainability.aboutamazon.com/environment/the-cloud?energyType=true).
 
-   Avis extérieurs :  [Lien AVIS](https://www.logiciels.pro/logiciel-saas/aws-amazon-web-services/) 
+   Avis extérieurs : Voici un [avis](https://www.logiciels.pro/logiciel-saas/aws-amazon-web-services/) provenant de **[www.logiciel.pro](https://www.logiciels.pro)**. 
 
    Problèmes découverts : Le port 25 d'une VM AWS est automatiquement bloqué et il est donc très compliqué de déployer le service de mail publique.
-
-- Digital Ocean
-
-   Digital Ocean tatata
-
-   Prix 
-
-   Respect de l'environnement durable : Contrairement aux deux précédentes solutions présentées, Digital Ocean ne présente pas d'éventuels engagements pris pour le développement durable sur son site officiel.
-
-   Avis extérieurs : [Lien AVIS](https://www.logiciels.pro/logiciel-saas/digitalocean/)
 
 
 ### Classification des solutions identifiées en regard des critères, sur base d'éléments factuels référencés
 
 Services|Type de Service|Documentation|Prix|Services hébergeables|Respect du développement durable
 --------|---------------|-------------|----|---------------------|--------------------------------
- OVH |||||Oui
- IONOS |||||Oui
- HOSTINGER |||||Non
- AZURE |||||Oui
- AWS |||||Oui
- DIGITAL OCEAN |||||Non
+ OVH ||mettre lien|||Oui
+ IONOS ||mettre lien|||Oui
+ HOSTINGER ||mettre lien|||Non
+ AZURE ||mettre lien|||Oui
+ AWS ||mettre lien|||Oui
+
 
 ### Présentation du choix et justification de la solution sélectionnée  
 
-   
+Blabla. Azure. Connaissances problèmes.    
 
 ## Synthèse de la solution finale et de son architecture : Description de l'ensemble et identification des éléments importants de l'infrastructure.
 
-- Architecture :     . [Lien](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Analyse-du-choix-d'une-infrastructure-Cloud#justification-du-choix-posé)
+- Architecture : Vous retrouverez l'architecture de notre solution en cliquant sur ce [lien](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Analyse-du-choix-d'une-infrastructure-Cloud#justification-du-choix-posé).
 
-- Solution finale : . [Lien](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Analyse-du-choix-d%27une-infrastructure-Cloud/_edit#présentation-du-choix-et-justification-de-la-solution-sélectionnée)
+- Solution finale : Vous retrouvez la solution finale choisie en cliquant sur ce [lien](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Analyse-du-choix-d%27une-infrastructure-Cloud/_edit#présentation-du-choix-et-justification-de-la-solution-sélectionnée).
 
 - Éléments importants de l'infrastructure : 
 
