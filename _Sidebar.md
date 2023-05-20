@@ -1,7 +1,7 @@
 # Tables des Matières
 
 - [ACCUEIL](https://github.com/a-kalin0/Admin-Projet-CAA/wiki) 
-## Analyses
+## [Analyses des services](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Analyses-Services-et-Sécurité)
    - [ANALYSE CLOUD](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Analyse-du-choix-d'une-infrastructure-Cloud)
    - [ANALYSE MAIL](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Analyse-du-choix-d'une-infrastructure-Mail)
    - [ANALYSE WEB](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Analyse-du-choix-d'une-infrastructure-Web)
@@ -19,6 +19,6 @@
    - [WEB](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/WEB#maintenance-web)
    - [MAIL](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/MAIL#maintenance-mail)
    - [CLOUD](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/CLOUD#maintenance)
-## [Sécurité](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Analyses-Services-et-Sécurité)
+## [Analyse de sécurité](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Analyses-Services-et-Sécurité)
    - [SÉCURITÉ DNS](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Analyse-de-sécurité-DNS)
    - [SÉCURITÉ MAIL](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Analyse-de-sécurité-MAIL)
