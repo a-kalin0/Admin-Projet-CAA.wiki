@@ -165,13 +165,13 @@ Pour une entreprise comme Woodytoys qui a les moyens financiers pour s'offrir la
 * [3] CENTRE D'ARCHITECTURE CLOUD, "[Bonnes pratiques et architecture de référence pour la conception de VPC](https://cloud.google.com/architecture/best-practices-vpc-design?hl=fr)", 2023 et consultée le 21 Mai 2023
 * [4] WIKIPÉDIA L'ENCYCLOPÉDIE LIBRE, "[Cloud computing, Informatique en nuage](https://fr.wikipedia.org/wiki/Cloud_computing)", 10/02/2023 et consultée le 21 Mai 2023
 * [5] PRESSECITRON, "[Stockage en ligne gratuit : top 6 des meilleurs clouds vraiment gratuit en 2023](https://www.presse-citron.net/stockage-en-ligne/cloud-gratuit/)", 2023 et consultée le 21 Mai 2023
-* [6] EDWARD JONES, "AWS vs Azure : Comparaison des géants du cloud computing", 11/01/2023, [lien url](https://kinsta.com/fr/blog/aws-vs-azure/#pourquoi-aws-vs-azure), 17/03/2023
-* [7] RED HAT, "Le PaaS, qu'est-ce que c'est ?", 26/08/2022, [lien url](https://www.redhat.com/fr/topics/cloud-computing/what-is-paas), 17/03/2023
-* [8] RED HAT, "L'Iaas, qu'est-ce que c'est ?", 22/06/2022, [lien url](https://www.redhat.com/fr/topics/cloud-computing/what-is-iaas), 17/03/2023
-* [9] RED HAT, "Le CaaS, qu'est-ce que c'est ?", 22/01/2020, [lien url](https://www.redhat.com/fr/topics/cloud-computing/what-is-caas), 17/03/2023
-* [10] PRESSECITRON, "Meilleur hébergement Cloud : lequel choisir en 2023 ?", 2023, [lien url](https://www.presse-citron.net/hebergeur/cloud/), 17/03/2023
-* [11] HEBERGEURCLOUD LES HÉBERGEURS CLOUD, "IaaS vs CaaS vs PaaS vs FaaS vs SaaS – Quelle différence entre les services de cloud computing ?", 17/12/2022, [lien url](https://www.hebergeurcloud.com/difference-iaas-caas-paas-faas-saas/), 17/03/2023
-* [12] RED HAT, "Types de cloud computing", 15/03/2018, [lien url](https://www.redhat.com/fr/topics/cloud-computing/public-cloud-vs-private-cloud-and-hybrid-cloud), 17/03/2023 
+* [6] EDWARD JONES, "[AWS vs Azure : Comparaison des géants du cloud computing](https://kinsta.com/fr/blog/aws-vs-azure/#pourquoi-aws-vs-azure)", 11/01/2023 et consultée le 21 Mai 2023
+* [7] RED HAT, "[Le PaaS, qu'est-ce que c'est ?](https://www.redhat.com/fr/topics/cloud-computing/what-is-paas)", 26/08/2022 et consultée le 21 Mai 2023
+* [8] RED HAT, "[L'Iaas, qu'est-ce que c'est ?](https://www.redhat.com/fr/topics/cloud-computing/what-is-iaas)", 22/06/2022 et consultée le 21 Mai 2023
+* [9] RED HAT, "[Le CaaS, qu'est-ce que c'est ?](https://www.redhat.com/fr/topics/cloud-computing/what-is-caas)", 22/01/2020 et consultée le 21 Mai 2023
+* [10] PRESSECITRON, "[Meilleur hébergement Cloud : lequel choisir en 2023 ?](https://www.presse-citron.net/hebergeur/cloud/)", 2023 et consultée le 21 Mai 2023
+* [11] HEBERGEURCLOUD LES HÉBERGEURS CLOUD, "[IaaS vs CaaS vs PaaS vs FaaS vs SaaS – Quelle différence entre les services de cloud computing ?](https://www.hebergeurcloud.com/difference-iaas-caas-paas-faas-saas/"), 17/12/2022 et consultée le 21 Mai 2023
+* [12] RED HAT, "[Types de cloud computing](https://www.redhat.com/fr/topics/cloud-computing/public-cloud-vs-private-cloud-and-hybrid-cloud)", 15/03/2018,  et consultée le 21 Mai 2023
 * [13] DAREN LOW, "[Avis Hostinger – 10 avantages et 2 inconvénients (vitesse du serveur et disponibilité testées sur 3 sites différents!)](https://www.bitcatcha.fr/hebergeur/hostinger/)", 17/02/2023 et consultée le 21 Mai 2023
 * [14] FLEXIT-PATRICK, "[Tout savoir sur la plateforme de Cloud Microsoft Azure](https://flex-it.fr/cloud/tout-savoir-sur-la-plateforme-de-cloud-microsoft-azure/)", 6/10/2020 et consultée le 21 Mai 2023
 * [15] MARIANA CLARK-BACK4APP, "[Qu’est-ce que Digital Ocean ?](https://blog.back4app.com/fr/quest-ce-que-digital-ocean/#:~:text=Digital%20Ocean%20ne%20fournit%20pas,un%20inconvénient%20de%20Digital%20Ocean.)", 2022 et consultée le 21 Mai 2023
