@@ -18,17 +18,17 @@
 4. Division de l'infrastructure en deux parties : public et privé. Cela peut se faire via l'utilisation d'un cloud hybride, qui se trouve entre le cloud privé et le cloud public.
 
 
-## Identification des choix architecturaux à poser : [9][10][11][12][14]
+## Identification des choix architecturaux à poser : [7][8][9][12]
 
 - Il existe 2 types d'architectures cloud possibles dans le cadre de notre projet : IaaS, CaaS et PaaS.
 
 ### Discussion des alternatives possibles  
 
-- IaaS - Infrastrucuture as a Service : L'IaaS nous permet d'héberger nos service dans une infrastructure en ligne comme une machine virtuelle. Si nous partons sur cette solution, nous n'aurions qu'à héberger une VM sur l'infrastructure cloud en s'assurant que les services soit opérationnels et compatibles avec celle-ci. On pourrait aussi partir sur un VPS pour héberger nos différents conteneurs. [9]
+- IaaS - Infrastrucuture as a Service : L'IaaS nous permet d'héberger nos service dans une infrastructure en ligne comme une machine virtuelle. Si nous partons sur cette solution, nous n'aurions qu'à héberger une VM sur l'infrastructure cloud en s'assurant que les services soit opérationnels et compatibles avec celle-ci. On pourrait aussi partir sur un VPS pour héberger nos différents conteneurs. 
 
-- CaaS - Container as a Service : Le CaaS est une sous catégorie de l'IaaS. Il se place entre lui et le PaaS. Il permet d'héberger des services conteneurisés. Si nous partons sur cette solution, nous n'aurions qu'à héberger nos différents conteneurs sur l'infrastructure cloud en s'assurant qu'ils soient correctement configurés et compatibles avec celle-ci. [11]
+- CaaS - Container as a Service : Le CaaS est une sous catégorie de l'IaaS. Il se place entre lui et le PaaS. Il permet d'héberger des services conteneurisés. Si nous partons sur cette solution, nous n'aurions qu'à héberger nos différents conteneurs sur l'infrastructure cloud en s'assurant qu'ils soient correctement configurés et compatibles avec celle-ci. 
 
-- PaaS - Platform as a Service : Le PaaS est une plateforme qu'un fournisseur propose à ses clients via Internet. Elle permet l'hébergement d'applications web. Dans notre cas, c'est surement la solution la moins adaptée pour le projet comparée aux CaaS et IaaS. [10]
+- PaaS - Platform as a Service : Le PaaS est une plateforme qu'un fournisseur propose à ses clients via Internet. Elle permet l'hébergement d'applications web. Dans notre cas, c'est surement la solution la moins adaptée pour le projet comparée aux CaaS et IaaS. 
 
 ### Justification du choix posé  
 
@@ -39,7 +39,7 @@
 Pour la traduction en schéma réseau : [Cliquez ici](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Schémas-réseaux-du-projet#schéma-infrastructure-cloud-et-conteneurisation)
 
 ## Choix des solutions d'hébergement
-### Détermination des critères de choix en regard des besoins [1][2][3][4]
+### Détermination des critères de choix en regard des besoins 
 
 - Dans le cadre de notre projet, il nous faudrait une solutuion capable d'héberger tous nos services (résolveur, soa, serveur web, mail, DB, etc.) de manière à garantir leur mise en place facilement et efficacement. Cette solution ne doit pas être trop compliquée à mettre en place sinon cela pourrait nous prendre beaucoup de temps et ce n'est pas le but du projet.
 
@@ -50,7 +50,7 @@ Pour la traduction en schéma réseau : [Cliquez ici](https://github.com/a-kalin
 - Enfin, si possible, j'aimerai héberger mes services sur une infrastructure qui tient ses engagements vis-à-vis du développement durable. C'est un point qui est très important pour moi et je suis conscient que le monde n'est pas parfait et qu'il n'existe pas d'infrastructures non polluante actuellement... Mais au moins avoir un hébergement sur une infrastructure un minimum responsable.
 
 
-### Identification des solutions possibles 
+### Identification des solutions possibles [6][10][13][14][15][16]
    
 - Les serveurs privés virtuels (VPS) : 
 
@@ -174,6 +174,5 @@ Pour une entreprise comme Woodytoys qui a les moyens financiers pour s'offrir la
 * [12] RED HAT, "[Types de cloud computing](https://www.redhat.com/fr/topics/cloud-computing/public-cloud-vs-private-cloud-and-hybrid-cloud)", 15/03/2018,  et consultée le 21 Mai 2023
 * [13] DAREN LOW, "[Avis Hostinger – 10 avantages et 2 inconvénients (vitesse du serveur et disponibilité testées sur 3 sites différents!)](https://www.bitcatcha.fr/hebergeur/hostinger/)", 17/02/2023 et consultée le 21 Mai 2023
 * [14] FLEXIT-PATRICK, "[Tout savoir sur la plateforme de Cloud Microsoft Azure](https://flex-it.fr/cloud/tout-savoir-sur-la-plateforme-de-cloud-microsoft-azure/)", 6/10/2020 et consultée le 21 Mai 2023
-* [15] MARIANA CLARK-BACK4APP, "[Qu’est-ce que Digital Ocean ?](https://blog.back4app.com/fr/quest-ce-que-digital-ocean/#:~:text=Digital%20Ocean%20ne%20fournit%20pas,un%20inconvénient%20de%20Digital%20Ocean.)", 2022 et consultée le 21 Mai 2023
-* [16] MOBISKILL, "[AWS vs Azure: Quelle plateforme cloud choisir?](https://mobiskill.fr/blog/conseils-emploi-tech/aws-vs-azure-quelle-plateforme-cloud-choisir/)", 4/03/2022 et consultée le 21 Mai 2023
-* [17] MAXIME AULNE-CLUBIC, "[Comparatif des meilleurs hébergeurs cloud (2023)](https://www.clubic.com/pro/it-business/hebergement-site-web/hebergement-dedie-internet/article-850337-1-selection-meilleurs-hebergements-cloud.html)", 06/03/2022 et conultée le 21 Mai 2023
+* [15] MOBISKILL, "[AWS vs Azure: Quelle plateforme cloud choisir?](https://mobiskill.fr/blog/conseils-emploi-tech/aws-vs-azure-quelle-plateforme-cloud-choisir/)", 4/03/2022 et consultée le 21 Mai 2023
+* [16] MAXIME AULNE-CLUBIC, "[Comparatif des meilleurs hébergeurs cloud (2023)](https://www.clubic.com/pro/it-business/hebergement-site-web/hebergement-dedie-internet/article-850337-1-selection-meilleurs-hebergements-cloud.html)", 06/03/2022 et conultée le 21 Mai 2023
