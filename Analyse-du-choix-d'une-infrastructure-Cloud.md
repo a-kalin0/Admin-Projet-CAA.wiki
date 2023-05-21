@@ -159,13 +159,13 @@ Pour une entreprise comme Woodytoys qui a les moyens financiers pour s'offrir la
 
 ## Bibliographie 
 
-* [0] V. VAN DEN SCHRIECK, "[Synthèse et références pour la théorie : 4. DNS : Déploiement et sécurisation](https://moodle.ephec.be/mod/book/view.php?id=335557&chapterid=76291)", Année académique 2022-2023 et consultée le 8 Mai 2023 
-* [1] ALFA-SAFETY EXPERTS CLOUD ET DEVOPS, "Notre expertise Cloud", 2023, [lien url](https://www.alfa-safety.fr/hebergement-cloud/), 17/03/2023
-* [2] BLOGUE EN RÉFÉRENCEMENT WEB (SEO) MÉDIAs SOCIAUX ET MARKETING INTERNET, "Les 6 principes à suivre pour une efficacité du Cloud Computing", 2023, [lien url](https://www.dannykronstrom.com/blog-marketing-web/6-principes-cloud-computing/), 17/03/2023
-* [3] CENTRE D'ARCHITECTURE CLOUD, "Bonnes pratiques et architecture de référence pour la conception de VPC", 2023, [lien url](https://cloud.google.com/architecture/best-practices-vpc-design?hl=fr), 17/03/2023
-* [4] WIKIPÉDIA L'ENCYCLOPÉDIE LIBRE, "Cloud computing, Informatique en nuage", 10/02/2023, [lien url](https://fr.wikipedia.org/wiki/Cloud_computing), 17/03/2023
-* [5] PRESSECITRON, "Stockage en ligne gratuit : top 6 des meilleurs clouds vraiment gratuit en 2023", 2023, [lien URL](https://www.presse-citron.net/stockage-en-ligne/cloud-gratuit/), 17/03/2023
-* [6] PRESSECITRON, "Hébergeur web écologique : quel hébergement choisir ?", 2023, [lien url](https://www.presse-citron.net/hebergeur/ecologique/), 17/03/2023
+* [0] V. VAN DEN SCHRIECK, "[Synthèse et références pour la théorie : 4. DNS : Déploiement et sécurisation](https://moodle.ephec.be/mod/book/view.php?id=335557&chapterid=76291)", Année académique 2022-2023 et consultée le 21 Mai 2023 
+* [1] ALFA-SAFETY EXPERTS CLOUD ET DEVOPS, "[Notre expertise Cloud](https://www.alfa-safety.fr/hebergement-cloud/)", 2023 et consultée le 21 Mai 2023
+* [2] BLOGUE EN RÉFÉRENCEMENT WEB (SEO) MÉDIAs SOCIAUX ET MARKETING INTERNET, "[Les 6 principes à suivre pour une efficacité du Cloud Computing](https://www.dannykronstrom.com/blog-marketing-web/6-principes-cloud-computing/)", 2023 et consultée le 21 Mai 2023
+* [3] CENTRE D'ARCHITECTURE CLOUD, "[Bonnes pratiques et architecture de référence pour la conception de VPC](https://cloud.google.com/architecture/best-practices-vpc-design?hl=fr)", 2023 et consultée le 21 Mai 2023
+* [4] WIKIPÉDIA L'ENCYCLOPÉDIE LIBRE, "[Cloud computing, Informatique en nuage](https://fr.wikipedia.org/wiki/Cloud_computing)", 10/02/2023 et consultée le 21 Mai 2023
+* [5] PRESSECITRON, "[Stockage en ligne gratuit : top 6 des meilleurs clouds vraiment gratuit en 2023](https://www.presse-citron.net/stockage-en-ligne/cloud-gratuit/)", 2023 et consultée le 21 Mai 2023
+* [6] PRESSECITRON, "[Hébergeur web écologique : quel hébergement choisir ?](https://www.presse-citron.net/hebergeur/ecologique/)", 2023 et consultée le 21 Mai 2023
 * [7] BACK4APP, "Qu'est ce que Digital Ocean", 2022, [lien url](https://blog.back4app.com/fr/quest-ce-que-digital-ocean/), 17/03/2023
 * [8] EDWARD JONES, "AWS vs Azure : Comparaison des géants du cloud computing", 11/01/2023, [lien url](https://kinsta.com/fr/blog/aws-vs-azure/#pourquoi-aws-vs-azure), 17/03/2023
 * [9] RED HAT, "Le PaaS, qu'est-ce que c'est ?", 26/08/2022, [lien url](https://www.redhat.com/fr/topics/cloud-computing/what-is-paas), 17/03/2023
