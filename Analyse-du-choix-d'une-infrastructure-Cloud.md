@@ -164,6 +164,12 @@ Pour une entreprise comme Woodytoys qui a les moyens financiers pour s'offrir la
 
 - Éléments importants de l'infrastructure : 
 
+    - Il faut qu'il soit à jour avec toutes les dernières mises à jour de sécurité;
+    - Le Docker Engine doit être installé;
+    - L'accès en SSH doit être activé sur le port 22;
+    - Des utilisateurs doivent être créés pour les administrateurs pour éviter l'utilisation de "root". Les administateurs ont l'accès à "sudo";
+    - Une liaison avec le répertoire GitHub doit être effectuée afin de pouvoir facilement récupérer les mises à jour.
+
 
 - Mise en place de l'infrastructure : voir la partie [documentation cloud](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/CLOUD#cloud).
 
