@@ -2,7 +2,15 @@
 
 ### Dockerfile
 
-![image](https://user-images.githubusercontent.com/114412816/234321702-75817eb2-6c57-465a-a8a2-5292b8cf3d91.png)
+```
+FROM php:8.0-apache
+Maintainer 2TL1-1
+COPY apache2.conf /etc/apache/
+COPY ./index.php /var/www/html
+RUN docker-php-ext-install mysqli
+EXPOSE 80
+CMD ["apache2ctl","-D","FOREGROUND"]
+```
 
 Explication :
 
@@ -10,7 +18,18 @@ Ce Dockerfile crée une image Docker contenant une installation de PHP 8.0 avec 
 
 ### Apache2
 
-![image](https://user-images.githubusercontent.com/114412816/234322124-31264645-7ed3-4d93-a8ae-b236eb97b4d4.png)
+```
+Listen 80
+ServerName www.woodytoys.lab
+
+IncludeOptional mods-enabled/.load
+IncludeOptional mods-enabled/.conf
+
+ErrorLog /var/log/apache2/error.log
+LogFormat "%h %l %u %t "%r" %>s %O "%{Referer}i" "%{User-Agent}i"" combin>
+CustomLog /var/log/apache2/access.log combined
+LogLevel debug
+```
 
 Explication :
 
@@ -18,7 +37,44 @@ Notre fichier "apache2.conf" est utilisé pour configurer le serveur Apache en s
 
 ### Index.php
 
-![image](https://user-images.githubusercontent.com/114412816/234321972-442888b9-8182-4b26-b10f-b629e4669bc8.png)
+```
+<?php echo 'Bienvenue sur le site de Woodytoys !'; ?>
+
+<?php
+
+// Connexion à la base de données
+$servername = "172.20.1.6";
+$username = "roott";
+$password = "roott";
+$dbname = "db";
+
+$conn = new MySQLi($servername, $username, $password, $dbname);
+
+// Vérification de la connexion
+if ($conn->connect_error) {
+  die("The connection failed: " . $conn->connect_error);
+}
+
+// Récupération des données de la table "inventory"
+$sql = "SELECT * FROM inventory";
+$result = $conn->query($sql);
+
+// Affichage des données dans un tableau HTML
+if ($result->num_rows > 0) {
+  echo "<table>";
+  echo "<tr><th>ID</th><th>Nom</th><th>Prix</th></tr>";
+  while($row = $result->fetch_assoc()) {
+    echo "<tr><td>" . $row["id"] . "</td><td>" . $row["name"] . "</td><td>" . $row["price"] . "</td></tr>";
+  }
+  echo "</table>";
+} else {
+  echo "0 résultats";
+}
+
+// Fermeture de la connexion
+$conn->close();
+?>
+```
 
 Explication : 
 
@@ -46,7 +102,33 @@ Enfin, le script ferme la connexion à la base de données.
 
 ### Dockerfile
 
-![image](https://user-images.githubusercontent.com/114412816/234323619-0ca249f2-1658-4efc-8dae-664a791d9827.png)
+```
+#Utiliser l'image de base de mysql
+FROM mysql:latest
+MAINTAINER 2TL1-1
+
+#Lancer la base de données
+RUN chown -R mysql:root /var/lib/mysql/
+
+#Passer les variable d'environement en argument pour la ligne de commande
+ARG MYSQL_DATABASE
+ARG MYSQL_USER
+ARG MYSQL_PASSWORD
+ARG MYSQL_ROOT_PASSWORD
+
+#Crée une variable d'environement pour le mot de passe de la db
+ENV MYSQL_DATABASE=db
+ENV MYSQL_USER=roott
+ENV MYSQL_PASSWORD=roott
+ENV MYSQL_ROOT_PASSWORD=roott
+
+COPY test.sql /mysql/test.sql
+
+RUN sed -i "s/MYSQL_DATABASE/'db'/g" /mysql/test.sql
+RUN cp /mysql/test.sql /docker-entrypoint-initdb.d
+
+EXPOSE 3306
+```
 
 Explication : 
 
@@ -54,7 +136,35 @@ ce Dockerfile crée une image Docker de la base de données MySQL, crée une bas
 
 ### Test.sql
 
-![image](https://user-images.githubusercontent.com/114412816/234324142-19d8797f-5049-401a-9038-741451866c8c.png)
+```
+-- MySQL dump 10.13  Distrib 8.0.26, for Linux (x86_64)
+-- DROP TABLE IF EXISTS Customers;
+/*!40101 SET @saved_cs_client = @@character_set_client */;
+/*!50503 SET character_set_client = utf8mb4 */;
+
+-- Créer la base de données
+CREATE DATABASE IF NOT EXISTS db;
+USE db;
+
+-- Créer la table
+CREATE TABLE IF NOT EXISTS inventory (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  name VARCHAR(255) NOT NULL,
+  price FLOAT(10, 2) NOT NULL
+);
+
+-- Insérer des données dans la table
+INSERT INTO inventory (name, price) VALUES
+  ('PS5', 11.50),
+  ('Balancoire', 5.36),
+  ('Dames', 9.99);
+
+-- Créer un utilisateur pour accéder à la base de données
+CREATE USER IF NOT EXISTS 'userdb'@'%' IDENTIFIED BY 'Zh0qtDbBRiKsmX4V8dES';
+
+-- Accorder tous les privilèges à l'utilisateur sur la base de données
+GRANT ALL PRIVILEGES ON db.* TO 'userdb'@'%';
+```
 
 Explication : 
 
