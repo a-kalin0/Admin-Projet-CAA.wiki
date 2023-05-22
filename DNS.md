@@ -2,7 +2,23 @@
 
 ### Dockerfile
 
-![image](https://user-images.githubusercontent.com/114411228/234322496-ced121ea-87f9-4d94-ba50-2a9c413d9bbd.png)
+```
+FROM ubuntu/bind9:latest
+MAINTAINER 2TL1-1
+
+RUN mkdir -p /var/log/named
+RUN apt update -y
+RUN apt install net-tools -y
+RUN apt install nano -y
+RUN apt install iputils-ping -y
+RUN apt install traceroute -y
+RUN apt install dnsutils -y
+RUN apt install links -y
+RUN apt install tcpdump -y
+COPY named.conf /etc/bind/
+EXPOSE 53/udp 53/tcp
+CMD ["named", "-g"]
+```
 
 Explication :
 
@@ -10,7 +26,62 @@ Ce Dockerfile utilise une image Ubuntu avec BIND9 préinstallé, installe plusie
 
 ### Named.conf
 
-![image](https://user-images.githubusercontent.com/114411228/234322662-bb7b0119-6913-4711-8781-1db414593bb5.png)
+```
+options {
+        dnssec-validation no; 
+
+	directory "/var/cache/bind";
+
+	allow-recursion {
+		172.20.1.0/24;
+		127.0.0.1/32;
+	};
+	
+	allow-query{
+		172.20.1.0/24;
+		127.0.0.1/32;
+	};
+
+	// Configure the IPs to listen on here.
+	listen-on port 53 { any; };
+	listen-on-v6 { none; };
+	
+	pid-file "/var/run/named/named.pid";
+	allow-transfer { none; };
+
+};
+
+zone "." IN {
+	type hint;
+	file "/usr/share/dns/root.hints";
+};
+
+zone "localhost" IN {
+	type master;
+	file "/etc/bind/db.local";	
+	allow-update { none; };
+	notify no;
+};
+
+zone "127.in-addr.arpa" IN {
+	type master;
+	file "/etc/bind/db.127";
+	allow-update { none; };
+	notify no;
+};
+
+zone "woodytoys.lab" IN {
+    type forward;
+    forwarders { 172.20.1.3; };
+    forward only;
+};
+
+zone "0.17.172.in-addr.arpa" IN {
+    type forward;
+    forwarders { 172.20.1.3; };
+    forward only;
+};
+```
 
 Explication :
 
@@ -38,7 +109,25 @@ Chaque zone est ensuite suivie de son propre fichier de données DNS, qui contie
 
 ### Dockerfile
 
-![image](https://user-images.githubusercontent.com/114412816/235518097-7b7f6eb1-c010-41d3-9172-55a1e4016857.png)
+```
+FROM ubuntu/bind9:latest
+MAINTAINER 2TL1-1
+RUN mkdir -p /var/log/named
+RUN apt update -y
+RUN apt install net-tools -y
+RUN apt install nano -y
+RUN apt install iputils-ping -y
+RUN apt install traceroute -y
+RUN apt install dnsutils -y
+RUN apt install traceroute -y
+RUN apt install links -y
+RUN apt install tcpdump -y
+COPY named.conf /etc/bind/
+COPY woodytoys.lab /etc/bind/
+COPY reverse.lab /etc/bind/
+EXPOSE 53/udp 53/tcp
+CMD ["named", "-g"]
+```
 
 Explication :
 
@@ -46,7 +135,60 @@ Ce Dockerfile crée une image Docker à partir de l'image Ubuntu avec le serveur
 
 ### Named.conf
 
-![image](https://user-images.githubusercontent.com/114411228/234322876-de94c41d-583f-4581-bfa3-fb9f41e8b795.png)
+```
+options {
+        directory "/var/cache/bind";
+
+        allow-query {
+                172.20.1.0/24;
+                127.0.0.1/32;
+        };
+
+        allow-recursion {
+                none;
+        };
+        recursion no;
+
+        // Configure the IPs to listen on here.
+        listen-on port 53 { any; };
+        listen-on-v6 { none; };
+
+        pid-file "/var/run/named/named.pid";
+        allow-transfer { none;};
+};
+
+zone "." IN {
+        type hint;
+        file "/usr/share/dns/root.hints";
+};
+
+zone "localhost" IN {
+        type master;
+        file "db.local";
+        allow-update { none; };
+        notify no;
+};
+zone "127.in-addr.arpa" IN {
+        type master;
+        file "db.127";
+	allow-update { none; };
+        notify no;
+};
+
+zone "woodytoys.lab" IN {
+        type master;
+        file "/etc/bind/woodytoys.lab";
+        allow-update { none;};
+        notify no;
+};
+
+zone "1.20.172.in-addr.arpa" IN {
+        type master;
+        file "/etc/bind/reverse.lab";
+        allow-update { none; };
+        notify no;
+};
+```
 
 Explication : 
 
@@ -56,11 +198,49 @@ La section "zone" est utilisée pour définir les zones de recherche du serveur 
 
 ### Wooodytoys.lab
 
-![image](https://user-images.githubusercontent.com/114411228/234323097-7e11b53f-9cff-444b-a9e6-368a7a8662cd.png)
+```
+$ORIGIN woodytoys.lab.
+$TTL 86400
+@     IN     SOA    soa.woodytoys.lab.     hostmaster.woodytoys.lab. (
+                    2001062501 ; serial
+                    21600      ; refresh after 6 hours
+                    3600       ; retry after 1 hour
+                    604800     ; expire after 1 week
+                    86400 )    ; minimum TTL of 1 day
+
+      IN     NS     soa.woodytoys.lab.
+
+      IN     MX     10    mail.woodytoys.lab.
+
+
+resolver          IN     A       172.20.1.2
+soa             IN     A       172.20.1.3
+www             IN     A       172.20.1.4
+mail             IN     A       172.20.1.5
+db              IN      A       172.20.1.6
+```
+
 
 ### Reverse.lab
 
-![image](https://user-images.githubusercontent.com/114411228/234322994-8d06e34b-9e0f-45ce-a56a-b114e816bc9e.png) 
+```
+$ORIGIN 1.20.172.in-addr.arpa.
+$TTL 86400
+@     IN     SOA    soa.woodytoys.lab.     hostmaster.woodytoys.lab. (
+                    2001062501 ; serial
+                    21600      ; refresh after 6 hours
+                    3600       ; retry after 1 hour
+                    604800     ; expire after 1 week
+                    86400 )    ; minimum TTL of 1 day
+
+        IN      NS      soa.woodytoys.lab.
+
+2       IN      PTR     resolver.woodytoys.lab.
+3       IN      PTR     soa.woodytoys.lab.
+4       IN      PTR     www.woodytoys.lab.
+5       IN      PTR     mail.woodytoys.lab.
+6       IN      PTR     db.woodytoys.lab.
+```
 
 ### Lancement du conteneur
 
