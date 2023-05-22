@@ -141,10 +141,11 @@ Services|Type de Service|Documentation|Prix|Services hébergeables|Respect du d�
 --------|---------------|-------------|----|---------------------|--------------------------------
  SOMETHING.HOST |VPS|[LIEN URL](https://help.ovhcloud.com/csm/fr-documentation?id=kb_home)|$|Oui|
  OVH |VPS|[LIEN URL](https://help.ovhcloud.com/csm/fr-documentation?id=kb_home)|$|Oui|Oui
- ~~AZURE~~ |~~CaaS, IaaS~~|~~[LIEN URL](https://learn.microsoft.com/fr-fr/azure/virtual-machines/)~~|-|Non|~~Oui~~
- ~~AWS~~ |~~CaaS, IaaS~~|~~[LIEN URL](https://docs.aws.amazon.com)~~|-|Non|~~Oui~~
  IONOS |VPS|[LIEN URL](https://www.ionos.fr/documentation)|$$$|Oui|Oui
  HOSTINGER |VPS|[LIEN URL](https://www.hostinger.fr/tutoriels/)|$$|Oui|Non
+ ~~AZURE~~ |~~CaaS, IaaS~~|~~[LIEN URL](https://learn.microsoft.com/fr-fr/azure/virtual-machines/)~~|-|Non|~~Oui~~
+ ~~AWS~~ |~~CaaS, IaaS~~|~~[LIEN URL](https://docs.aws.amazon.com)~~|-|Non|~~Oui~~
+
 
 ==> Remarque : Dans la colonne "Services hébergéables", je parle ici de nos services pour notre projet à savoir : résolveur, serveur web, soa, db, etc. Il est donc normal que les 5 hébergeurs cochent cette case sinon il serait juste inutile de les mentionner.
 
