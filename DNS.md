@@ -296,3 +296,6 @@ $TTL 86400
    - Vérifier les logs pour trouver les potentielles sources de problèmes
    - Vérifier le nommage des fichiers et des zones de délégation et reverse
    - Vérifier l'adressage IP des records 
+
+## SOA Publique
+
