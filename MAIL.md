@@ -1,4 +1,4 @@
-## Mail
+# Mail
 
 ### Dockerfile
 
@@ -162,6 +162,6 @@ Si vous êtes sur docker desktop, les logs se trouvent dans un onglet dédié, v
 - Analyser les logs du conteneurs mail 
 - Vérifier les liens de fichiers, les noms de fichiers, l'adressage IP et si les fichiers sont correctement écrits
 
-## Mail Publique
+# Mail Publique
 
 - A compléter
