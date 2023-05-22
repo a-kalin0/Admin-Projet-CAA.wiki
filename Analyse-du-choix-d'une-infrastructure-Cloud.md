@@ -147,7 +147,7 @@ Services|Type de Service|Documentation|Prix|Services hébergeables|Respect du d�
  ~~AWS~~ |~~CaaS, IaaS~~|~~[LIEN URL](https://docs.aws.amazon.com)~~|-|Non|~~Oui~~
 
 
-==> Remarque : Dans la colonne "Services hébergéables", je parle ici de nos services pour notre projet à savoir : résolveur, serveur web, soa, db, etc. Il est donc normal que les 5 hébergeurs cochent cette case sinon il serait juste inutile de les mentionner.
+==> Remarque : Dans la colonne "Services hébergéables", je parle ici de nos services pour notre projet à savoir : résolveur, serveur web, soa, db, etc. Si un hébergeur n'est pas/plus capable de le faire, il se retrouve barré dans le tableau et finit dernier dans le classement.
 
 ### Présentation du choix et justification de la solution sélectionnée  
 
