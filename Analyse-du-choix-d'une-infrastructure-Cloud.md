@@ -146,14 +146,13 @@ Services|Type de Service|Documentation|Prix|Services hébergeables|Respect du d�
  ~~AZURE~~ |~~CaaS, IaaS~~|~~[LIEN URL](https://learn.microsoft.com/fr-fr/azure/virtual-machines/)~~|-|Non|~~Oui~~
  ~~AWS~~ |~~CaaS, IaaS~~|~~[LIEN URL](https://docs.aws.amazon.com)~~|-|Non|~~Oui~~
 
-
 ==> Remarque : Dans la colonne "Services hébergéables", je parle ici de nos services pour notre projet à savoir : résolveur, serveur web, soa, db, etc. Si un hébergeur n'est pas/plus capable de le faire, il se retrouve barré dans le tableau et finit dernier dans le classement.
 
 ### Présentation du choix et justification de la solution sélectionnée  
 
-Dans le cadre du projet et en tant qu'étudiants, nous avons opté pour partir sur une VM Azure. L'argument qui a pesé dans la balance étant le prix (gratuit pour un certain nombre d'heures). Nous sommes conscients que cette solution n'est pas la meilleure (notamment à cause du port 25 bloqué (merci Microsoft)) mais comme nous étions déjà à fond dessus jusqu'à maintenant, nous allons continuer à bosser dessus malgré ce souci. On aurait pu prendre OVH Cloud mais comme il ne propose pas de solution gratuite, on avait aucune envie d'investir de l'argent dedans. De plus, Azure répond à tous nos critères quoi qu'il arrive donc c'est une solution de départ abordable.
+Dans le cadre du projet et en tant qu'étudiants, nous avions opté pour partir sur une VM Azure. L'argument qui avait pesé dans la balance était le prix (gratuit pour un certain nombre d'heures). Nous avons appris en cours de route par d'autres groupes que l'implémentation du mail était très compliquée voir impossible pour l'envoi de mail depuis la vm à cause du port 25 bloqué par Microsoft (même cas chez AWS). Ces deux solutions ont du donc être abandonnées au profit d'un VPS de chez something.host, payant certes mais efficace.
 
-Pour une entreprise comme Woodytoys qui a les moyens financiers pour s'offrir la crème de la crème, une solution VPS OVH CLoud serait la plus adaptée. Ce n'est pas le numéro 1 de notre classement pour rien :).    
+Pour une entreprise comme Woodytoys qui a les moyens financiers pour s'offrir la crème de la crème, une solution VPS OVH CLoud ou SOMETHING.HOST serait aussi la plus adaptée. Ils ne sont pas en haut de notre classement pour rien :).    
 
 ## Synthèse de la solution finale et de son architecture : Description de l'ensemble et identification des éléments importants de l'infrastructure.
 
@@ -162,10 +161,7 @@ Pour une entreprise comme Woodytoys qui a les moyens financiers pour s'offrir la
 - Solution finale : Vous retrouvez la solution finale choisie en cliquant sur ce [lien](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Analyse-du-choix-d%27une-infrastructure-Cloud/_edit#présentation-du-choix-et-justification-de-la-solution-sélectionnée).
 
 - Éléments importants de l'infrastructure : 
-   - L'adresse ip publique de la VM Azure 
-   - La configuration des réseaux dans la VM (Intranet et partie publique)
-   - Les logs et journaux de la VM (troubleshooting et maintenance)
-   - La documentation (voir Partie Documentation)
+
 
 - Mise en place de l'infrastructure : voir la partie [documentation cloud](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/CLOUD#cloud).
 
