@@ -64,4 +64,4 @@ USER arthur
 
 ### User Public
 
-- Pour le user public, la configuration est à peu près pareille.
+- Pour le user public, la configuration est à peu près identique à celle des users de l'intranet.
