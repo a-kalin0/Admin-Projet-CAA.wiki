@@ -68,13 +68,13 @@ Pour la traduction en schéma réseau : [Cliquez ici](https://github.com/a-kalin
 
 - SOMETHING.HOST 
 
-intro
+Something.host est un site qui propose des vps ainsi que d'autres solutions d'hébergements adaptables à nos besoins.
 
    Prix :  Comme dit plus haut, le prix à payer varie selon les besoins du clients. Cela nous permettrait de payer pour une solution adaptée à nos besoins en termes de ressources dans le cadre du projet.
 
 ![image](https://github.com/a-kalin0/Admin-Projet-CAA/assets/114411228/8c28591d-699a-47fd-92d4-2cb8121dda4b)
 
-   Respect de l'environnement durable : 
+   Respect de l'environnement durable : Les VPS sont loués chez [Hetzner](https://www.hetzner.com/unternehmen/umweltschutz/), qui a un intérêt particulier pour le bien-être de la planète.
 
    Avis extérieurs : Voici un [avis](https://fr-be.trustpilot.com/review/something.host) du site TrustPilot.
 
