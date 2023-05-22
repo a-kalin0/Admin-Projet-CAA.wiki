@@ -54,6 +54,16 @@ Pour la traduction en schéma réseau : [Cliquez ici](https://github.com/a-kalin
    
 - Les serveurs privés virtuels (VPS) : 
 
+- SOMETHING.HOST 
+
+intro
+
+   Prix :
+
+   Respect de l'environnement durable : 
+
+   Avis extérieurs : 
+
 - OVH CLOUD
      
    Anciennement OVH, OVH CLOUD est une entreprise française qui s'est développé dans le cloud computing vers la fin des années 2010. La société dispose d'une large gamme de solutions d'hébergements cloud dont le prix peut varier selon les besoins du client.
@@ -92,7 +102,7 @@ Pour la traduction en schéma réseau : [Cliquez ici](https://github.com/a-kalin
 
 - Les autres solutions : 
 
-- ~~Microsoft Azure~~
+- ~~Microsoft Azure~~ (Okay au début ==> Inutile ensuite)
  
    Microsoft Azure est l'un des services cloud les plus populaires du marché mondial. Azure propose plusieurs solutions d'hébergement cloud. Cela peut aller de l'hébergement de machine virtuelles à de la création de conteneurs. Dans le cadre de notre projet, 4 solutions peuvent être intéressantes :  
 
@@ -109,7 +119,7 @@ Pour la traduction en schéma réseau : [Cliquez ici](https://github.com/a-kalin
 
    Problèmes découverts : Le port 25 d'une VM Azure est automatiquement bloqué et il est donc très compliqué de déployer le service de mail publique.  
 
-- ~~Amazon AWS~~
+- ~~Amazon AWS~~ (Okay au début ==> Inutile ensuite)
 
    Amazon Web Service est réputé pour être le plus gros hébergeur cloud du marché. Comme Azure, il propose plein de services cloud différents en fonction des besoins. Dans le cadre du projet, 2 solutions sont intéressantes : 
 
@@ -129,6 +139,7 @@ Pour la traduction en schéma réseau : [Cliquez ici](https://github.com/a-kalin
 
 Services|Type de Service|Documentation|Prix|Services hébergeables|Respect du développement durable
 --------|---------------|-------------|----|---------------------|--------------------------------
+ SOMETHING.HOST |VPS|[LIEN URL](https://help.ovhcloud.com/csm/fr-documentation?id=kb_home)|$|Oui|
  OVH |VPS|[LIEN URL](https://help.ovhcloud.com/csm/fr-documentation?id=kb_home)|$|Oui|Oui
  ~~AZURE~~ |~~CaaS, IaaS~~|~~[LIEN URL](https://learn.microsoft.com/fr-fr/azure/virtual-machines/)~~|-|Non|~~Oui~~
  ~~AWS~~ |~~CaaS, IaaS~~|~~[LIEN URL](https://docs.aws.amazon.com)~~|-|Non|~~Oui~~
