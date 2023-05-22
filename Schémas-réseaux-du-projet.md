@@ -31,5 +31,5 @@ Un volume a été place dans la même zone que la base de données. Ce volume es
 
 Un autre volume a aussi été placé en DMZ au niveau du serveur mail au cas où si celui-ci crashe, on ne perde pas les données liées au serveur car stockées dans le volume. 
 
-Enfin, les applications qui s'exécutent dans les conteneurs doit être accessibles depuis l'extérieur afin de leur permettre de communiquer avec d'autres applications et services, il est donc nécessaire d'exposer les ports de ces conteneurs. Toutefois, cette démarche doit être sécurisée, en limitant l'accès aux ports exposés uniquement aux utilisateurs autorisés.
+Enfin, les applications qui s'exécutent dans les conteneurs doit être accessibles depuis l'extérieur afin de leur permettre de communiquer avec d'autres applications et services, il est donc nécessaire d'exposer les ports de ces conteneurs. Toutefois, cette démarche doit être sécurisée, en limitant l'accès aux ports exposés uniquement aux utilisateurs autorisés. Les ports exposés sur Internet seront ceux du serveur web et du serveur mail.
 
