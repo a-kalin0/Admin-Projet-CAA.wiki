@@ -102,7 +102,7 @@ intro
 
 - Les autres solutions : 
 
-- ~~Microsoft Azure~~ (Okay au début ==> Inutile ensuite)
+- ~~Microsoft Azure~~ (Mail public impossible à faire)
  
    Microsoft Azure est l'un des services cloud les plus populaires du marché mondial. Azure propose plusieurs solutions d'hébergement cloud. Cela peut aller de l'hébergement de machine virtuelles à de la création de conteneurs. Dans le cadre de notre projet, 4 solutions peuvent être intéressantes :  
 
@@ -117,9 +117,9 @@ intro
 
    Avis extérieurs : Voici un [avis](https://www.logiciels.pro/logiciel-saas/microsoft-azure/) provenant de **[www.logiciel.pro](https://www.logiciels.pro)**.  
 
-   Problèmes découverts : Le port 25 d'une VM Azure est automatiquement bloqué et il est donc très compliqué de déployer le service de mail publique.  
+   Problèmes découverts : Le port 25 d'une VM Azure est automatiquement bloqué et il est donc très compliqué / impossible de déployer le service de mail publique.  
 
-- ~~Amazon AWS~~ (Okay au début ==> Inutile ensuite)
+- ~~Amazon AWS~~ (Mail public impossible à faire)
 
    Amazon Web Service est réputé pour être le plus gros hébergeur cloud du marché. Comme Azure, il propose plein de services cloud différents en fonction des besoins. Dans le cadre du projet, 2 solutions sont intéressantes : 
 
@@ -132,7 +132,7 @@ intro
 
    Avis extérieurs : Voici un [avis](https://www.logiciels.pro/logiciel-saas/aws-amazon-web-services/) provenant de **[www.logiciel.pro](https://www.logiciels.pro)**. 
 
-   Problèmes découverts : Le port 25 d'une VM AWS est automatiquement bloqué et il est donc très compliqué de déployer le service de mail publique.
+   Problèmes découverts : Le port 25 d'une VM AWS est automatiquement bloqué et il est donc très compliqué / impossible de déployer le service de mail publique.
 
 
 ### Classification des solutions identifiées en regard des critères, sur base d'éléments factuels référencés
