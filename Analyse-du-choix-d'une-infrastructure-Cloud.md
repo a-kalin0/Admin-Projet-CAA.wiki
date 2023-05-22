@@ -158,7 +158,7 @@ Pour une entreprise comme Woodytoys qui a les moyens financiers pour s'offrir la
 
 - Architecture : Vous retrouverez l'architecture de notre solution en cliquant sur ce [lien](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Analyse-du-choix-d'une-infrastructure-Cloud#justification-du-choix-posé).
 
-- Solution finale : Vous retrouvez la solution finale choisie en cliquant sur ce [lien](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Analyse-du-choix-d%27une-infrastructure-Cloud/_edit#présentation-du-choix-et-justification-de-la-solution-sélectionnée).
+- Solution finale : Vous retrouvez la solution finale choisie en cliquant sur ce [lien](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Analyse-du-choix-d'une-infrastructure-Cloud#présentation-du-choix-et-justification-de-la-solution-sélectionnée).
 
 - Éléments importants de l'infrastructure : 
 
