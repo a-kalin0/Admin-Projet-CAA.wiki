@@ -6,7 +6,25 @@ User 1 et User 2 sont nos deux conteneurs employés qui vont nous permettre de t
 
 - Voici à quoi ressemble la configuration du Dockerfile : 
 
-![image](https://user-images.githubusercontent.com/114411228/233777194-2baf1f75-38fb-41d7-8a26-65cd475a6809.png)
+```
+FROM ubuntu:latest
+MAINTAINER 2TL1-1
+
+RUN apt update -y
+RUN apt install net-tools -y
+RUN apt install nano -y
+RUN apt install iputils-ping -y
+RUN apt install traceroute -y
+RUN apt install dnsutils -y
+RUN apt install links -y
+RUN apt install tcpdump -y
+RUN apt install mutt -y
+
+RUN adduser arthur && echo "arthur:arthur" | chpasswd
+
+COPY .muttrc /home/arthur/.muttrc
+USER arthur
+```
 
 - Explication : 
 
