@@ -2,7 +2,25 @@
 
 ### Dockerfile
 
-![image](https://user-images.githubusercontent.com/114411228/234321705-89b7a234-4188-46ba-8df7-ea45dfb69a50.png) 
+```
+FROM ubuntu:latest
+
+MAINTAINER 2TL1-1
+
+RUN apt update
+RUN apt install dovecot-imapd dovecot-pop3d -y
+RUN apt install postfix -y
+
+COPY dovecot.conf /etc/dovecot/
+COPY main.cf /etc/postfix/
+
+RUN adduser arthur && echo "arthur:arthur" | chpasswd
+RUN adduser anthony && echo "anthony:anthony" | chpasswd
+
+EXPOSE 25 143 110
+
+CMD service postfix start && service dovecot start && tail -f /dev/null
+```
 
 Explication : 
 
@@ -20,7 +38,31 @@ Enfin, la commande CMD spécifie les commandes à exécuter lorsque le conteneur
 
 ### Dovecot.conf
 
-![image](https://user-images.githubusercontent.com/114411228/234321529-22442982-7c8d-4c78-80b9-00a3422d3bee.png)
+```
+protocols = pop3 imap
+#Utilisation des utilisateurs syst      mes et des shadow password
+passdb {
+  driver = shadow
+}
+userdb {
+  driver = passwd
+}
+
+#Dovecot doit faire partie du groupe mail pour avoir les permissions sur /var/m>
+mail_privileged_group = mail
+#Indiquer        dovecot o       sendmail stocke les mails et o       il peut c>
+mail_location = mbox:~/mail:INBOX=/var/mail/%u
+#Pas de ssl par facilit       dans le cadre du TP
+ssl=no
+disable_plaintext_auth = no
+#Configuration des logs : On veut un maximum d'information
+log_path=/var/log/dovecot.log
+auth_verbose = yes
+auth_verbose_passwords = yes
+auth_debug = yes
+auth_debug_passwords = yes
+mail_debug = yes
+```
 
 Explication :
 
@@ -33,7 +75,27 @@ Explication :
 
 ### Main.cf
 
-![image](https://user-images.githubusercontent.com/114411228/234321074-364a689b-234d-4073-b2ef-14aa1701b2c0.png)
+```
+# Define server identity
+myhostname = mail.woodytoys.lab
+mydomain = woodytoys.lab
+
+# Outgoing mail must use this as source address domain
+myorigin = $mydomain
+# Accepting local mail delivery for those destinations
+mydestination = $myhostname localhost.$mydomain localhost $mydomain
+
+smtpd_banner = $myhostname ESMTP $mail_name
+
+# Network from which we accept smtp connexions
+mynetworks = 172.20.1.0/24 127.0.0.0/8 [::1]/128
+smtpd_relay_restrictions = permit_mynetworks, reject
+
+#Log configuration
+maillog_file=/var/log/postfix.log
+#debug_peer_list = woodytoys.lab
+#debug_peer_level = 5
+```
 
 Explication : 
 
