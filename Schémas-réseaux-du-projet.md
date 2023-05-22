@@ -29,5 +29,7 @@ Nous avons réparti les différents services en fonction de leur emplacement dan
 
 Un volume a été place dans la même zone que la base de données. Ce volume est utilisé pour stocker les fichiers de données ainsi que les fichiers journaux, lesquels permettent de conserver les informations de façon permanente tout en préservant la cohérence et l'intégrité des données en cas de dysfonctionnement ou d'erreur système.
 
+Un autre volume a aussi été placé en DMZ au niveau du serveur mail au cas où si celui-ci crashe, on ne perde pas les données liées au serveur car stockées dans le volume. 
+
 Enfin, les applications qui s'exécutent dans les conteneurs doit être accessibles depuis l'extérieur afin de leur permettre de communiquer avec d'autres applications et services, il est donc nécessaire d'exposer les ports de ces conteneurs. Toutefois, cette démarche doit être sécurisée, en limitant l'accès aux ports exposés uniquement aux utilisateurs autorisés.
 
