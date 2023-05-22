@@ -170,6 +170,7 @@ Pour une entreprise comme Woodytoys qui a les moyens financiers pour s'offrir la
     - Des utilisateurs doivent être créés pour les administrateurs pour éviter l'utilisation de "root". Les administateurs ont l'accès à "sudo";
     - Une liaison avec le répertoire GitHub doit être effectuée afin de pouvoir facilement récupérer les mises à jour.
 
+     ==> Ce sont des configurations faciles à faire et acquises normalement depuis le 2e TP du cours.
 
 - Mise en place de l'infrastructure : voir la partie [documentation cloud](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/CLOUD#cloud).
 
