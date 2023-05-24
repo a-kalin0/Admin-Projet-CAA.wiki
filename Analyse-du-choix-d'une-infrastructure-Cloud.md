@@ -1,6 +1,8 @@
 # Étudiant : Arthur Kalinowska
 # Groupe : 2TL1 - 1
 
+***
+
 ## Identification des besoins fonctionnels pour l'hébergement des containers [0][1][2][3][4]
 
 - Le service Cloud doit pouvoir héberger les conteneurs des différents services. 
@@ -10,6 +12,8 @@
    * Une partie privée accessible uniquement aux employés de l'entreprise Woodytoys.
    * Une partie publique accessible aux employés et au public.
 
+***
+
 ## Identification des besoins techniques découlant de l'étape précédente [0][1][2][3][4]
 
 1. Hébergement de conteneurs : Besoin d'une infrastructure cloud compatible avec des technologies de conteneurisation telles que Docker. Cela peut se faire via une architecture de type CaaS (Containers as a Service) ou des VPS (Virtual Private Server).  
@@ -17,6 +21,7 @@
 3. Flexibilité et sécurité : Besoin d'une infrastructure cloud avec une haute sécurité et facilitant la migration de données. 
 4. Division de l'infrastructure en deux parties : public et privé. Cela peut se faire via l'utilisation d'un cloud hybride, qui se trouve entre le cloud privé et le cloud public.
 
+***
 
 ## Identification des choix architecturaux à poser : [7][8][9][12]
 
@@ -30,13 +35,19 @@
 
 - PaaS - Platform as a Service : Le PaaS est une plateforme qu'un fournisseur propose à ses clients via Internet. Elle permet l'hébergement d'applications web. Dans notre cas, c'est surement la solution la moins adaptée pour le projet comparée aux CaaS et IaaS. 
 
+***
+
 ### Justification du choix posé  
 
 - La solution offrant le plus de flexibilité serait le CaaS vu qu'on travaille avec des conteneurs via Docker et que par conséquent c'est d'office la solution la plus adaptée. « Le CaaS aide surtout les développeurs à créer des applications conteneurisées plus sécurisées et évolutives. Les utilisateurs peuvent acheter uniquement les ressources nécessaires (capacités de planification, équilibrage de charge, etc.), et ainsi économiser et gagner en efficacité. » [11] 
+
+***
     
 ### Traduction du choix d'architecture en schéma réseau  
      
 Pour la traduction en schéma réseau : [Cliquez ici](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Schémas-réseaux-du-projet#schéma-infrastructure-cloud-et-conteneurisation)
+
+***
 
 ## Choix des solutions d'hébergement
 ### Détermination des critères de choix en regard des besoins 
@@ -49,6 +60,7 @@ Pour la traduction en schéma réseau : [Cliquez ici](https://github.com/a-kalin
 
 - Enfin, si possible, j'aimerai héberger mes services sur une infrastructure qui tient ses engagements vis-à-vis du développement durable. C'est un point qui est très important pour moi et je suis conscient que le monde n'est pas parfait et qu'il n'existe pas d'infrastructures non polluante actuellement... Mais au moins avoir un hébergement sur une infrastructure un minimum responsable.
 
+***
 
 ### Identification des solutions possibles [6][10][13][14][15][16]
    
@@ -136,13 +148,14 @@ Pour la traduction en schéma réseau : [Cliquez ici](https://github.com/a-kalin
 
    Problèmes découverts : Le port 25 d'une VM AWS est automatiquement bloqué et il est donc très compliqué / impossible de déployer le service de mail publique.
 
+***
 
 ### Classification des solutions identifiées en regard des critères, sur base d'éléments factuels référencés
 
 Services|Type de Service|Documentation|Prix|Services hébergeables|Respect du développement durable
 --------|---------------|-------------|----|---------------------|--------------------------------
- SOMETHING.HOST |VPS|[LIEN URL](https://kb.something.host/en/category/virtual-private-servers-z8nsra/)|$|Oui|
  OVH |VPS|[LIEN URL](https://help.ovhcloud.com/csm/fr-documentation?id=kb_home)|$|Oui|Oui
+ SOMETHING.HOST |VPS|[LIEN URL](https://kb.something.host/en/category/virtual-private-servers-z8nsra/)|$|Oui|
  IONOS |VPS|[LIEN URL](https://www.ionos.fr/documentation)|$$$|Oui|Oui
  HOSTINGER |VPS|[LIEN URL](https://www.hostinger.fr/tutoriels/)|$$|Oui|Non
  ~~AZURE~~ |~~CaaS, IaaS~~|~~[LIEN URL](https://learn.microsoft.com/fr-fr/azure/virtual-machines/)~~|-|Non|~~Oui~~
@@ -150,11 +163,15 @@ Services|Type de Service|Documentation|Prix|Services hébergeables|Respect du d�
 
 ==> Remarque : Dans la colonne "Services hébergéables", je parle ici de nos services pour notre projet à savoir : résolveur, serveur web, soa, db, etc. Si un hébergeur n'est pas/plus capable de le faire, il se retrouve barré dans le tableau et finit dernier dans le classement.
 
+***
+
 ### Présentation du choix et justification de la solution sélectionnée  
 
-Dans le cadre du projet et en tant qu'étudiants, nous avions opté pour partir sur une VM Azure. L'argument qui avait pesé dans la balance était le prix (gratuit pour un certain nombre d'heures). Nous avons appris en cours de route par d'autres groupes que l'implémentation du mail était très compliquée voir impossible pour l'envoi de mail depuis la vm à cause du port 25 bloqué par Microsoft (même cas chez AWS). Ces deux solutions ont du donc être abandonnées au profit d'un VPS de chez something.host, payant certes mais efficace. Nous avons pris la solution VPS à 7,99€/mois afin de pouvoir héberger notre projet Woodytoys dessus.
+Dans le cadre du projet et en tant qu'étudiants, nous avions opté pour partir sur une VM Azure. L'argument qui avait pesé dans la balance était le prix (gratuit pour un certain nombre d'heures). Nous avons appris en cours de route par d'autres groupes que l'implémentation du mail était très compliquée voir impossible pour l'envoi de mail depuis la vm à cause du port 25 bloqué par Microsoft (même cas chez AWS). Ces deux solutions ont du donc être abandonnées au profit d'un VPS de chez OVH Cloud, payant certes mais efficace. Nous avons pris la solution VPS à 5,80€/mois afin de pouvoir héberger notre projet Woodytoys dessus.
 
 Pour une entreprise comme Woodytoys qui a les moyens financiers pour s'offrir la crème de la crème, une solution VPS OVH CLoud ou SOMETHING.HOST serait aussi la plus adaptée. Ils ne sont pas en haut de notre classement pour rien :).    
+
+***
 
 ## Synthèse de la solution finale et de son architecture : Description de l'ensemble et identification des éléments importants de l'infrastructure.
 
@@ -173,6 +190,8 @@ Pour une entreprise comme Woodytoys qui a les moyens financiers pour s'offrir la
      ==> Ce sont des configurations faciles à faire et acquises normalement depuis le 2e TP du cours.
 
 - Mise en place de l'infrastructure : voir la partie [documentation cloud](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/CLOUD#cloud).
+
+***
 
 ## Bibliographie 
 
