@@ -10,8 +10,8 @@
 
 ## Liens 
 
-- [Documentation USER PUBLIQUE](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/USERS) 
-- [Documentation SOA PUBLIQUE](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/DNS) 
-- [Documentation WEB PUBLIQUE](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/WEB) 
-- [Documentation MAIL PUBLIQUE](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/MAIL) 
+- [Documentation USER PUBLIQUE](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/USER-PUBLIQUE) 
+- [Documentation SOA PUBLIQUE](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/DNS-PUBLIQUE) 
+- [Documentation WEB PUBLIQUE](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/WEB-PUBLIQUE) 
+- [Documentation MAIL PUBLIQUE](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/MAIL-PUBLIQUE) 
 - [Documentation CLOUD](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/CLOUD) 
