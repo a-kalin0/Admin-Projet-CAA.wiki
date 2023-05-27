@@ -90,7 +90,7 @@ Enfin, le script ferme la connexion à la base de données.
 
 ### Lancement du conteneur
 
-- CLIQUEZ [ICI](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/USERS#lancement-du-conteneur)
+Voir : [DOCKER-COMPOSE](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/DOCKER-COMPOSE)
 
 ### Test de fonctionnement
 
@@ -172,7 +172,7 @@ Ce fichier .sql nous permet de tester le service web en créant une base de donn
 
 ### Lancement du conteneur
 
-- CLIQUEZ [ICI](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/USERS#lancement-du-conteneur)
+Voir : [DOCKER-COMPOSE](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/DOCKER-COMPOSE)
 
 ### Test de fonctionnement
 
