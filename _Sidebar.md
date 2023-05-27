@@ -8,7 +8,7 @@
 ## [Schémas](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Schémas-réseaux-du-projet) 
    - []
    - []
-## [Documentation et Maintenance Intranet](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Documentation)
+## [Documentation et Maintenance Intranet](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Documentation-Intranet)
    - [USERS](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/USERS#user-1-et-2)
    - [RESOLVER](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/DNS#resolver)
    - [SOA](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/DNS#soa)
@@ -16,7 +16,7 @@
    - [DB](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/WEB#db)
    - [MAIL](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/MAIL#mail)
    - [CLOUD](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/CLOUD#cloud)
-## [Documentation et Maintenance Publique](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Documentation)
+## [Documentation et Maintenance Publique](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Documentation-Publique)
    - [USER PUBLIQUE]()
    - [SOA PUBLIQUE]()
    - [WEB PUBLIQUE]()
