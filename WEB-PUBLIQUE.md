@@ -60,3 +60,7 @@ COPY ./b2b /var/www/html/b2b
 ```
 
 - Les fichiers site_vitrine et b2b sont littéralement le site affiché par le serveur web interne avec index.html pour le site_vitrine et index.php pour le site b2b.
+
+### Lancement du conteneur 
+
+Voir : [DOCKER-COMPOSE](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/DOCKER-COMPOSE)
