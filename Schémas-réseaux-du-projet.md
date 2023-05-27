@@ -19,7 +19,7 @@ Pour le schéma réseau de Woodytoys, nous sommes partis sur les choix suivants 
 
 ## Schéma Infrastructure Cloud et Conteneurisation
 
-![image](https://github.com/a-kalin0/Admin-Projet-CAA/assets/114411228/fdd370d2-281c-4cdf-bb5b-eec99ee3fbcb)
+![image](https://github.com/a-kalin0/Admin-Projet-CAA/assets/114411228/3aacc76f-c406-4634-8ef0-227eed3d8dd6)
 
 - Auteurs des deux schémas : Arthur Kalinowska et Anthony Iv.
 
