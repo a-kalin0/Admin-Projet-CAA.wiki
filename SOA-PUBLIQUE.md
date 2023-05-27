@@ -20,3 +20,9 @@ ns             IN     A       172.174.249.238
 www            IN     A       172.174.249.238
 b2b            IN     A       172.174.249.238
 ```
+
+## Lancement du conteneur 
+
+Voir : [DOCKER-COMPOSE](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/DOCKER-COMPOSE)
+
+## Erreurs fréquentes 
