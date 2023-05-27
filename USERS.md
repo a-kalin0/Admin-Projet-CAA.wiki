@@ -1,6 +1,6 @@
 ## USER 1 et 2
 
-User 1 et User 2 sont nos deux conteneurs employés qui vont nous permettre de tester les différents services et ainsi s'assurer que ceux ci fonctionnent correctement. 
+User 1 et User 2 sont nos deux conteneurs employés qui vont nous permettre de tester les différents services et ainsi s'assurer que ceux ci fonctionnent correctement. Ils ont composés de deux fichiers : Dockerfile et .muttrc.
 
 ### Dockerfile
 
@@ -34,11 +34,28 @@ USER arthur
    - ENTRYPOINT : Elle spécifie une commande qui sera exécutée lorsque le conteneur sera lancé. Ici, tail est défini comme commande d'entrée.
    - CMD : Ici, l'argument -f /dev/null est utilisé pour garder le conteneur actif sans rien faire.
 
+### .muttrc
+
+Voici à quoi ressemble la configuration de notre fichier .muttrc
+
+```
+set from="arthur@woodytoys.lab"
+set ssl_starttls=no
+set ssl_force_tls=no
+set smtp_url = "smtp://mail.woodytoys.lab:25"
+# Imap settings
+set spoolfile="imap://arthur@mail.woodytoys.lab/"
+set imap_user = "arthur@woodytoys.lab"
+set imap_pass = "arthur"
+set folder = "imap://arthur@mail.woodytoys.lab/"
+set editor = "nano"
+```
+
 ### Lancement du conteneur
 
 - Étapes 
 
-1. Construire l'image : <docker build -t "userX">
+1. Construire l'image : <docker build -t "userX" .>
 
 2. Construire le conteneur : <docker run -d --name userX userX>
 
