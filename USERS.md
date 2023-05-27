@@ -61,7 +61,3 @@ USER arthur
 - Via la commande "ifconfig" : 
 
 ![image](https://github.com/a-kalin0/Admin-Projet-CAA/assets/114411228/b3b10153-3434-4da8-8c81-d06248e863d8)
-
-### User Publique
-
-- Pour le user public, la configuration est à peu près identique à celle des users de l'intranet.
