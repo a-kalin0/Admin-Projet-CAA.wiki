@@ -93,7 +93,7 @@ Chaque zone est ensuite suivie de son propre fichier de données DNS, qui contie
 
 ### Lancement du conteneur
 
-- CLIQUEZ [ICI](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/USERS#lancement-du-conteneur)
+Voir : [DOCKER-COMPOSE](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/DOCKER-COMPOSE)
 
 ### Test de fonctionnement
 
@@ -244,7 +244,7 @@ $TTL 86400
 
 ### Lancement du conteneur
 
-- CLIQUEZ [ICI](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/USERS#lancement-du-conteneur)
+Voir : [DOCKER-COMPOSE](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/DOCKER-COMPOSE)
 
 ### Test de fonctionnement
 
