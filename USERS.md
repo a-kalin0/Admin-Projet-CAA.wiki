@@ -26,13 +26,15 @@ COPY .muttrc /home/arthur/.muttrc
 USER arthur
 ```
 
-- Explication : 
+- Explications : 
 
    - FROM : Elle spécifie l'image de base à partir de laquelle la nouvelle image sera créée. Dans notre cas, l'image ubuntu:latest est utilisée en tant que base pour créer une nouvelle image
    - MAINTAINER : Elle permet de définir le nom et l'adresse e-mail du mainteneur de l'image Docker. Dans ce cas, "2TL1-1" est le nom du mainteneur.
-   - RUN apt : Installation de plusieurs outils tels que « net-tools », « nano », « iputils-ping », « traceroute », « dnsutils », « links », « tcpdump » et « mutt ».
+   - RUN apt : Installation de plusieurs outils tels que « net-tools », « nano », « iputils-ping », « traceroute », « dnsutils », « links », « tcpdump » et « mutt ». Ajout du user mail.
    - ENTRYPOINT : Elle spécifie une commande qui sera exécutée lorsque le conteneur sera lancé. Ici, tail est défini comme commande d'entrée.
    - CMD : Ici, l'argument -f /dev/null est utilisé pour garder le conteneur actif sans rien faire.
+   - COPY : Copier le fichier .muttrc à l'endroit dédié pour pouvoir se connecter à mutt.
+   - USER : permet de passer en super utilisateur.
 
 ### .muttrc
 
@@ -50,6 +52,11 @@ set imap_pass = "arthur"
 set folder = "imap://arthur@mail.woodytoys.lab/"
 set editor = "nano"
 ```
+
+- Explications : 
+
+   - Le fichier .muttrc permet la création d'un user mail avec son compte et son mot de passse via les paramètres SMTP et IMAP. On peut éditer ce fichier via la commande nano  
+
 
 ### Lancement du conteneur
 
