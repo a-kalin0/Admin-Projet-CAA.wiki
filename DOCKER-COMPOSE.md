@@ -10,9 +10,9 @@
 
 Étant donné que nous utilisons un docker-compose, toutes les étapes de construction et de lancement sont largement simplifiées. Du coup ça donne ; 
 
-1. Construire le docker-compose : <docker-compose build>
+1. Construire le docker-compose : docker-compose build
 
-2. Lancer le docker-compose : <docker-compose up -d>
+2. Lancer le docker-compose : docker-compose up -d
 
 3. Vérification : Docker Desktop
 
