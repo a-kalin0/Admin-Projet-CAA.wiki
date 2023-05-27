@@ -2,7 +2,7 @@
 
 ### Prérequis 
 
-- Avoir lu l'analyse de sécurité sur le mail pour bien comprendre les risques dans ce domaine.
+- Avoir lu l'[analyse de sécurité](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Analyse-de-sécurité-MAIL) sur le mail pour bien comprendre les risques dans ce domaine.
 
 ### Implémentation de DKIM/SPF
 
