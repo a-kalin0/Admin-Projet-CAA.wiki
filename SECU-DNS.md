@@ -2,7 +2,7 @@
 
 ### Prérequis 
 
-- Avoir lu l'analyse de sécurité portant sur la sécurité DNS pour bien comprendre les risques dans ce domaine. 
+- Avoir lu l'[analyse de sécurité](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Analyse-de-sécurité-DNS) portant sur la sécurité DNS pour bien comprendre les risques dans ce domaine. 
 
 ### Implémentation du DNSSEC
 
