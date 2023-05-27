@@ -6,7 +6,7 @@
 - Avoir compris la matière du premier quadri du cours d'Admin I.
 - Avoir fais et compris les 2 premiers TPS du cours d'Admin II.
 - Avoir finalisé la partie intranet.
-- Avoir fais la délégation DNS.
+- Avoir fait la délégation DNS.
 
 ## Liens 
 
