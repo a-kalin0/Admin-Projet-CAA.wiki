@@ -91,7 +91,7 @@ zone "l1-1.ephec-ti.be" IN {
 
 ***
 
-Explication : Nous avons rajouté la zone l1-1.ephec-ti.be pour configurer tous les services de la zone publique à savoir le serveur web et le serveur mail externes. Sinon le fichier est assez similaire à celui du [SOA Interne](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/DNS#namedconf).
+- Explication : Nous avons rajouté la zone l1-1.ephec-ti.be pour configurer tous les services de la zone publique à savoir le serveur web et le serveur mail externes. Sinon le fichier est assez similaire à celui du [SOA Interne](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/DNS#namedconf).
 
 ### Woodytoys.public.forward
 
