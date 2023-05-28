@@ -34,7 +34,7 @@ USER arthur
    - ENTRYPOINT : Elle spécifie une commande qui sera exécutée lorsque le conteneur sera lancé. Ici, tail est défini comme commande d'entrée.
    - CMD : Ici, l'argument -f /dev/null est utilisé pour garder le conteneur actif sans rien faire.
    - COPY : Copier le fichier .muttrc à l'endroit dédié pour pouvoir se connecter à mutt.
-   - USER : permet de passer en super utilisateur.
+   - USER : Configurer un user par défaut.
 
 ### .muttrc
 
