@@ -2,7 +2,7 @@
 
 Pour le cloud, nous somme partis sur un VPS d'OVH CLOUD. Il nous permet d'héberger notre partie intranet et publique.
 
-==> Image du VPS
+![image](https://github.com/a-kalin0/Admin-Projet-CAA/assets/114411228/1a3c6ee4-20be-48b3-a200-80331a255804)
 
 ***
 
@@ -53,4 +53,4 @@ Un envoi de mail avec mutt.
 
 ### Maintenance
 
-Pour la maintenance et le troubleshooting, il faut regarder les journaux et logs du VPS.
+Pour assurer une bonne maintenance du VPS, il est important de lire la [documentation officielle] du site pour bien prendre en main le serveur.
