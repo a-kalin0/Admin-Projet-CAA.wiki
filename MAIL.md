@@ -159,7 +159,7 @@ Si vous êtes sur docker desktop, les logs se trouvent dans un onglet dédié, v
 
 1. Problèmes d'envoi de mail ou de connexion à la boite mail 
 
-- Bien vérifier si les users sont ajoutés et si les fichiers .muttrc sont bien configurés
-- Analyser les logs du conteneurs mail 
-- Vérifier les liens de fichiers, les noms de fichiers, l'adressage IP et si les fichiers sont correctement écrits
+   - Bien vérifier si les users sont ajoutés et si les fichiers .muttrc sont bien configurés
+   - Analyser les logs du conteneurs mail 
+   - Vérifier les liens de fichiers, les noms de fichiers, l'adressage IP et si les fichiers sont correctement écrits
 
