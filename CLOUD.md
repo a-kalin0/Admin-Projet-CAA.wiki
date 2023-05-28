@@ -27,7 +27,7 @@ Pour la configuration des fichiers, nous avons repris les configurations des dif
 
 ### Test de fonctionnement
 
-On peut tester notre réseau au niveau de l'[intranet](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/CLOUD#intranet) et de la [partie public](). 
+On peut tester notre réseau au niveau de l'[intranet](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/CLOUD#intranet) et de la [partie public](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/CLOUD#partie-publique). 
 
 ### Intranet
 
