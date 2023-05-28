@@ -14,7 +14,7 @@
    - [SOA](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/DNS#soa)
    - [WEB](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/WEB#web)
    - [DB](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/WEB#db)
-   - [MAIL - AMELIORER](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/MAIL#mail)
+   - [MAIL](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/MAIL#mail)
    - [CLOUD - AMELIORER](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/CLOUD#cloud)
    - [DOCKER-COMPOSE](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/DOCKER-COMPOSE)
 ## [Documentation et Maintenance Publique](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Documentation-Publique)
