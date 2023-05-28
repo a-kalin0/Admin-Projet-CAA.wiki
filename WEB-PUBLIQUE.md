@@ -2,6 +2,8 @@
 
 Notre conteneur pour le web publique contient les fichiers de configuration suivants : [Dockerfile](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/WEB-PUBLIQUE#dockerfile), [apache2.conf](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/WEB-PUBLIQUE#apache2conf), [b2b.conf](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/WEB-PUBLIQUE#b2bconf), [index.html](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/WEB-PUBLIQUE#indexhtml) et [index.php](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/WEB-PUBLIQUE#indexphp). 
 
+***
+
 ### Dockerfile  
 
 ```
@@ -34,6 +36,7 @@ COPY . /var/www/html
 COPY ./site_vitrine /var/www/html/site_vitrine
 COPY ./b2b /var/www/html/b2b
 ```
+***
 
 ### b2b.conf
 
@@ -47,6 +50,8 @@ COPY ./b2b /var/www/html/b2b
 </VirtualHost>
 ```
 
+***
+
 ### apache2.conf 
 
 ```
@@ -58,6 +63,8 @@ COPY ./b2b /var/www/html/b2b
     CustomLog ${APACHE_LOG_DIR}/access.log combined
 </VirtualHost>
 ```
+
+***
 
 ### index.html 
 
@@ -75,6 +82,8 @@ COPY ./b2b /var/www/html/b2b
 </body>
 </html>
 ```
+
+***
 
 ### index.php
 
@@ -114,10 +123,13 @@ if ($result->num_rows > 0) {
 $conn->close();
 ?>
 ```
+***
 
 ### Lancement du conteneur 
 
 Voir : [DOCKER-COMPOSE](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/DOCKER-COMPOSE)
+
+***
 
 ### Test de fonctionnement
 
@@ -128,6 +140,8 @@ Voir : [DOCKER-COMPOSE](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/DOCKER
 - Affichage de la page "b2b.li-1.ephec-ti.be"
 
 ==> Image
+
+***
 
 ## Maintenance WEB
 
