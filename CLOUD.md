@@ -15,6 +15,8 @@ ssh ubuntu@193.70.112.34
 <mot de passe>
 ```
 
+![image](https://github.com/a-kalin0/Admin-Projet-CAA/assets/114411228/9ba4cab1-314d-4a0c-be72-87d152dab39b)
+
 ***
 
 ### Configuration des fichiers 
