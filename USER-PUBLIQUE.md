@@ -58,7 +58,9 @@ set folder = "imap://contact@mail.l1-1.ephec-ti.be/"
 set editor = "nano"
 ```
 
+- Explications : 
 
+   - Le fichier .muttrc permet la création d'un user mail avec son compte et son mot de passse via les paramètres SMTP et IMAP. On peut éditer ce fichier via la commande nano  
 
 ### Lancement du conteneur
 
@@ -68,4 +70,5 @@ Voir : [DOCKER-COMPOSE](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/DOCKER
 
 - Via la commande "ifconfig" : 
 
-![image](https://github.com/a-kalin0/Admin-Projet-CAA/assets/114411228/b3b10153-3434-4da8-8c81-d06248e863d8)
+![image](https://github.com/a-kalin0/Admin-Projet-CAA/assets/114411228/05d7a7be-444c-49b2-a98a-22c872800aba)
+
