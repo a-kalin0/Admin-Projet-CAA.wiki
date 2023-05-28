@@ -49,6 +49,10 @@ Un envoi de mail avec mutt.
 
 ### Partie Publique
 
+- Test du [web publique](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/WEB-PUBLIQUE#test-de-fonctionnement)
+
+- Test du [mail publique](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/MAIL-PUBLIQUE#test-de-fonctionnement) 
+
 ***
 
 ### Maintenance
