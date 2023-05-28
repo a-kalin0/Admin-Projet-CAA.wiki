@@ -31,27 +31,62 @@ CMD ["mkdir", "-p", "/var/log/named/"]
 CMD ["named"]
 ```
 
+- Explication : voir [Dockerfile SOA Interne](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/DNS#dockerfile-1)
+
 ***
 
 ### Named.conf
 
 ```
-$ORIGIN l1-1.ephec-ti.be.
-$TTL 86400
-@     IN     SOA    ns.l1-1.ephec-ti.be.     hostmaster.l1-1.ephec-ti.be. (
-                    2001062501 ; serial
-                    21600      ; refresh after 6 hours
-                    3600       ; retry after 1 hour
-                    604800     ; expire after 1 week
-                    86400 )    ; minimum TTL of 1 day
+options {
+        directory "/var/cache/bind";
 
-      IN     NS     ns.l1-1.ephec-ti.be.
+        # Activer DNSSEC
+        #dnssec-enable yes;
+        #dnssec-validation auto;
+        #auth-nxdomain no; # RFC1035
 
-      IN     MX     10    mail.l1-1.ephec-ti.be.
+        allow-query {
+                any;
+        };
 
-ns             IN     A       172.174.249.238
-www            IN     A       172.174.249.238
-b2b            IN     A       172.174.249.238
+        allow-recursion {
+                none;
+        };
+        recursion no;
+
+        // Configure the IPs to listen on here.
+        listen-on port 53 { any; };
+        listen-on-v6 { none; };
+
+        pid-file "/var/run/named/named.pid";
+        allow-transfer { none;};
+};
+
+zone "." IN {
+        type hint;
+        file "/usr/share/dns/root.hints";
+};
+
+zone "localhost" IN {
+        type master;
+        file "db.local";
+        allow-update { none; };
+        notify no;
+};
+zone "127.in-addr.arpa" IN {
+        type master;
+        file "db.127";
+	allow-update { none; };
+        notify no;
+};
+
+zone "l1-1.ephec-ti.be" IN {
+    type master;
+        file "/etc/bind/woodytoys.public.forward";
+        allow-update { none; };
+    notify no;
+};
 ```
 
 ***
@@ -101,9 +136,7 @@ Voir : [DOCKER-COMPOSE](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/DOCKER
 
 ### Maintenance SOA 
 
-## Maintenance DNS
-
-Voici un petit guide de maintenance pour le DNS.
+Voici un petit guide de maintenance pour le SOA public qui ressemble à peu près à celle sur le DNS.
 
 ***
 
