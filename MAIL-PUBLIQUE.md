@@ -108,6 +108,8 @@ Voir : [DOCKER-COMPOSE](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/DOCKER
 
 ![image](https://github.com/a-kalin0/Admin-Projet-CAA/assets/114411228/949873c8-81a7-41a8-83a3-872f1665392c)
 
+   - Envoyer un mail de l'extérieur vers le vps : 
+
 ***
 
 ## Maintenance MAIL
