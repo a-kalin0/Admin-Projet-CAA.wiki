@@ -36,6 +36,9 @@ COPY . /var/www/html
 COPY ./site_vitrine /var/www/html/site_vitrine
 COPY ./b2b /var/www/html/b2b
 ```
+
+- Le dockerfile est assez similaire au dockerfile du [serveur web interne](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/WEB#dockerfile) avec en plus l'installation des outils de test de base et le lancement des fichiers de configuration des sites vitrine et b2b.
+
 ***
 
 ### b2b.conf
@@ -83,6 +86,8 @@ COPY ./b2b /var/www/html/b2b
 </html>
 ```
 
+- Similaire au fichier index.html du serveur web interne.
+
 ***
 
 ### index.php
@@ -123,6 +128,8 @@ if ($result->num_rows > 0) {
 $conn->close();
 ?>
 ```
+
+- Similaire au fichier test.sql de la DB interne.
 ***
 
 ### Lancement du conteneur 
