@@ -1,8 +1,8 @@
 ## Web Publique
 
-- Pour le web publique, nous avons du configurer du virtual hosting et donc les configurations ont du être adaptées. 
+Notre conteneur pour le web publique contient les fichiers de configuration suivants : [Dockerfile](), [apache2.conf](), [b2b.conf](), [index.html]() et [index.php]() . 
 
-- Dockerfile : 
+### Dockerfile : 
 
 ```
 FROM php:7.4-apache
@@ -35,7 +35,7 @@ COPY ./site_vitrine /var/www/html/site_vitrine
 COPY ./b2b /var/www/html/b2b
 ```
 
-- b2b.conf
+### b2b.conf
 
 ```
 <VirtualHost *:80>
@@ -47,7 +47,7 @@ COPY ./b2b /var/www/html/b2b
 </VirtualHost>
 ```
 
-- apache2.conf 
+### apache2.conf 
 
 ```
 <VirtualHost *:80>
@@ -59,8 +59,14 @@ COPY ./b2b /var/www/html/b2b
 </VirtualHost>
 ```
 
-- Les fichiers site_vitrine et b2b sont littéralement le site affiché par le serveur web interne avec index.html pour le site_vitrine et index.php pour le site b2b.
+### index.html 
+
+### index.php
 
 ### Lancement du conteneur 
 
 Voir : [DOCKER-COMPOSE](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/DOCKER-COMPOSE)
+
+### Test de fonctionnement
+
+### Maintenance Web
