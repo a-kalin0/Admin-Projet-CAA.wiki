@@ -17,3 +17,7 @@
 ### Mesures de sécurité implémentées par nous 
 
 - [Configuration du network firewall de notre VPS](https://help.ovhcloud.com/csm/fr-dedicated-servers-firewall-network?id=kb_article_view&sysparm_article=KB0043455)
+   
+   - Blablabla
+     
+   ==> Image firewall
