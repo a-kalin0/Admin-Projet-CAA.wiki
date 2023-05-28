@@ -31,22 +31,22 @@ On peut tester notre réseaux :
 
 Le web et la base de données avec la commande : ```links "http://www.woodytoys.lab/index.php"```.
 
-==> Image
+![image](https://github.com/a-kalin0/Admin-Projet-CAA/assets/114411228/a49618a2-f04b-47f9-8105-e48891cb1d5e)
 
 Un ping vers une zone interne avec : ```ping www.woodytoys.lab```.
 
-==> Image 
+![image](https://github.com/a-kalin0/Admin-Projet-CAA/assets/114411228/5e20001d-4d22-4b00-b1a1-384d767c1baa)
 
 Un dig de cette zone avec : ```dig @172.20.1.2 www.woodytoys.lab```.
 
-==> Image
+![image](https://github.com/a-kalin0/Admin-Projet-CAA/assets/114411228/2c300dd7-79f9-4570-8095-03635e273900)
 
 Un envoi de mail avec mutt.
 
-==> Image
+![image](https://github.com/a-kalin0/Admin-Projet-CAA/assets/114411228/7003e810-6541-4c39-b6fa-c282647d6613)
 
 ***
 
 ### Maintenance
 
-Pour la maintenance et le troubleshooting, il faut regarder les journaux et logs de la VM AZURE.
+Pour la maintenance et le troubleshooting, il faut regarder les journaux et logs du VPS.
