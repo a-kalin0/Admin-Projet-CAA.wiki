@@ -1,5 +1,9 @@
 ## Web
 
+Notre conteneur web va permettre à nos Users de pouvoir aller sur un site web créé par nous. Le conteneur est composé de 3 fichiers : [Dockerfile](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/WEB#dockerfile), [apache2.conf](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/WEB#apache2) et [index.php](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/WEB#indexphp).
+
+***
+
 ### Dockerfile
 
 ```
@@ -16,7 +20,9 @@ Explication :
 
 Ce Dockerfile crée une image Docker contenant une installation de PHP 8.0 avec Apache, qui sert une page web à partir du fichier "index.php". L'image expose le port 80 et est configurée pour exécuter Apache en mode "foreground" lorsqu'elle est utilisée pour lancer un conteneur Docker.
 
-### Apache2
+***
+
+### Apache2.conf
 
 ```
 Listen 80
@@ -34,6 +40,8 @@ LogLevel debug
 Explication :
 
 Notre fichier "apache2.conf" est utilisé pour configurer le serveur Apache en spécifiant le port d'écoute, le nom de domaine, les fichiers de configuration des modules, les emplacements des fichiers journaux d'erreur et d'accès, et le niveau de verbosité des messages dans le fichier journal d'erreur.
+
+***
 
 ### Index.php
 
@@ -88,9 +96,13 @@ Si la requête ne retourne aucun résultat, le script affiche un message indiqua
 
 Enfin, le script ferme la connexion à la base de données.
 
+***
+
 ### Lancement du conteneur
 
 Voir : [DOCKER-COMPOSE](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/DOCKER-COMPOSE)
+
+***
 
 ### Test de fonctionnement
 
@@ -98,7 +110,13 @@ Voir : [DOCKER-COMPOSE](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/DOCKER
 
 ![image](https://user-images.githubusercontent.com/114412816/234323313-4afae500-c452-42b4-ba77-6cd0ce224016.png)
 
+***
+
 ## DB
+
+Notre conteneur DB va nous permettre d'afficher un site web dynamique. Les fichiers de configuration de ce conteneur sont les suivants : [Dockerfile](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/WEB#dockerfile-1)et [test.sql](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/WEB#testsql).
+
+***
 
 ### Dockerfile
 
@@ -133,6 +151,8 @@ EXPOSE 3306
 Explication : 
 
 ce Dockerfile crée une image Docker de la base de données MySQL, crée une base de données vide et charge un script SQL au démarrage pour la remplir avec des données initiales.
+
+***
 
 ### Test.sql
 
@@ -170,9 +190,13 @@ Explication :
 
 Ce fichier .sql nous permet de tester le service web en créant une base de données. Si le service web fonctionne on devrait retrouvé les données qu'on a insérer dans notre table sur la page 'http://www.woodytoys.lab/index.php'
 
+***
+
 ### Lancement du conteneur
 
 Voir : [DOCKER-COMPOSE](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/DOCKER-COMPOSE)
+
+***
 
 ### Test de fonctionnement
 
@@ -192,12 +216,20 @@ SELECT * FROM <table>;
 
 ![image](https://user-images.githubusercontent.com/114412816/234326510-f4105072-6d8a-44ce-b736-5d2d06998497.png)  
 
+***
+
 ## Maintenance WEB
+
+Voici un petit guide de maintenance sur la partie web de notre intranet.
+
+***
 
 - Ajout / Modification / Suppression d'un site web
 
    - Créer un fichier HTML ou PHP, modifier ou supprimer le fichier actuellement utilisé 
    - Modifier le Dockerfile en fonction des modifications, notamment les liens vers les fichiers 
+
+***
 
 - Troubleshooting
 
@@ -205,12 +237,16 @@ Les logs de apache se trouvent généralement dans /var/log/apache2/access.log.
 Utilisez des commandes comme grep, tail, ou less pour consulter et rechercher des erreurs spécifiques dans les logs.
 Si vous êtes sur docker desktop, les logs se trouvent dans un onglet dédié, vous pouvez voir les logs et les éventuelles erreurs pour chaque conteneurs
 
+***
+
 - Mises à jour
 
    - Connectez-vous au serveur via SSH.
    - Mettez à jour la liste des paquets disponibles : sudo apt-get update.
    - Mettez à jour Apache2 spécifiquement : sudo apt-get install --only-upgrade apache2.
    - Redémarrez le service Apache pour appliquer les changements : sudo systemctl restart apache2.service ou sudo service apache2 restart
+
+***
 
 - Erreurs fréquentes et solutions
 
