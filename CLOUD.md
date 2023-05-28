@@ -13,15 +13,19 @@ ssh ubuntu@193.70.112.34
 
 On peut tester notre réseaux : 
 
-Le web et la base de données avec la commande links "http://www.woodytoys.lab/index.php"
+Le web et la base de données avec la commande : ```links "http://www.woodytoys.lab/index.php"```.
 
 ==> Image
 
-Un ping vers www.woodytoys.lab
+Un ping vers une zone interne avec : ```ping www.woodytoys.lab```.
+
+==> Image 
+
+Un dig de cette zone avec : ```dig @172.20.1.2 www.woodytoys.lab```
 
 ==> Image
 
-Un dig avec dig @172.20.1.2 www.woodytoys.lab
+Un envoi de mail avec mutt
 
 ==> Image
 
