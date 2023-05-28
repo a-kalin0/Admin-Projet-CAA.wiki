@@ -18,7 +18,7 @@
    - [CLOUD - AMELIORER](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/CLOUD#cloud)
    - [DOCKER-COMPOSE](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/DOCKER-COMPOSE)
 ## [Documentation et Maintenance Publique](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Documentation-Publique)
-   - [USER - AMELIORER](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/USER-PUBLIQUE)
+   - [USER](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/USER-PUBLIQUE)
    - [SOA - AMELIORER](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/SOA-PUBLIQUE)
    - [WEB - AMELIORER](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/WEB-PUBLIQUE)
    - [MAIL - AMELIORER](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/MAIL-PUBLIQUE)
