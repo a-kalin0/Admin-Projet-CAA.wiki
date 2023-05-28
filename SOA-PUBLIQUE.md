@@ -100,3 +100,50 @@ Voir : [DOCKER-COMPOSE](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/DOCKER
 *** 
 
 ### Maintenance SOA 
+
+## Maintenance DNS
+
+Voici un petit guide de maintenance pour le DNS.
+
+***
+
+- Ajout / Modification / Suppression d'un user DNS
+
+   - Connectez-vous au serveur via SSH.
+   - Accédez au répertoire contenant les fichiers de configuration DNS, dans /etc/bind.
+   - Éditez le fichier de zone correspondant à votre domaine (par exemple, woodytoys.lab).
+   - Ajoutez, modifiez ou supprimez des records DNS.
+   - Enregistrez le fichier et redémarrez le service BIND (sudo systemctl restart bind9).
+
+***
+
+- Troubleshooting
+
+   - Les logs de BIND se trouvent généralement dans /var/log/syslog ou /var/log/named.
+   - Utilisez des commandes comme grep, tail, ou less pour consulter et rechercher des erreurs spécifiques dans les logs.
+   - Si vous êtes sur docker desktop, les logs se trouvent dans un onglet dédié, vous pouvez voir les logs et les éventuelles erreurs pour chaque conteneurs 
+
+***
+
+- Mises à jour 
+
+   - Connectez-vous au VPS via SSH.
+   - Mettez à jour la liste des paquets disponibles : sudo apt-get update.
+   - Mettez à jour BIND spécifiquement : sudo apt-get install --only-upgrade bind9.
+   - Redémarrez le service BIND pour appliquer les changements : sudo systemctl restart bind9.service ou sudo service bind9 restart
+
+***
+
+- Erreurs fréquentes et solutions
+
+1. Problèmes de syntaxes 
+
+   - Regarder les logs 
+   - Aller dans le fichier indiquant l'erreur et vérifier la syntaxe du fichier avec les commandes : named-checkconf ou named-checkzone
+   - Sauvegarder le fichier et reessayer 
+
+2. Problèmes de ping, de délégation ou de reverse
+   
+   - Vérifier les logs pour trouver les potentielles sources de problèmes
+   - Vérifier le nommage des fichiers et des zones de délégation et reverse
+   - Vérifier l'adressage IP des records 
