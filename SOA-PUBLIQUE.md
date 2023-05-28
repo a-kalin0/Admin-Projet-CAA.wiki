@@ -91,6 +91,8 @@ zone "l1-1.ephec-ti.be" IN {
 
 ***
 
+Explication : Nous avons rajouté la zone l1-1.ephec-ti.be pour configurer tous les services de la zone publique à savoir le serveur web et le serveur mail externes.
+
 ### Woodytoys.public.forward
 
 ```
@@ -111,7 +113,6 @@ ns             IN     A       193.70.112.34
 www            IN     A       193.70.112.34
 b2b            IN     A       193.70.112.34
 mail           IN     A       193.70.112.34
-_B76F4D3B88EBB07671D699FC8764CEE7.l1-1.ephec-ti.be.      3600           IN     CNAME       52748A421BF27A796A931F3B000758A3.3E59AB3170B9EE42CD0D4C3F706037AA.2817a45839b0595.comodoca.com.
 ```
 
 ***
