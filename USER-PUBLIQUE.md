@@ -2,6 +2,8 @@
 
 User Public est notre conteneur public qui va nous permettre de tester les différents services de la zone publique. 
 
+***
+
 ### Dockerfile
 
 - Voici à quoi ressemble la configuration du Dockerfile : 
@@ -39,6 +41,8 @@ CMD ["-f","/dev/null"]
    - ENTRYPOINT : Elle spécifie une commande qui sera exécutée lorsque le conteneur sera lancé. Ici, tail est défini comme commande d'entrée.
    - CMD : Ici, l'argument -f /dev/null est utilisé pour garder le conteneur actif sans rien faire.
 
+***
+
 ### .muttrc
 
 - Voici à quoi ressemble la configuration de notre fichier .muttrc : 
@@ -62,9 +66,13 @@ set editor = "nano"
 
    - Le fichier .muttrc permet la création d'un user mail avec son compte et son mot de passse via les paramètres SMTP et IMAP. On peut éditer ce fichier via la commande nano  
 
+***
+
 ### Lancement du conteneur
 
 Voir : [DOCKER-COMPOSE](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/DOCKER-COMPOSE)
+
+***
 
 ### Test de fonctionnement
 
