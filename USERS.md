@@ -2,6 +2,8 @@
 
 User 1 et User 2 sont nos deux conteneurs employés qui vont nous permettre de tester les différents services et ainsi s'assurer que ceux ci fonctionnent correctement. Ils ont composés de deux fichiers : Dockerfile et .muttrc.
 
+***
+
 ### Dockerfile
 
 - Voici à quoi ressemble la configuration du Dockerfile : 
@@ -36,6 +38,8 @@ USER arthur
    - COPY : Copier le fichier .muttrc à l'endroit dédié pour pouvoir se connecter à mutt.
    - USER : Configurer un user par défaut.
 
+***
+
 ### .muttrc
 
 Voici à quoi ressemble la configuration de notre fichier .muttrc
@@ -57,10 +61,13 @@ set editor = "nano"
 
    - Le fichier .muttrc permet la création d'un user mail avec son compte et son mot de passse via les paramètres SMTP et IMAP. On peut éditer ce fichier via la commande nano  
 
+***
 
 ### Lancement du conteneur
 
 Voir : [DOCKER-COMPOSE](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/DOCKER-COMPOSE)
+
+***
 
 ### Test de fonctionnement
 
