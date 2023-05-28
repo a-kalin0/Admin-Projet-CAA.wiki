@@ -27,7 +27,9 @@ Pour la configuration des fichiers, nous avons repris les configurations des dif
 
 ### Test de fonctionnement
 
-On peut tester notre réseaux : 
+On peut tester notre réseau au niveau de l'[intranet]() et de la partie public. 
+
+### Intranet
 
 Le web et la base de données avec la commande : ```links "http://www.woodytoys.lab/index.php"```.
 
@@ -44,6 +46,8 @@ Un dig de cette zone avec : ```dig @172.20.1.2 www.woodytoys.lab```.
 Un envoi de mail avec mutt.
 
 ![image](https://github.com/a-kalin0/Admin-Projet-CAA/assets/114411228/7003e810-6541-4c39-b6fa-c282647d6613)
+
+### Partie Publique
 
 ***
 
