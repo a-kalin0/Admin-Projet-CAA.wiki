@@ -57,4 +57,4 @@ Un envoi de mail avec mutt.
 
 ### Maintenance
 
-Pour assurer une bonne maintenance du VPS, il est important de lire la [documentation officielle] du site pour bien prendre en main le serveur.
+Pour assurer une bonne maintenance du VPS, il est important de lire la [documentation officielle](https://help.ovhcloud.com/csm/fr-vps-getting-started?id=kb_article_view&sysparm_article=KB0047736) du site pour bien prendre en main le serveur.
