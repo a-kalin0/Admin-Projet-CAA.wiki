@@ -1,6 +1,6 @@
 ## SOA Publique
 
-- Pour le soa publique, il y a 3 fichiers de configuration : [Dockerfile](), [named.conf]() et [woodytoys.public.forward](). 
+- Pour le soa publique, il y a 3 fichiers de configuration : [Dockerfile](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/SOA-PUBLIQUE#dockerfile), [named.conf](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/SOA-PUBLIQUE#namedconf) et [woodytoys.public.forward](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/SOA-PUBLIQUE#woodytoyspublicforward). 
 
 ***
 
@@ -88,6 +88,14 @@ Voir : [DOCKER-COMPOSE](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/DOCKER
 ***
 
 ### Test de fonctionnement 
+
+- Avec un ping : ```ping mail.l1-1.ephec-ti.be```
+
+![image](https://github.com/a-kalin0/Admin-Projet-CAA/assets/114411228/5df29ae6-4909-4a62-9e88-4f648b8bced2)
+
+- Avec un dig : ```dig @193.70.112.34 ns.l1-1.ephec-ti.be```
+
+![image](https://github.com/a-kalin0/Admin-Projet-CAA/assets/114411228/f707196a-0780-4400-ba50-02f2490add4a)
 
 *** 
 
