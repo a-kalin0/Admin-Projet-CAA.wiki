@@ -7,3 +7,6 @@
 ### Implémentation de DKIM/SPF
 
 - Voici le [tuto](https://lea-linux.org/documentations/Installer_DKIM-SPF_sous_Postfix#:~:text=Elle%20constitue%20une%20protection%20efficace,l'intégrité%20du%20message.%20») que nous suivis pour implémenter la sécurité mail.
+
+
+![image](https://github.com/a-kalin0/Admin-Projet-CAA/assets/114411228/9b017fd7-dff0-4eb5-89f5-a27baec77c36)
