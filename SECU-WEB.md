@@ -7,3 +7,5 @@
 ### Implémentation du HTTPS
 
 - Voici le [tuto]() que j'ai suivi pour implémenter le HTTPS.
+
+![image](https://github.com/a-kalin0/Admin-Projet-CAA/assets/114411228/5fba7138-7653-45cc-82e0-b67020374208)
