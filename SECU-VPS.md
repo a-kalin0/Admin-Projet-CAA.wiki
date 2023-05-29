@@ -1,5 +1,7 @@
 ## SECU VPS
 
+La sécurité de notre infrastructure d'hébergement cloud est toute aussi importante que la sécurité de nos différents services. Voici donc une documentation sur la sécurisation de notre VPS.
+
 ***
 
 ### Prérequis 
@@ -15,6 +17,8 @@ Le VPS que nous avons loué est un VPS de chez OVH Cloud. Voici les [mesures de 
 ***
 
 ### Mesures de sécurité implémentées par nous 
+
+Voici les mesures de sécurité que nous avons implémenté sur notre VPS OVH CLOUD : 
 
 - [Mise à jour du système d'exploitation](https://help.ovhcloud.com/csm/fr-vps-security-tips?id=kb_article_view&sysparm_article=KB0047708#mettre-a-jour-votre-systeme-dexploitation)
 
