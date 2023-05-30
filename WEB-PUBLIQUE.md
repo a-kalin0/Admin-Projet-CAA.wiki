@@ -142,11 +142,11 @@ Voir : [DOCKER-COMPOSE](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/DOCKER
 
 - Affichage de la page "www.l1-1.ephec-ti.be"
 
-==> Image
+![image](https://github.com/a-kalin0/Admin-Projet-CAA/assets/114411228/8119b8cc-4a63-4f02-af45-a2b1c42699b6)
 
 - Affichage de la page "b2b.li-1.ephec-ti.be"
 
-==> Image
+![image](https://github.com/a-kalin0/Admin-Projet-CAA/assets/114411228/1bd8160b-5762-455a-aba3-6fd34c144cc9)
 
 ***
 
