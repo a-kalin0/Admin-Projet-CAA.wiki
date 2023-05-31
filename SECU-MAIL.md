@@ -10,6 +10,16 @@ Bienvenue sur la documentation de l'implémentation de la sécurité liée au ma
 
 ***
 
+### Implémentation de SMTPS/POPS/IMAPS
+
+Voici comment nous avons implémenter : 
+
+- [SMTPS](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/SMTPS-POPS-IMAPS#smtps)
+- [POPS](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/SMTPS-POPS-IMAPS#pops)
+- [IMAPS](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/SMTPS-POPS-IMAPS#imaps)
+
+***
+
 ### Implémentation de DKIM/SPF/DMARK
 
 - Voici le [tuto](https://lea-linux.org/documentations/Installer_DKIM-SPF_sous_Postfix#:~:text=Elle%20constitue%20une%20protection%20efficace,l'intégrité%20du%20message.%20») que nous suivis pour implémenter la sécurité mail.
@@ -19,16 +29,6 @@ Voici comment nous avons implémenté :
 - [DKIM]() 
 - [SPF]()
 - [DMARK]()
-
-***
-
-### Implémentation de SMTPS/POPS/IMAPS
-
-Voici comment nous avons implémenter : 
-
-- [SMTPS](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/SMTPS-POPS-IMAPS#smtps)
-- [POPS](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/SMTPS-POPS-IMAPS#pops)
-- [IMAPS](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/SMTPS-POPS-IMAPS#imaps)
 
 ***
 
