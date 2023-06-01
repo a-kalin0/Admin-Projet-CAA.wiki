@@ -12,7 +12,7 @@ Bienvenue sur la documentation de l'implémentation de la sécurité liée au we
 
 ### Implémentation du HTTPS
 
-- Voici le [tuto]() que j'ai suivi pour implémenter le HTTPS.
+- Voici le [tuto]() qui a été suivi pour implémenter le HTTPS.
 
 ***
 
