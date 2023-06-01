@@ -30,9 +30,12 @@ Voici les mesures de sécurité que nous avons implémenté sur notre VPS OVH CL
 
 - [Installation de Fail2Ban](https://help.ovhcloud.com/csm/fr-vps-security-tips?id=kb_article_view&sysparm_article=KB0047708#installer-fail2ban) 
 
-   - Blablabla
+   - Fail2ban est un framework de prévention contre les intrusions dont le but est de bloquer les adresses IP depuis lesquelles des pirates/malwares tentent de pénétrer dans votre système.
+Ce paquet est recommandé, voire indispensable dans certains cas, pour protéger votre serveur des attaques de types Force Brute ou Déni de service.
 
-   ==> Image 
+   
+   ![image](https://github.com/a-kalin0/Admin-Projet-CAA/assets/114411228/18e946e9-afac-4eb9-92f5-0c930dd2f0a0)
+ 
 
 - [Configuration du network firewall de notre VPS](https://help.ovhcloud.com/csm/fr-dedicated-servers-firewall-network?id=kb_article_view&sysparm_article=KB0043455)
    
