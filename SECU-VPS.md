@@ -40,6 +40,9 @@ Voici les mesures de sécurité que nous avons implémenté sur notre VPS OVH CL
 
 - [Configuration du network firewall de notre VPS](https://help.ovhcloud.com/csm/fr-dedicated-servers-firewall-network?id=kb_article_view&sysparm_article=KB0043455)
    
-   - Blablabla
+   - Nous avons configuré un pare-feu pour spécifier les ports dont nous avions uniquement besoin dans le cadre du projet et ainsi éviter des attaques de DDos venant d'autres IPs. 
+
+   ![image](https://github.com/a-kalin0/Admin-Projet-CAA/assets/114411228/3c8ce66d-ab29-4c91-80b0-496ae8f382c7)
+
      
-   ==> Image firewall
+   
