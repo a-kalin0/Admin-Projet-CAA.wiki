@@ -22,7 +22,7 @@ Voici les mesures de sécurité que nous avons implémenté sur notre VPS OVH CL
 
 - [Mise à jour du système d'exploitation](https://help.ovhcloud.com/csm/fr-vps-security-tips?id=kb_article_view&sysparm_article=KB0047708#mettre-a-jour-votre-systeme-dexploitation)
 
-   - blablabla
+   - Basique mais toujours important de faire les dernières mis à jours contenant les derniers patchs de sécurité du vps.
 
    ==> Image
 
