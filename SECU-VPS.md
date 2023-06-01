@@ -24,7 +24,9 @@ Voici les mesures de sécurité que nous avons implémenté sur notre VPS OVH CL
 
    - Basique mais toujours important de faire les dernières mis à jours contenant les derniers patchs de sécurité du vps.
 
-   ==> Image
+   ![image](https://github.com/a-kalin0/Admin-Projet-CAA/assets/114411228/5dc14554-a072-4171-8d38-bfe14cd892b5)
+   ![image](https://github.com/a-kalin0/Admin-Projet-CAA/assets/114411228/9e6d7667-86a0-4296-8c0c-e458120a87fc)
+   
 
 - [Installation de Fail2Ban](https://help.ovhcloud.com/csm/fr-vps-security-tips?id=kb_article_view&sysparm_article=KB0047708#installer-fail2ban) 
 
