@@ -26,12 +26,6 @@ Voici les mesures de sécurité que nous avons implémenté sur notre VPS OVH CL
 
    ==> Image
 
-- [Changement du port d'écoute ssh](https://help.ovhcloud.com/csm/fr-vps-security-tips?id=kb_article_view&sysparm_article=KB0047708#modifier-le-port-decoute-ssh-par-defaut) ? 
-
-   - blablabla
-
-   ==> image 
-
 - [Installation de Fail2Ban](https://help.ovhcloud.com/csm/fr-vps-security-tips?id=kb_article_view&sysparm_article=KB0047708#installer-fail2ban) 
 
    - Blablabla
