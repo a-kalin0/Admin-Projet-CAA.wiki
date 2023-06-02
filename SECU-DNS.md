@@ -10,6 +10,10 @@ Bienvenue sur la documentation de l'implémentation de la sécurité DNS.
 
 ***
 
+- [Vidéo de Démonstration]()
+
+***
+
 ### Implémentation du DNSSEC
 
 - Voici le [tuto](https://www.digitalocean.com/community/tutorials/how-to-setup-dnssec-on-an-authoritative-bind-dns-server-2#dnssec-master-configuration) qui a été suivi pour implémenter le DNSSEC.
