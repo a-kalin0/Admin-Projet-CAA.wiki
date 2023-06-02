@@ -110,6 +110,8 @@ Voir : [DOCKER-COMPOSE](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/DOCKER
 
    - Envoyer un mail de l'extérieur vers le vps : 
 
+Malheureusement, nous n'avons pas pu réussir ce test mais techniquement il est censé réussir :( ...
+
 ***
 
 ## Maintenance MAIL
