@@ -12,7 +12,7 @@ Bienvenue sur la documentation de l'implémentation de la sécurité liée au ma
 
 ### Implémentation de SMTPS/POPS/IMAPS
 
-Voici comment nous avons implémenter : 
+Voici comment nous avons implémenté : 
 
 - [SMTPS](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/SMTPS-POPS-IMAPS#smtps)
 - [POPS](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/SMTPS-POPS-IMAPS#pops)
