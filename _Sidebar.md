@@ -29,6 +29,6 @@
    - [SÉCURITÉ MAIL](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Analyse-de-sécurité-MAIL)
 ## [Documentation Sécurisation](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/Documentation)
    - [VPS](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/SECU-VPS)
-   - [DNS - AMELIORER](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/SECU-DNS)
-   - [WEB - AMELIORER](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/SECU-WEB)
+   - [DNS](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/SECU-DNS)
+   - [WEB](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/SECU-WEB)
    - [MAIL - AMELIORER](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/SECU-MAIL)
