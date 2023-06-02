@@ -22,7 +22,7 @@ Voici comment nous avons implémenter :
 
 ### Implémentation de DKIM/SPF/DMARK
 
-- Voici le [tuto](https://lea-linux.org/documentations/Installer_DKIM-SPF_sous_Postfix#:~:text=Elle%20constitue%20une%20protection%20efficace,l'intégrité%20du%20message.%20») que nous suivis pour implémenter la sécurité mail.
+- Voici le [tuto](https://lea-linux.org/documentations/Installer_DKIM-SPF_sous_Postfix#:~:text=Elle%20constitue%20une%20protection%20efficace,l'intégrité%20du%20message.%20») que a été suivi pour implémenter la sécurité mail.
 
 Voici comment nous avons implémenté : 
 
