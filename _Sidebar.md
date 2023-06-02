@@ -31,4 +31,4 @@
    - [VPS](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/SECU-VPS)
    - [DNS](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/SECU-DNS)
    - [WEB](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/SECU-WEB)
-   - [MAIL - AMELIORER](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/SECU-MAIL)
+   - [MAIL](https://github.com/a-kalin0/Admin-Projet-CAA/wiki/SECU-MAIL)
