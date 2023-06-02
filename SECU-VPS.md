@@ -43,5 +43,7 @@ Ce paquet est recommandé, voire indispensable dans certains cas, pour protéger
 
    ![image](https://github.com/a-kalin0/Admin-Projet-CAA/assets/114411228/3c8ce66d-ab29-4c91-80b0-496ae8f382c7)
 
-     
+***
+
+En conclusion, on peut implémenter énormément de mesures de sécurité sur un vps OVH CLOUD. C'est un argument qui renforce le sentiment que OVH est une valeur sure en termes de VPS.     
    
