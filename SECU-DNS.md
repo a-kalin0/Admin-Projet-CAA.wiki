@@ -12,7 +12,7 @@ Bienvenue sur la documentation de l'implémentation de la sécurité DNS.
 
 ### Implémentation du DNSSEC
 
-- Voici le [tuto](https://www.digitalocean.com/community/tutorials/how-to-setup-dnssec-on-an-authoritative-bind-dns-server-2#dnssec-master-configuration) que j'ai suivi pour implémenter le DNSSEC.
+- Voici le [tuto](https://www.digitalocean.com/community/tutorials/how-to-setup-dnssec-on-an-authoritative-bind-dns-server-2#dnssec-master-configuration) qui a été suivi pour implémenter le DNSSEC.
 
 Pour générer les clés, nous avons commencé par modifier notre Dockerfile du DNS public en y ajoutant ces 3 commandes.
 ```
