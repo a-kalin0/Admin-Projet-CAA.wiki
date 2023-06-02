@@ -23,7 +23,6 @@
    ```
    smtpd_tls_key_file = /path/to/private.key
    smtpd_tls_cert_file = /path/to/certificate.crt
-   openssl x509 -req -signkey private.key -in certificate.csr -out certificate.crt
    smtpd_use_tls = yes
    ```
 
